@@ -1,0 +1,52 @@
+import Link from "next/link";
+import { Accessibility, Activity, ArrowRight, ArrowUpRight, Bandage, Boxes, Check, FlaskConical, Globe2, HeartPulse, PackageCheck, Scale, ShieldPlus, Sparkles, Stethoscope, TestTube2, TestTubeDiagonal, Wind } from "lucide-react";
+import type { LucideIcon } from "lucide-react";
+import { categories, catalogueStats, products } from "@/lib/catalog";
+import { InfinityBackdrop } from "@/components/storefront/infinity-backdrop";
+import { ProductCard } from "@/components/storefront/product-card";
+import { Reveal } from "@/components/storefront/reveal";
+
+const categoryIcons: Record<string, LucideIcon> = {
+  "medical-accessories-and-equipments": PackageCheck,
+  "medical-catheter": Stethoscope,
+  "medical-safety-cares": ShieldPlus,
+  "medical-product": Activity,
+  "surgical-suture": Bandage,
+  "medical-testing-kit": TestTube2,
+  "rapid-test-kit": TestTubeDiagonal,
+  "medical-tape-and-bandage": Bandage,
+  "fetal-dopplers": HeartPulse,
+  "nebulizer-mask": Wind,
+  "weighing-scale": Scale,
+  "medical-reagent-kit": FlaskConical,
+  "nasal-cannulas": Wind,
+  "ortho-products": Accessibility,
+  "other-products": Boxes,
+};
+
+export default function Home() {
+  const buyable = products.filter((p) => p.purchasable);
+  const featured = buyable.slice(0, 4);
+  const arrivals = buyable.slice(4, 8);
+  return <main>
+    <section className="hero-section"><InfinityBackdrop variant="hero" /><div className="page-shell hero-content"><div className="hero-copy"><span className="eyebrow hero-eyebrow"><span className="eyebrow-dot" /> Lark Care · Medical supplies</span><h1>Care deserves<br /><em>consideration.</em></h1><p>A considered catalogue of medical supplies for healthcare professionals, organisations and individuals.</p><div className="hero-actions"><Link className="button-primary" href="/shop">Explore the catalogue <ArrowRight size={16} /></Link><Link className="button-text" href="/about">Our story <ArrowUpRight size={15} /></Link></div><div className="hero-footnote"><span className="hero-footnote-icon"><Check size={14} /></span><span>Prices are listed in INR; shipping and taxes are shown at checkout.</span></div></div><div className="hero-visual"><div className="lc-facts"><span className="lc-facts-title">The catalogue at a glance</span><dl><div><dt>{catalogueStats.products}</dt><dd>products</dd></div><div><dt>{catalogueStats.categories}</dt><dd>categories</dd></div><div><dt>{catalogueStats.priced}</dt><dd>with listed prices, ready to buy online</dd></div></dl><ul>{categories.slice(0, 5).map((c) => <li key={c.slug}><Link href={`/categories/${c.slug}`}>{c.name}<ArrowUpRight size={14} /></Link></li>)}</ul><Link href="/shop?availability=buy" className="lc-facts-link">Shop products available online <ArrowRight size={14} /></Link></div></div></div><div className="page-shell hero-bottom"><span>SUPPLYING SINCE 2000 <i /></span><span>INDORE · INDIA</span></div></section>
+
+    <section className="category-section section-pad"><div className="page-shell"><Reveal><div className="section-heading"><div><span className="eyebrow">01 — Find your category</span><h2>Care, by <em>specialty.</em></h2></div><Link href="/shop" className="text-link">View the full catalogue <ArrowRight size={15} /></Link></div></Reveal><div className="category-grid">{categories.map((category, index) => { const CategoryIcon = categoryIcons[category.slug] ?? Stethoscope; const count = products.filter((product) => product.category === category.slug).length; return <Reveal key={category.slug} delay={Math.min(index * .025, .3)}><Link href={`/categories/${category.slug}`} className={`category-tile`}><span className="category-tile-number">{String(index + 1).padStart(2, "0")}</span><span className="category-tile-art" aria-hidden="true"><CategoryIcon size={31} strokeWidth={1.15} /></span><span className="category-tile-name">{category.name}</span><span className="category-tile-count">{count} {count === 1 ? "product" : "products"}</span><span className="category-tile-arrow"><ArrowUpRight size={17} /></span></Link></Reveal>; })}</div></div></section>
+
+    <section className="catalogue-notice"><div className="page-shell"><span className="notice-icon"><Sparkles size={17} /></span><p><strong>Official catalogue listings</strong> — products without a listed price are supplied against a quotation.</p><Link href="/shop">Browse products <ArrowRight size={14} /></Link></div></section>
+
+    <section className="product-section section-pad"><div className="page-shell"><Reveal><div className="section-heading"><div><span className="eyebrow">02 — Selected products</span><h2>From the <em>catalogue.</em></h2><p>Products with a listed price you can buy online</p></div><Link href="/shop" className="text-link">Shop all products <ArrowRight size={15} /></Link></div></Reveal><div className="product-grid product-grid-home">{featured.map((product, index) => <Reveal key={product.slug} delay={index * .05}><ProductCard product={product} index={index} /></Reveal>)}</div></div></section>
+
+    <section className="collection-section"><div className="page-shell collection-grid"><Reveal className="collection-visual-wrap"><div className="collection-visual"><div className="collection-visual-label"><span className="eyebrow">Curated by need</span><span className="collection-index">A / 03</span></div><div className="collection-items"><div className="collection-item collection-item-one"><PackageCheck size={35} strokeWidth={1.1} /><span>Care essentials</span></div><div className="collection-item collection-item-two"><HeartPulse size={35} strokeWidth={1.1} /><span>Clinical support</span></div><div className="collection-item collection-item-three"><Globe2 size={35} strokeWidth={1.1} /><span>Everyday wellness</span></div></div><span className="collection-caption"></span></div></Reveal><Reveal delay={.12}><div className="collection-copy"><span className="eyebrow">Explore with intention</span><h2>Find the right<br /><em>kind of care.</em></h2><p>Browse the catalogue by category and build a shortlist around what your practice or home needs.</p><div className="collection-links">{categories.slice(6, 10).map((category) => <Link key={category.slug} href={`/categories/${category.slug}`}><span>{category.name}</span><ArrowRight size={15} /></Link>)}</div><Link href="/shop" className="button-secondary">Discover all categories <ArrowRight size={15} /></Link></div></Reveal></div></section>
+
+    <section className="product-section arrival-section section-pad"><div className="page-shell"><Reveal><div className="section-heading"><div><span className="eyebrow">03 — More to buy online</span><h2>More to <em>discover.</em></h2><p>More listed-price products from the catalogue</p></div><Link href="/shop" className="text-link">View all listings <ArrowRight size={15} /></Link></div></Reveal><div className="product-grid product-grid-home">{arrivals.map((product, index) => <Reveal key={product.slug} delay={index * .05}><ProductCard product={product} index={index} /></Reveal>)}</div></div></section>
+
+    <section className="b2b-band"><InfinityBackdrop variant="dark" /><div className="page-shell b2b-band-inner"><div className="b2b-band-kicker"><span className="eyebrow">For healthcare businesses</span><span className="b2b-band-mark"><Globe2 size={18} /></span></div><div className="b2b-band-copy"><h2>Supply starts<br />with a <em>conversation.</em></h2><p>Share the products and quantities you need. Lark Care’s team can help confirm availability and pricing.</p><Link href="/wholesale" className="button-light">Request a quote <ArrowRight size={16} /></Link></div><div className="b2b-band-aside"><span>01</span><p>Tell us what<br />you are sourcing</p><i /><span>02</span><p>Discuss your<br />requirements</p><i /><span>03</span><p>Receive a<br />tailored quote</p></div><span className="b2b-watermark">LC</span></div></section>
+
+    <section className="why-section section-pad"><div className="page-shell"><Reveal><div className="section-heading"><div><span className="eyebrow">04 — The Lark Care approach</span><h2>Built around <em>care.</em></h2></div><p className="section-heading-aside">A personal approach to medical supplies, shaped by care for the details.</p></div></Reveal><div className="why-grid"><Reveal><div className="why-card"><span className="why-icon"><HeartPulse size={22} strokeWidth={1.4} /></span><span className="eyebrow">01 / Who we are</span><h3>Indore roots.<br />A wider outlook.</h3><p>Founded in 2000 in Indore, Lark Care supplies medical accessories and equipment for professionals and individuals.</p><Link href="/about" className="text-link">Meet Lark Care <ArrowRight size={14} /></Link></div></Reveal><Reveal delay={.07}><div className="why-card"><span className="why-icon"><PackageCheck size={22} strokeWidth={1.4} /></span><span className="eyebrow">02 / How we work</span><h3>Considered sourcing.<br />Careful checks.</h3><p>Lark Care’s published company information describes sourcing from manufacturers and inspecting products before delivery.</p><Link href="/about" className="text-link">Our approach <ArrowRight size={14} /></Link></div></Reveal><Reveal delay={.14}><div className="why-card why-cta"><span className="why-icon"><ArrowUpRight size={22} strokeWidth={1.4} /></span><span className="eyebrow">03 / Here to help</span><h3>Let’s find<br />what you need.</h3><p>Connect with the Lark Care team about an individual product or a larger procurement list.</p><Link href="/contact" className="text-link">Get in touch <ArrowRight size={14} /></Link></div></Reveal></div></div></section>
+
+    <section className="service-strip"><div className="page-shell service-strip-grid"><div><span className="service-icon"><PackageCheck size={18} /></span><span><strong>Product enquiries</strong><small>Ask about availability and pricing</small></span></div><div><span className="service-icon"><Stethoscope size={18} /></span><span><strong>Individual & business</strong><small>A catalogue for varied needs</small></span></div><div><span className="service-icon"><Globe2 size={18} /></span><span><strong>India & international markets</strong><small>Contact us about your requirements</small></span></div></div></section>
+
+    <section className="home-contact"><div className="page-shell home-contact-inner"><div><span className="eyebrow">Questions, sourcing, or a list to share?</span><h2>We’re here to <em>listen.</em></h2></div><Link href="/contact" className="button-primary">Contact Lark Care <ArrowRight size={16} /></Link></div></section>
+  </main>;
+}
