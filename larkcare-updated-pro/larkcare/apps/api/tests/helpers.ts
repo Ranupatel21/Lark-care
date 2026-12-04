@@ -52,4 +52,4 @@ export async function setup(envOver: Record<string, string> = {}, withGateway = 
 
 export const address = { fullName: "Asha Verma", phone: "+919876543210", line1: "12 MG Road", city: "Indore", state: "Madhya Pradesh", postalCode: "452001", country: "IN" };
 export const contact = { name: "Asha Verma", email: "asha@example.com", phone: "+919876543210" };
-export const checkoutBody = (items: { slug: string; quantity: number }[] = [{ slug: "bains-circuit", quantity: 50 }]) => ({ items, contact, shippingAddress: address });
+export const checkoutBody = (items: { slug: string; quantity: number }[] = [{ slug: "bain-circuit", quantity: 50 }]) => ({ items, contact, shippingAddress: address });

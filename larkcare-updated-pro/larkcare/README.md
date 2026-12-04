@@ -9,7 +9,7 @@ Monorepo with two independent apps:
 
 ## Architecture in one paragraph
 
-The storefront **browses a static catalogue** (`apps/storefront/src/data/catalog.json`: 15 categories, 100 products), so pages are fast and work without the API. **Money is decided only by the API**: the browser sends product slugs and quantities; the API re-prices them from MongoDB, creates a *pending* order and a Razorpay order for that amount, and only marks the order **paid** after (a) a verified Razorpay signature **and** a server-to-server confirmation from Razorpay, or (b) a verified webhook. The same `catalog.json` seeds MongoDB (`npm run seed`), so there is one source of truth.
+The storefront **browses a static catalogue** (`apps/storefront/src/data/catalog.json`: 7 categories, 110 products), so pages are fast and work without the API. **Money is decided only by the API**: the browser sends product slugs and quantities; the API re-prices them from MongoDB, creates a *pending* order and a Razorpay order for that amount, and only marks the order **paid** after (a) a verified Razorpay signature **and** a server-to-server confirmation from Razorpay, or (b) a verified webhook. The same `catalog.json` seeds MongoDB (`npm run seed`), so there is one source of truth.
 
 ```
 Browser --slugs+qty--> POST /api/payments/razorpay/order --> Order(pending) + Razorpay order (amount from DB)
@@ -19,8 +19,8 @@ Razorpay --signed webhook--> POST /api/webhooks/razorpay --> HMAC over RAW body 
 ```
 
 ### Purchase journeys
-- **B2C direct purchase**: products with a listed price (19 today) go Cart -> Checkout -> Razorpay.
-- **B2B RFQ / bulk**: every other product (81 today), and any product via *Request quote for bulk pricing*, goes to a separate **quote list** -> `/wholesale` -> `POST /api/rfq`. Quote-only products are rejected from the payable cart on both client and server (`422 CART_INVALID`, code `QUOTE_ONLY`).
+- **B2C direct purchase**: products with a listed price (4 today) go Cart -> Checkout -> Razorpay.
+- **B2B RFQ / bulk**: every other product (106 today), and any product via *Request quote for bulk pricing*, goes to a separate **quote list** -> `/wholesale` -> `POST /api/rfq`. Quote-only products are rejected from the payable cart on both client and server (`422 CART_INVALID`, code `QUOTE_ONLY`).
 - Online payment is **India / INR only**. International payments are *not implemented*; `/api/payments/providers` reports this honestly and checkout shows "request a quote".
 
 ## Quick start (development)
@@ -80,18 +80,26 @@ Checks: `npm run lint`, `npm run typecheck`, `npm test` (API; needs a local Mong
 
 Order states: `pending_payment -> paid | payment_failed | cancelled`. A failed attempt can be followed by a successful retry; a paid order is never downgraded.
 
-## Product photos and catalogue data
+## Catalogue (follows the Life-O-Line brochure + Astam)
 
-* `catalog.json` was checked against https://www.larkcare.in/ on 2026-11-21: the full category/product list, plus prices, MOQ, specs and full-size image URLs for the 19 products in *Medical Accessories And Equipments* (the only category page read in full).
-* **Photos are not bundled yet.** The build environment could not reach `wlimg.com` (the site's image host). On a machine with internet:
-  ```bash
-  cd apps/storefront
-  npm run sync:images -- --limit 3     # trial run
-  npm run sync:images                  # all 100 products
-  ```
-  It saves original files to `public/products/<category>/<slug>/N.ext`, writes `src/data/product-images.json`, and `scripts/sync-report.json` (low-confidence matches, duplicates, failures). Until a product has a local photo the UI shows a neutral "image unavailable" tile. **Review the report before publishing**; the script has been tested against a local mock server only, not the live site.
-* The live site has **no subcategories** (Category -> Product). The model and UI support them (`subcategories` / `subcategory`) and render them only when present. *Other Products* is a grouping used here for the 15 products the live site lists directly under *Products* without a category.
-* Live-site prices are marketplace-style "approx." prices with MOQ (e.g. Rs 1.50/piece, MOQ 2000). Confirm you want to charge them; set a product's `quoteOnly: true` in `catalog.json` (and re-seed) to take it off direct sale.
+**Categories and products follow the Life-O-Line Technologist brochure exactly**, in brochure order:
+
+| Category | Products |
+|---|---|
+| Infusion Therapy | 10 |
+| Anesthesia & Respiratory Care | 28 |
+| Gastroenterology | 3 |
+| Urology & Nephrology | 15 |
+| Surgery & Drainage System | 10 |
+| Miscellaneous | 12 |
+| **Rapid Diagnostic** (structure from astamdiagno.com) | 32, in 5 subcategories: Infection (19), Cardiac Markers (5), Fertility (3), Urine (3), Tumour Markers (2) |
+
+Total: **7 categories, 110 products, 5 subcategories.** The brochure has no subcategories, so only Rapid Diagnostic has them; the UI shows subcategories only where they exist. Sizes/variants from the brochure (e.g. "Adult / Paediatric", "14G to 26G") are kept as product specifications. A few obvious brochure typos were corrected in names (e.g. *Transtution -> Transfusion*, *Baug -> Bag*, *Ventury -> Venturi*).
+
+* **Photos:** the 78 brochure products use the real product photos extracted from the brochure PDF (`public/products/<category>/<slug>/1.png`, mapped by page position and verified by eye). They are small (about 250 px wide), so they look best at card size; replace with higher-resolution files from the manufacturer if you have them (same path, same filename).
+* **Rapid Diagnostic photos are not bundled** (no internet access when this was built). On a machine with internet run `cd apps/storefront && npm run sync:images -- --limit 3` then `npm run sync:images`. It reads each Astam product page's main (`og:image`) photo, saves it locally, updates `src/data/product-images.json` and writes `scripts/sync-report.json`. It has only been tested against a local mock server. Until then those 32 products show a neutral placeholder.
+* **Prices:** the brochure has no prices, so everything is *Request quote* except 4 products whose generic equivalent had a published price on the earlier Lark Care listing and was carried over: Bain Circuit (Rs 220, MOQ 50), Nebuliser Compressor Machine (Rs 625, MOQ 8), Cautery Pencil (Rs 65, MOQ 20), Transducer Protector (Rs 5.50, MOQ 100). **Confirm these before going live**, or set `quoteOnly: true` in `catalog.json` and re-seed.
+* The brochure is Life-O-Line Technologist's (Ahmedabad) catalogue. Make sure you are authorised to list its products and use its photos.
 
 ## Security notes
 Secrets only via env; `.env*` is git-ignored. The browser never supplies prices. Signatures are compared in constant time. Webhooks are verified on raw bytes with event-id de-duplication (unique index). Helmet, CORS allow-list, rate limits on auth/payments/RFQ, 100 kb JSON limit, Zod validation, uniform "bad credentials"/"order not found" errors. No card data is received or stored. Guest order access uses a random token stored only as a SHA-256 hash.
@@ -101,4 +109,4 @@ Secrets only via env; `.env*` is git-ignored. The browser never supplies prices.
 * No admin UI for orders/RFQs (data lives in MongoDB collections `orders`, `payments`, `rfqs`).
 * Not implemented: international payments, refunds UI, stock levels, GST invoices.
 * Saved addresses exist in the API but checkout does not yet pre-fill from them.
-* Prices/specs for the 81 products outside the first category were carried over from the earlier catalogue and not re-verified in this pass.
+* Astam product pages (specifications, descriptions) were not read individually; Rapid Diagnostic products currently have name and subcategory only.

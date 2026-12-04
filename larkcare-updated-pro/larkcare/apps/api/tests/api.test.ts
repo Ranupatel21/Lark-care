@@ -19,43 +19,43 @@ const webhook = (event: string, payment: object, id = `evt_${Math.random().toStr
 };
 
 describe("catalogue", () => {
-  it("serves 15 categories / 100 products and flags quote-only items", async () => {
+  it("serves 7 categories / 110 products and flags quote-only items", async () => {
     const c = await ctx.api.get("/api/categories");
-    expect(c.body.categories).toHaveLength(15);
-    expect(c.body.categories.reduce((n: number, x: { productCount: number }) => n + x.productCount, 0)).toBe(100);
-    const priced = await ctx.api.get("/api/products/bains-circuit");
+    expect(c.body.categories).toHaveLength(7);
+    expect(c.body.categories.reduce((n: number, x: { productCount: number }) => n + x.productCount, 0)).toBe(110);
+    const priced = await ctx.api.get("/api/products/bain-circuit");
     expect(priced.body.product).toMatchObject({ purchasable: true, price: 220, moq: 50 });
-    const quote = await ctx.api.get("/api/products/hiv-test-kit");
+    const quote = await ctx.api.get("/api/products/hiv-1-hiv-2-antibody-test");
     expect(quote.body.product.purchasable).toBe(false);
     expect((await ctx.api.get("/api/products/nope")).status).toBe(404);
   });
   it("filters by category and paginates", async () => {
-    const r = await ctx.api.get("/api/products?category=medical-catheter&limit=5");
-    expect(r.body.total).toBe(19); expect(r.body.products).toHaveLength(5); expect(r.body.pages).toBe(4);
+    const r = await ctx.api.get("/api/products?category=anesthesia-respiratory-care&limit=5");
+    expect(r.body.total).toBe(28); expect(r.body.products).toHaveLength(5); expect(r.body.pages).toBe(6);
   });
 });
 
 describe("cart pricing (server is the source of truth)", () => {
   it("prices from the database and ignores any browser-sent price", async () => {
-    const r = await ctx.api.post("/api/cart/validate").send({ items: [{ slug: "bains-circuit", quantity: 50, price: 1, unitPricePaise: 100 }] });
+    const r = await ctx.api.post("/api/cart/validate").send({ items: [{ slug: "bain-circuit", quantity: 50, price: 1, unitPricePaise: 100 }] });
     expect(r.status).toBe(200);
     expect(r.body.pricing).toMatchObject({ subtotalPaise: 1_100_000, shippingPaise: 10_000, totalPaise: 1_110_000 }); // 50 x 220 = 11,000 < 50,000 free-shipping threshold
   });
   it("waives shipping at or above the free-shipping threshold", async () => {
-    const r = await ctx.api.post("/api/cart/validate").send({ items: [{ slug: "bains-circuit", quantity: 250 }] }); // 55,000
+    const r = await ctx.api.post("/api/cart/validate").send({ items: [{ slug: "bain-circuit", quantity: 250 }] }); // 55,000
     expect(r.body.pricing).toMatchObject({ subtotalPaise: 5_500_000, shippingPaise: 0, totalPaise: 5_500_000 });
   });
   it("charges configured shipping below the free threshold and handles decimal prices exactly", async () => {
-    const r = await ctx.api.post("/api/cart/validate").send({ items: [{ slug: "iv-cannula-fixator", quantity: 100 }] }); // 100 x 3.2
-    expect(r.body.pricing).toMatchObject({ subtotalPaise: 32_000, shippingPaise: 10_000, totalPaise: 42_000, shippingConfigured: true });
+    const r = await ctx.api.post("/api/cart/validate").send({ items: [{ slug: "transducer-protector", quantity: 100 }] }); // 100 x 5.5
+    expect(r.body.pricing).toMatchObject({ subtotalPaise: 55_000, shippingPaise: 10_000, totalPaise: 65_000, shippingConfigured: true });
   });
   it("rejects quote-only products, unknown products and quantities below MOQ", async () => {
-    const r = await ctx.api.post("/api/cart/validate").send({ items: [{ slug: "hiv-test-kit", quantity: 5 }, { slug: "ghost", quantity: 1 }, { slug: "bains-circuit", quantity: 2 }] });
+    const r = await ctx.api.post("/api/cart/validate").send({ items: [{ slug: "hiv-1-hiv-2-antibody-test", quantity: 5 }, { slug: "ghost", quantity: 1 }, { slug: "bain-circuit", quantity: 2 }] });
     expect(r.status).toBe(422);
     expect(r.body.error.details.map((d: { code: string }) => d.code).sort()).toEqual(["BELOW_MOQ", "QUOTE_ONLY", "UNKNOWN_PRODUCT"]);
   });
   it("merges duplicate lines before checking MOQ", async () => {
-    const r = await ctx.api.post("/api/cart/validate").send({ items: [{ slug: "bains-circuit", quantity: 30 }, { slug: "bains-circuit", quantity: 20 }] });
+    const r = await ctx.api.post("/api/cart/validate").send({ items: [{ slug: "bain-circuit", quantity: 30 }, { slug: "bain-circuit", quantity: 20 }] });
     expect(r.status).toBe(200); expect(r.body.pricing.lines).toHaveLength(1);
   });
 });
@@ -72,7 +72,7 @@ describe("create payment order", () => {
     expect(await Payment.countDocuments({ razorpayOrderId: res.body.razorpay.orderId, status: "created" })).toBe(1);
   });
   it("refuses quote-only products and international addresses", async () => {
-    expect((await ctx.api.post("/api/payments/razorpay/order").send(checkoutBody([{ slug: "hiv-test-kit", quantity: 1 }]))).body.error.code).toBe("CART_INVALID");
+    expect((await ctx.api.post("/api/payments/razorpay/order").send(checkoutBody([{ slug: "hiv-1-hiv-2-antibody-test", quantity: 1 }]))).body.error.code).toBe("CART_INVALID");
     const intl = await ctx.api.post("/api/payments/razorpay/order").send({ ...checkoutBody(), shippingAddress: { ...address, country: "US", postalCode: "10001" } });
     expect(intl.status).toBe(422); expect(intl.body.error.code).toBe("INTERNATIONAL_NOT_SUPPORTED");
   });
@@ -256,7 +256,7 @@ describe("customers, addresses and orders", () => {
 
 describe("RFQ / quotations", () => {
   it("accepts quote requests for any catalogue product, including quote-only ones", async () => {
-    const r = await ctx.api.post("/api/rfq").send({ contact: { name: "Dr Rao", email: "rao@clinic.in", company: "Rao Clinic" }, items: [{ slug: "hiv-test-kit", quantity: 500 }], message: "Need export pricing" });
+    const r = await ctx.api.post("/api/rfq").send({ contact: { name: "Dr Rao", email: "rao@clinic.in", company: "Rao Clinic" }, items: [{ slug: "hiv-1-hiv-2-antibody-test", quantity: 500 }], message: "Need export pricing" });
     expect(r.status).toBe(201); expect(r.body.reference).toMatch(/^RFQ-\d{8}-[A-Z0-9]{6}$/);
   });
   it("rejects empty requests and unknown products; supports plain contact messages", async () => {
