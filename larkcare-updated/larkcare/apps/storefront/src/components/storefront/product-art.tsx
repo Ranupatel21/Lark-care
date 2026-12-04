@@ -1,23 +1,15 @@
-import { Activity, Bandage, Boxes, FlaskConical, HeartPulse, Package, Scale, ShieldPlus, Stethoscope, TestTubeDiagonal, Wind } from "lucide-react";
+import { Activity, Boxes, Package, ShieldPlus, Stethoscope, TestTubeDiagonal, Wind } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const categoryIcons: Record<string, LucideIcon> = {
-  "medical-accessories-and-equipments": Package,
-  "medical-catheter": Stethoscope,
-  "medical-safety-cares": ShieldPlus,
-  "medical-product": Activity,
-  "surgical-suture": Bandage,
-  "medical-testing-kit": FlaskConical,
-  "rapid-test-kit": TestTubeDiagonal,
-  "medical-tape-and-bandage": Bandage,
-  "fetal-dopplers": HeartPulse,
-  "nebulizer-mask": Wind,
-  "weighing-scale": Scale,
-  "medical-reagent-kit": FlaskConical,
-  "nasal-cannulas": Wind,
-  "ortho-products": Activity,
-  "other-products": Boxes,
+  "infusion-therapy": Activity,
+  "anesthesia-respiratory-care": Wind,
+  "gastroenterology": Stethoscope,
+  "urology-nephrology": Package,
+  "surgery-drainage-system": ShieldPlus,
+  "miscellaneous": Boxes,
+  "rapid-diagnostic": TestTubeDiagonal,
 };
 
 export function ProductArt({ name, category, variant = 0, className }: { name: string; category?: string; variant?: number; className?: string }) {

@@ -1,1 +1,470 @@
-{}
+{
+ "infusion-set-standard": [
+  {
+   "src": "/products/infusion-therapy/infusion-set-standard/1.png",
+   "alt": "Infusion Set (Standard)"
+  }
+ ],
+ "infusion-set-premium": [
+  {
+   "src": "/products/infusion-therapy/infusion-set-premium/1.png",
+   "alt": "Infusion Set (Premium)"
+  }
+ ],
+ "blood-transfusion-set": [
+  {
+   "src": "/products/infusion-therapy/blood-transfusion-set/1.png",
+   "alt": "Blood Transfusion Set"
+  }
+ ],
+ "i-v-cannula": [
+  {
+   "src": "/products/infusion-therapy/i-v-cannula/1.png",
+   "alt": "I V Cannula"
+  }
+ ],
+ "measure-volume-set": [
+  {
+   "src": "/products/infusion-therapy/measure-volume-set/1.png",
+   "alt": "Measure Volume Set"
+  }
+ ],
+ "dial-flow-regulator": [
+  {
+   "src": "/products/infusion-therapy/dial-flow-regulator/1.png",
+   "alt": "Dial Flow Regulator"
+  }
+ ],
+ "extension-line": [
+  {
+   "src": "/products/infusion-therapy/extension-line/1.png",
+   "alt": "Extension Line"
+  }
+ ],
+ "pressure-monitoring-line": [
+  {
+   "src": "/products/infusion-therapy/pressure-monitoring-line/1.png",
+   "alt": "Pressure Monitoring Line"
+  }
+ ],
+ "codan-set": [
+  {
+   "src": "/products/infusion-therapy/codan-set/1.png",
+   "alt": "Codan Set"
+  }
+ ],
+ "a-v-fistula-needle": [
+  {
+   "src": "/products/infusion-therapy/a-v-fistula-needle/1.png",
+   "alt": "A V Fistula Needle"
+  }
+ ],
+ "nasal-cannula": [
+  {
+   "src": "/products/anesthesia-respiratory-care/nasal-cannula/1.png",
+   "alt": "Nasal Cannula"
+  }
+ ],
+ "oxygen-mask": [
+  {
+   "src": "/products/anesthesia-respiratory-care/oxygen-mask/1.png",
+   "alt": "Oxygen Mask"
+  }
+ ],
+ "high-concentration-mask": [
+  {
+   "src": "/products/anesthesia-respiratory-care/high-concentration-mask/1.png",
+   "alt": "High Concentration Mask"
+  }
+ ],
+ "nebuliser-mask-with-t-piece": [
+  {
+   "src": "/products/anesthesia-respiratory-care/nebuliser-mask-with-t-piece/1.png",
+   "alt": "Nebuliser Mask With T Piece"
+  }
+ ],
+ "nebuliser-mask": [
+  {
+   "src": "/products/anesthesia-respiratory-care/nebuliser-mask/1.png",
+   "alt": "Nebuliser Mask"
+  }
+ ],
+ "nebuliser-kit": [
+  {
+   "src": "/products/anesthesia-respiratory-care/nebuliser-kit/1.png",
+   "alt": "Nebuliser Kit"
+  }
+ ],
+ "multi-flow-venturi-mask": [
+  {
+   "src": "/products/anesthesia-respiratory-care/multi-flow-venturi-mask/1.png",
+   "alt": "Multi Flow Venturi Mask"
+  }
+ ],
+ "multi-flow-single-dial-venturi-mask": [
+  {
+   "src": "/products/anesthesia-respiratory-care/multi-flow-single-dial-venturi-mask/1.png",
+   "alt": "Multi Flow Single Dial Venturi Mask"
+  }
+ ],
+ "t-oxygenator": [
+  {
+   "src": "/products/anesthesia-respiratory-care/t-oxygenator/1.png",
+   "alt": "T-Oxygenator"
+  }
+ ],
+ "3-ball-spirometer": [
+  {
+   "src": "/products/anesthesia-respiratory-care/3-ball-spirometer/1.png",
+   "alt": "3 Ball Spirometer"
+  }
+ ],
+ "air-cushion-mask": [
+  {
+   "src": "/products/anesthesia-respiratory-care/air-cushion-mask/1.png",
+   "alt": "Air Cushion Mask"
+  }
+ ],
+ "bi-pap-mask": [
+  {
+   "src": "/products/anesthesia-respiratory-care/bi-pap-mask/1.png",
+   "alt": "Bi-Pap Mask"
+  }
+ ],
+ "catheter-mount": [
+  {
+   "src": "/products/anesthesia-respiratory-care/catheter-mount/1.png",
+   "alt": "Catheter Mount"
+  }
+ ],
+ "hme-filter": [
+  {
+   "src": "/products/anesthesia-respiratory-care/hme-filter/1.png",
+   "alt": "HME Filter"
+  }
+ ],
+ "bvf-filter": [
+  {
+   "src": "/products/anesthesia-respiratory-care/bvf-filter/1.png",
+   "alt": "BVF Filter"
+  }
+ ],
+ "hme-bvf-filter": [
+  {
+   "src": "/products/anesthesia-respiratory-care/hme-bvf-filter/1.png",
+   "alt": "HME / BVF Filter"
+  }
+ ],
+ "ventilator-circuit-plain": [
+  {
+   "src": "/products/anesthesia-respiratory-care/ventilator-circuit-plain/1.png",
+   "alt": "Ventilator Circuit (Plain)"
+  }
+ ],
+ "ventilator-circuit-swt": [
+  {
+   "src": "/products/anesthesia-respiratory-care/ventilator-circuit-swt/1.png",
+   "alt": "Ventilator Circuit (SWT)"
+  }
+ ],
+ "ventilator-circuit-dwt": [
+  {
+   "src": "/products/anesthesia-respiratory-care/ventilator-circuit-dwt/1.png",
+   "alt": "Ventilator Circuit (DWT)"
+  }
+ ],
+ "ventilator-kit": [
+  {
+   "src": "/products/anesthesia-respiratory-care/ventilator-kit/1.png",
+   "alt": "Ventilator Kit"
+  }
+ ],
+ "bain-circuit": [
+  {
+   "src": "/products/anesthesia-respiratory-care/bain-circuit/1.png",
+   "alt": "Bain Circuit"
+  }
+ ],
+ "guedel-airways": [
+  {
+   "src": "/products/anesthesia-respiratory-care/guedel-airways/1.png",
+   "alt": "Guedel Airways"
+  }
+ ],
+ "ambu-bag-silicone": [
+  {
+   "src": "/products/anesthesia-respiratory-care/ambu-bag-silicone/1.png",
+   "alt": "Ambu Bag (Silicone)"
+  }
+ ],
+ "e-t-tube-plain": [
+  {
+   "src": "/products/anesthesia-respiratory-care/e-t-tube-plain/1.png",
+   "alt": "E T Tube Plain"
+  }
+ ],
+ "e-t-tube-cuffed": [
+  {
+   "src": "/products/anesthesia-respiratory-care/e-t-tube-cuffed/1.png",
+   "alt": "E T Tube Cuffed"
+  }
+ ],
+ "re-inforced-e-t-tube": [
+  {
+   "src": "/products/anesthesia-respiratory-care/re-inforced-e-t-tube/1.png",
+   "alt": "Re-Inforced E.T. Tube"
+  }
+ ],
+ "central-venous-catheter-cvc": [
+  {
+   "src": "/products/anesthesia-respiratory-care/central-venous-catheter-cvc/1.png",
+   "alt": "Central Venous Catheter (CVC)"
+  }
+ ],
+ "laryngeal-mask": [
+  {
+   "src": "/products/anesthesia-respiratory-care/laryngeal-mask/1.png",
+   "alt": "Laryngeal Mask"
+  }
+ ],
+ "infant-feeding-tube": [
+  {
+   "src": "/products/gastroenterology/infant-feeding-tube/1.png",
+   "alt": "Infant Feeding Tube"
+  }
+ ],
+ "mucus-extractor": [
+  {
+   "src": "/products/gastroenterology/mucus-extractor/1.png",
+   "alt": "Mucus Extractor"
+  }
+ ],
+ "ryels-tube": [
+  {
+   "src": "/products/gastroenterology/ryels-tube/1.png",
+   "alt": "Ryels Tube"
+  }
+ ],
+ "tur-set": [
+  {
+   "src": "/products/urology-nephrology/tur-set/1.png",
+   "alt": "TUR Set"
+  }
+ ],
+ "nelaton-catheter": [
+  {
+   "src": "/products/urology-nephrology/nelaton-catheter/1.png",
+   "alt": "Nelaton Catheter"
+  }
+ ],
+ "folleys-catheter": [
+  {
+   "src": "/products/urology-nephrology/folleys-catheter/1.png",
+   "alt": "Folleys Catheter"
+  }
+ ],
+ "d-j-stent": [
+  {
+   "src": "/products/urology-nephrology/d-j-stent/1.png",
+   "alt": "D J Stent"
+  }
+ ],
+ "urethral-catheter": [
+  {
+   "src": "/products/urology-nephrology/urethral-catheter/1.png",
+   "alt": "Urethral Catheter"
+  }
+ ],
+ "hemodialysis-catheter-kit": [
+  {
+   "src": "/products/urology-nephrology/hemodialysis-catheter-kit/1.png",
+   "alt": "Hemodialysis Catheter Kit"
+  }
+ ],
+ "femoral-catheter": [
+  {
+   "src": "/products/urology-nephrology/femoral-catheter/1.png",
+   "alt": "Femoral Catheter"
+  }
+ ],
+ "blood-tubing-set": [
+  {
+   "src": "/products/urology-nephrology/blood-tubing-set/1.png",
+   "alt": "Blood Tubing Set"
+  }
+ ],
+ "urometer-with-urine-bag": [
+  {
+   "src": "/products/urology-nephrology/urometer-with-urine-bag/1.png",
+   "alt": "Urometer With Urine Bag"
+  }
+ ],
+ "urine-bag": [
+  {
+   "src": "/products/urology-nephrology/urine-bag/1.png",
+   "alt": "Urine Bag"
+  }
+ ],
+ "pcn-catheter": [
+  {
+   "src": "/products/urology-nephrology/pcn-catheter/1.png",
+   "alt": "PCN Catheter"
+  }
+ ],
+ "pigtail-catheter": [
+  {
+   "src": "/products/urology-nephrology/pigtail-catheter/1.png",
+   "alt": "Pigtail Catheter"
+  }
+ ],
+ "guide-wire": [
+  {
+   "src": "/products/urology-nephrology/guide-wire/1.png",
+   "alt": "Guide Wire"
+  }
+ ],
+ "transducer-protector": [
+  {
+   "src": "/products/urology-nephrology/transducer-protector/1.png",
+   "alt": "Transducer Protector"
+  }
+ ],
+ "nephrostomy-kit": [
+  {
+   "src": "/products/urology-nephrology/nephrostomy-kit/1.png",
+   "alt": "Nephrostomy Kit"
+  }
+ ],
+ "thoracic-drainage-trocar-catheter": [
+  {
+   "src": "/products/surgery-drainage-system/thoracic-drainage-trocar-catheter/1.png",
+   "alt": "Thoracic Drainage / Trocar Catheter"
+  }
+ ],
+ "closed-wound-suction-set-mini-wound-suction-set": [
+  {
+   "src": "/products/surgery-drainage-system/closed-wound-suction-set-mini-wound-suction-set/1.png",
+   "alt": "Closed Wound Suction Set / Mini Wound Suction Set"
+  }
+ ],
+ "silicone-drainage-system": [
+  {
+   "src": "/products/surgery-drainage-system/silicone-drainage-system/1.png",
+   "alt": "Silicone Drainage System"
+  }
+ ],
+ "yankauer-suction-set": [
+  {
+   "src": "/products/surgery-drainage-system/yankauer-suction-set/1.png",
+   "alt": "Yankauer Suction Set"
+  }
+ ],
+ "abdominal-drainage-kit": [
+  {
+   "src": "/products/surgery-drainage-system/abdominal-drainage-kit/1.png",
+   "alt": "Abdominal Drainage Kit"
+  }
+ ],
+ "fogarty-catheter": [
+  {
+   "src": "/products/surgery-drainage-system/fogarty-catheter/1.png",
+   "alt": "Fogarty Catheter"
+  }
+ ],
+ "water-seal-drainage-system-icd-bag": [
+  {
+   "src": "/products/surgery-drainage-system/water-seal-drainage-system-icd-bag/1.png",
+   "alt": "Water Seal Drainage System / ICD Bag"
+  }
+ ],
+ "introducer-needle": [
+  {
+   "src": "/products/surgery-drainage-system/introducer-needle/1.png",
+   "alt": "Introducer Needle"
+  }
+ ],
+ "suction-catheter": [
+  {
+   "src": "/products/surgery-drainage-system/suction-catheter/1.png",
+   "alt": "Suction Catheter"
+  }
+ ],
+ "cord-clamp": [
+  {
+   "src": "/products/surgery-drainage-system/cord-clamp/1.png",
+   "alt": "Cord Clamp"
+  }
+ ],
+ "surgical-gloves": [
+  {
+   "src": "/products/miscellaneous/surgical-gloves/1.png",
+   "alt": "Surgical Gloves"
+  }
+ ],
+ "examination-gloves": [
+  {
+   "src": "/products/miscellaneous/examination-gloves/1.png",
+   "alt": "Examination Gloves"
+  }
+ ],
+ "nebuliser-compressor-machine": [
+  {
+   "src": "/products/miscellaneous/nebuliser-compressor-machine/1.png",
+   "alt": "Nebuliser Compressor Machine"
+  }
+ ],
+ "oxygen-flow-meter": [
+  {
+   "src": "/products/miscellaneous/oxygen-flow-meter/1.png",
+   "alt": "Oxygen Flow Meter"
+  }
+ ],
+ "blood-pressure-instrument": [
+  {
+   "src": "/products/miscellaneous/blood-pressure-instrument/1.png",
+   "alt": "Blood Pressure Instrument"
+  }
+ ],
+ "biopsy-gun": [
+  {
+   "src": "/products/miscellaneous/biopsy-gun/1.png",
+   "alt": "Biopsy Gun"
+  }
+ ],
+ "skin-stapler": [
+  {
+   "src": "/products/miscellaneous/skin-stapler/1.png",
+   "alt": "Skin Stapler"
+  }
+ ],
+ "cautery-pencil": [
+  {
+   "src": "/products/miscellaneous/cautery-pencil/1.png",
+   "alt": "Cautery Pencil"
+  }
+ ],
+ "epidural-kit": [
+  {
+   "src": "/products/miscellaneous/epidural-kit/1.png",
+   "alt": "Epidural Kit"
+  }
+ ],
+ "spinal-needle": [
+  {
+   "src": "/products/miscellaneous/spinal-needle/1.png",
+   "alt": "Spinal Needle"
+  }
+ ],
+ "bougie": [
+  {
+   "src": "/products/miscellaneous/bougie/1.png",
+   "alt": "Bougie"
+  }
+ ],
+ "id-belt": [
+  {
+   "src": "/products/miscellaneous/id-belt/1.png",
+   "alt": "ID Belt"
+  }
+ ]
+}

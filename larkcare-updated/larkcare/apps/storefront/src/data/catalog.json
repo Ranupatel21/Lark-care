@@ -1,156 +1,666 @@
 {
- "source": "https://www.larkcare.in/",
- "verifiedOn": "2026-11-21",
- "notes": "Subcategories: none exist on the live site (Category -> Product only). \"Other Products\" groups the 15 products the live site lists directly under Products without a category.",
+ "source": "Life-O-Line Technologist product brochure (categories & products) + astamdiagno.com (Rapid Diagnostic)",
+ "verifiedOn": "2026-12-04",
+ "notes": "Categories and products follow the Life-O-Line brochure exactly (6 categories, no subcategories in the brochure). Rapid Diagnostic and its 5 subcategories follow astamdiagno.com. Product photos for the brochure items are extracted from the brochure PDF.",
  "categories": [
   {
-   "slug": "medical-accessories-and-equipments",
-   "name": "Medical Accessories And Equipments",
-   "shortName": "Medical equipment",
-   "description": null,
-   "sourceUrl": "https://www.larkcare.in/medical-accessories-and-equipments.htm",
-   "subcategories": []
-  },
-  {
-   "slug": "medical-catheter",
-   "name": "Medical Catheter",
-   "shortName": "Catheters",
-   "description": null,
-   "sourceUrl": "https://www.larkcare.in/medical-catheter.htm",
-   "subcategories": []
-  },
-  {
-   "slug": "medical-safety-cares",
-   "name": "Medical Safety Cares",
-   "shortName": "Safety & care",
-   "description": null,
-   "sourceUrl": "https://www.larkcare.in/medical-safety-cares.htm",
-   "subcategories": []
-  },
-  {
-   "slug": "medical-product",
-   "name": "Medical Product",
-   "shortName": "Medical products",
-   "description": null,
-   "sourceUrl": "https://www.larkcare.in/medical-product.htm",
-   "subcategories": []
-  },
-  {
-   "slug": "surgical-suture",
-   "name": "Surgical Suture",
-   "shortName": "Sutures",
-   "description": null,
-   "sourceUrl": "https://www.larkcare.in/surgical-suture.htm",
-   "subcategories": []
-  },
-  {
-   "slug": "medical-testing-kit",
-   "name": "Medical Testing Kit",
-   "shortName": "Testing kits",
-   "description": null,
-   "sourceUrl": "https://www.larkcare.in/medical-testing-kit.htm",
-   "subcategories": []
-  },
-  {
-   "slug": "rapid-test-kit",
-   "name": "Rapid Test Kit",
-   "shortName": "Rapid tests",
-   "description": null,
-   "sourceUrl": "https://www.larkcare.in/rapid-test-kit.htm",
-   "subcategories": []
-  },
-  {
-   "slug": "medical-tape-and-bandage",
-   "name": "Medical Tape And Bandage",
-   "shortName": "Tape & bandage",
-   "description": null,
-   "sourceUrl": "https://www.larkcare.in/medical-tape-and-bandage.htm",
-   "subcategories": []
-  },
-  {
-   "slug": "fetal-dopplers",
-   "name": "Fetal Dopplers",
-   "shortName": "Fetal dopplers",
-   "description": null,
-   "sourceUrl": "https://www.larkcare.in/fetal-dopplers.htm",
-   "subcategories": []
-  },
-  {
-   "slug": "nebulizer-mask",
-   "name": "Nebulizer Mask",
-   "shortName": "Nebulizer masks",
-   "description": null,
-   "sourceUrl": "https://www.larkcare.in/nebulizer-mask.htm",
-   "subcategories": []
-  },
-  {
-   "slug": "weighing-scale",
-   "name": "Weighing Scale",
-   "shortName": "Scales",
-   "description": null,
-   "sourceUrl": "https://www.larkcare.in/weighing-scale.htm",
-   "subcategories": []
-  },
-  {
-   "slug": "medical-reagent-kit",
-   "name": "Medical Reagent Kit",
-   "shortName": "Reagent kits",
-   "description": null,
-   "sourceUrl": "https://www.larkcare.in/medical-reagent-kit.htm",
-   "subcategories": []
-  },
-  {
-   "slug": "nasal-cannulas",
-   "name": "Nasal Cannulas",
-   "shortName": "Nasal cannulas",
-   "description": null,
-   "sourceUrl": "https://www.larkcare.in/nasal-cannulas.htm",
-   "subcategories": []
-  },
-  {
-   "slug": "ortho-products",
-   "name": "Ortho Products",
-   "shortName": "Orthopaedic products",
-   "description": null,
-   "sourceUrl": "https://www.larkcare.in/ortho-products.htm",
-   "subcategories": []
-  },
-  {
-   "slug": "other-products",
-   "name": "Other Products",
-   "shortName": "Other products",
+   "slug": "infusion-therapy",
+   "name": "Infusion Therapy",
+   "shortName": "Infusion Therapy",
    "description": null,
    "sourceUrl": null,
    "subcategories": []
+  },
+  {
+   "slug": "anesthesia-respiratory-care",
+   "name": "Anesthesia & Respiratory Care",
+   "shortName": "Anesthesia & Respiratory",
+   "description": null,
+   "sourceUrl": null,
+   "subcategories": []
+  },
+  {
+   "slug": "gastroenterology",
+   "name": "Gastroenterology",
+   "shortName": "Gastroenterology",
+   "description": null,
+   "sourceUrl": null,
+   "subcategories": []
+  },
+  {
+   "slug": "urology-nephrology",
+   "name": "Urology & Nephrology",
+   "shortName": "Urology & Nephrology",
+   "description": null,
+   "sourceUrl": null,
+   "subcategories": []
+  },
+  {
+   "slug": "surgery-drainage-system",
+   "name": "Surgery & Drainage System",
+   "shortName": "Surgery & Drainage",
+   "description": null,
+   "sourceUrl": null,
+   "subcategories": []
+  },
+  {
+   "slug": "miscellaneous",
+   "name": "Miscellaneous",
+   "shortName": "Miscellaneous",
+   "description": null,
+   "sourceUrl": null,
+   "subcategories": []
+  },
+  {
+   "slug": "rapid-diagnostic",
+   "name": "Rapid Diagnostic",
+   "shortName": "Rapid Diagnostic",
+   "description": "Rapid diagnostic test kits for infection, cardiac markers, fertility, urine and tumour markers.",
+   "sourceUrl": "https://www.astamdiagno.com/rapid-test-kit/",
+   "subcategories": [
+    {
+     "slug": "infection",
+     "name": "Infection"
+    },
+    {
+     "slug": "cardiac-markers",
+     "name": "Cardiac Markers"
+    },
+    {
+     "slug": "fertility",
+     "name": "Fertility"
+    },
+    {
+     "slug": "urine",
+     "name": "Urine"
+    },
+    {
+     "slug": "tumour-markers",
+     "name": "Tumour Markers"
+    }
+   ]
   }
  ],
  "products": [
   {
-   "slug": "bains-circuit",
-   "name": "Bains Circuit",
-   "category": "medical-accessories-and-equipments",
+   "slug": "infusion-set-standard",
+   "name": "Infusion Set (Standard)",
+   "category": "infusion-therapy",
    "subcategory": null,
-   "description": null,
+   "description": "Without air vent spike, approx. 20 drops/ml.",
+   "specifications": [],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "infusion-set-premium",
+   "name": "Infusion Set (Premium)",
+   "category": "infusion-therapy",
+   "subcategory": null,
+   "description": "With air vent spike and bacteria-retention air inlet with snap-on cap. \"Y\" injection port designed for multiple injection. Latex free.",
+   "specifications": [],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "blood-transfusion-set",
+   "name": "Blood Transfusion Set",
+   "category": "infusion-therapy",
+   "subcategory": null,
+   "description": "Single drip chamber, latex bulb with \"Y\" connector.",
+   "specifications": [],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "i-v-cannula",
+   "name": "I V Cannula",
+   "category": "infusion-therapy",
+   "subcategory": null,
+   "description": "With wings and injection port.",
    "specifications": [
     {
-     "label": "Material",
-     "value": "Rubber, silicon"
+     "label": "Sizes",
+     "value": "14G to 26G"
     },
     {
-     "label": "Diameter",
-     "value": "20–30 mm"
-    },
+     "label": "Common sizes",
+     "value": "18G, 20G, 22G, 24G"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "measure-volume-set",
+   "name": "Measure Volume Set",
+   "category": "infusion-therapy",
+   "subcategory": null,
+   "description": "110 ml and 150 ml cylinder with calibrated measuring chamber with blood marking scale. Approx. 60 drops/ml. Soft and kink-resistant tubing.",
+   "specifications": [
     {
-     "label": "Portable",
-     "value": "Yes"
-    },
+     "label": "Capacity",
+     "value": "110 ml & 150 ml"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "dial-flow-regulator",
+   "name": "Dial Flow Regulator",
+   "category": "infusion-therapy",
+   "subcategory": null,
+   "description": "With or without I V set. Flow control of I V fluids with a range of 5 to 250 ml/hr, with \"Y\" injection port. Soft and kink-resistant tubing.",
+   "specifications": [],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "extension-line",
+   "name": "Extension Line",
+   "category": "infusion-therapy",
+   "subcategory": null,
+   "description": "With or without 3-way stop cock. For pressures of 65 PSI.",
+   "specifications": [
     {
-     "label": "Bladder capacity",
-     "value": "500–1000 ml"
-    },
+     "label": "Length",
+     "value": "10 cm to 200 cm"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "pressure-monitoring-line",
+   "name": "Pressure Monitoring Line",
+   "category": "infusion-therapy",
+   "subcategory": null,
+   "description": "With male-to-male and male-to-female connector. Kink-resistant tubing, 800 PSI.",
+   "specifications": [
     {
-     "label": "Pipe length",
-     "value": "1–2 m"
+     "label": "Length",
+     "value": "50 cm to 200 cm"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "codan-set",
+   "name": "Codan Set",
+   "category": "infusion-therapy",
+   "subcategory": null,
+   "description": "With 0.2 micron I V inline filter to prevent particles, entrapped air, bacteria and fungi passing into the venous system. DEHP free, latex free.",
+   "specifications": [],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "a-v-fistula-needle",
+   "name": "A V Fistula Needle",
+   "category": "infusion-therapy",
+   "subcategory": null,
+   "description": "Needle to minimise interruption of blood flow. Stainless steel needle with DEHP-free tubing.",
+   "specifications": [
+    {
+     "label": "Sizes",
+     "value": "15G, 16G, 17G"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "nasal-cannula",
+   "name": "Nasal Cannula",
+   "category": "anesthesia-respiratory-care",
+   "subcategory": null,
+   "description": "Kink-resistant tubing with star lumen, 200 cm length.",
+   "specifications": [
+    {
+     "label": "Variants",
+     "value": "Adult / Paediatric / Neonatal"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "oxygen-mask",
+   "name": "Oxygen Mask",
+   "category": "anesthesia-respiratory-care",
+   "subcategory": null,
+   "description": "Kink-resistant tubing with star lumen and swivel connector for patient comfort.",
+   "specifications": [
+    {
+     "label": "Variants",
+     "value": "Adult / Paediatric"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "high-concentration-mask",
+   "name": "High Concentration Mask",
+   "category": "anesthesia-respiratory-care",
+   "subcategory": null,
+   "description": "Kink-resistant tubing with star lumen and reservoir bag.",
+   "specifications": [
+    {
+     "label": "Variants",
+     "value": "Adult / Paediatric"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "nebuliser-mask-with-t-piece",
+   "name": "Nebuliser Mask With T Piece",
+   "category": "anesthesia-respiratory-care",
+   "subcategory": null,
+   "description": "With chamber, mouth and T piece and kink-resistant tubing. Also suitable with ventilator circuit for nebulisation.",
+   "specifications": [],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "nebuliser-mask",
+   "name": "Nebuliser Mask",
+   "category": "anesthesia-respiratory-care",
+   "subcategory": null,
+   "description": "With mask, chamber and tubing.",
+   "specifications": [
+    {
+     "label": "Variants",
+     "value": "Adult / Paediatric"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "nebuliser-kit",
+   "name": "Nebuliser Kit",
+   "category": "anesthesia-respiratory-care",
+   "subcategory": null,
+   "description": "Complete set of mask, chamber, tubing, mouth piece and T piece with star lumen tubing.",
+   "specifications": [
+    {
+     "label": "Variants",
+     "value": "Adult / Paediatric"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "multi-flow-venturi-mask",
+   "name": "Multi Flow Venturi Mask",
+   "category": "anesthesia-respiratory-care",
+   "subcategory": null,
+   "description": "With different oxygen connectors in adult and paediatric masks, with kink-resistant tubing.",
+   "specifications": [
+    {
+     "label": "Variants",
+     "value": "Adult / Paediatric"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "multi-flow-single-dial-venturi-mask",
+   "name": "Multi Flow Single Dial Venturi Mask",
+   "category": "anesthesia-respiratory-care",
+   "subcategory": null,
+   "description": "Single dial venturi mask with kink-resistant star lumen tube and rotating 3-connector, all % control.",
+   "specifications": [
+    {
+     "label": "Variants",
+     "value": "Adult / Child"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "t-oxygenator",
+   "name": "T-Oxygenator",
+   "category": "anesthesia-respiratory-care",
+   "subcategory": null,
+   "description": "With or without tubing and venturi valve. With T piece of 22 mm and 15 cm, suction port and 40%, 60% oxygen connectors.",
+   "specifications": [],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "3-ball-spirometer",
+   "name": "3 Ball Spirometer",
+   "category": "anesthesia-respiratory-care",
+   "subcategory": null,
+   "description": "Breathing exerciser with 3 stages.",
+   "specifications": [
+    {
+     "label": "Volumes",
+     "value": "600 cc, 900 cc & 1200 cc"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "air-cushion-mask",
+   "name": "Air Cushion Mask",
+   "category": "anesthesia-respiratory-care",
+   "subcategory": null,
+   "description": "With PVC material and colour-code rings.",
+   "specifications": [
+    {
+     "label": "Sizes",
+     "value": "0 to 5"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "bi-pap-mask",
+   "name": "Bi-Pap Mask",
+   "category": "anesthesia-respiratory-care",
+   "subcategory": null,
+   "description": "With harness belt in all sizes.",
+   "specifications": [
+    {
+     "label": "Sizes",
+     "value": "Small / Medium / Large"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "catheter-mount",
+   "name": "Catheter Mount",
+   "category": "anesthesia-respiratory-care",
+   "subcategory": null,
+   "description": "Compatible with ET tube.",
+   "specifications": [
+    {
+     "label": "Variants",
+     "value": "Adult / Paediatric, Standard & Expandable"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "hme-filter",
+   "name": "HME Filter",
+   "category": "anesthesia-respiratory-care",
+   "subcategory": null,
+   "description": "Heat moisture exchanger with CO2 monitoring port.",
+   "specifications": [
+    {
+     "label": "Variants",
+     "value": "Adult / Paediatric"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "bvf-filter",
+   "name": "BVF Filter",
+   "category": "anesthesia-respiratory-care",
+   "subcategory": null,
+   "description": "With 0.02 micron different layers of filters.",
+   "specifications": [
+    {
+     "label": "Variants",
+     "value": "Adult / Paediatric"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "hme-bvf-filter",
+   "name": "HME / BVF Filter",
+   "category": "anesthesia-respiratory-care",
+   "subcategory": null,
+   "description": "Heat moisture exchanger with bacterial viral filter and CO2 port.",
+   "specifications": [
+    {
+     "label": "Variants",
+     "value": "Adult / Paediatric"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "ventilator-circuit-plain",
+   "name": "Ventilator Circuit (Plain)",
+   "category": "anesthesia-respiratory-care",
+   "subcategory": null,
+   "description": "Corrugated tubing of 1.6 m length, with or without \"L\" connector.",
+   "specifications": [
+    {
+     "label": "Variants",
+     "value": "Adult / Paediatric / Neonatal"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "ventilator-circuit-swt",
+   "name": "Ventilator Circuit (SWT)",
+   "category": "anesthesia-respiratory-care",
+   "subcategory": null,
+   "description": "Corrugated tubing of 1.6 m length, with or without \"L\" connector. With single water trap chamber.",
+   "specifications": [
+    {
+     "label": "Variants",
+     "value": "Adult / Paediatric"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "ventilator-circuit-dwt",
+   "name": "Ventilator Circuit (DWT)",
+   "category": "anesthesia-respiratory-care",
+   "subcategory": null,
+   "description": "Corrugated tubing of 1.6 m length, with or without \"L\" connector. With double water trap chamber.",
+   "specifications": [
+    {
+     "label": "Variants",
+     "value": "Adult / Paediatric"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "ventilator-kit",
+   "name": "Ventilator Kit",
+   "category": "anesthesia-respiratory-care",
+   "subcategory": null,
+   "description": "Corrugated tubing of 1.6 m length, with or without \"L\" connector (plain, SWT & DWT), with breathing filter and swivel mount catheter.",
+   "specifications": [
+    {
+     "label": "Variants",
+     "value": "Adult / Paediatric / Neonatal"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "bain-circuit",
+   "name": "Bain Circuit",
+   "category": "anesthesia-respiratory-care",
+   "subcategory": null,
+   "description": "With rebreathing bag (2.0 L & 500 ml), oxygen tubing and corrugated pipe with ET tube connectors.",
+   "specifications": [
+    {
+     "label": "Variants",
+     "value": "Adult / Paediatric"
     }
    ],
    "moq": 50,
@@ -158,67 +668,717 @@
    "price": 220,
    "currency": "INR",
    "quoteOnly": false,
-   "sourceUrl": "https://www.larkcare.in/bains-circuit.htm",
-   "imageSources": [
-    "https://2.wlimg.com/product_images/bc-full/2024/6/8716357/bains-circuit-1719641119-7499320.jpeg"
-   ]
+   "sourceUrl": null,
+   "imageSources": []
   },
   {
-   "slug": "clear-wire-guide-wire",
-   "name": "Clear Wire Guide Wire",
-   "category": "medical-accessories-and-equipments",
+   "slug": "guedel-airways",
+   "name": "Guedel Airways",
+   "category": "anesthesia-respiratory-care",
    "subcategory": null,
-   "description": null,
+   "description": "Airway path with colour coding for identification.",
    "specifications": [
-    {
-     "label": "Brand",
-     "value": "Newtech Medical"
-    },
-    {
-     "label": "Length",
-     "value": "260 cm"
-    },
     {
      "label": "Sizes",
-     "value": "0.018–0.038 inch"
-    },
-    {
-     "label": "Tip configuration",
-     "value": "J tip"
+     "value": "000 to 5"
     }
    ],
-   "moq": 100,
-   "unit": "Piece",
-   "price": 240,
-   "currency": "INR",
-   "quoteOnly": false,
-   "sourceUrl": "https://www.larkcare.in/clear-wire-guide-wire.htm",
-   "imageSources": [
-    "https://2.wlimg.com/product_images/bc-full/2024/6/8716357/clear-wire-guide-wire-1719641411-7499331.jpeg"
-   ]
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
   },
   {
-   "slug": "compressor-nebulizer-machine",
-   "name": "Compressor Nebulizer Machine",
-   "category": "medical-accessories-and-equipments",
+   "slug": "ambu-bag-silicone",
+   "name": "Ambu Bag (Silicone)",
+   "category": "anesthesia-respiratory-care",
    "subcategory": null,
-   "description": null,
+   "description": "Silicone resuscitator, star lumen tubing, reservoir bag, silicone mask and pressure valve.",
    "specifications": [
     {
-     "label": "Drive type",
-     "value": "Electric"
+     "label": "Variants",
+     "value": "Adult / Paediatric / Neonatal"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "e-t-tube-plain",
+   "name": "E T Tube Plain",
+   "category": "anesthesia-respiratory-care",
+   "subcategory": null,
+   "description": "PVC tubing with high volume and low pressure.",
+   "specifications": [
+    {
+     "label": "Sizes",
+     "value": "2 to 5.5"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "e-t-tube-cuffed",
+   "name": "E T Tube Cuffed",
+   "category": "anesthesia-respiratory-care",
+   "subcategory": null,
+   "description": "With soft cuff based on high volume and low pressure.",
+   "specifications": [
+    {
+     "label": "Sizes",
+     "value": "5 to 9"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "re-inforced-e-t-tube",
+   "name": "Re-Inforced E.T. Tube",
+   "category": "anesthesia-respiratory-care",
+   "subcategory": null,
+   "description": "Reinforced E.T. tube, cuffed and plain, available in various sizes.",
+   "specifications": [
+    {
+     "label": "Sizes",
+     "value": "5.0 to 8.5 FG"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "central-venous-catheter-cvc",
+   "name": "Central Venous Catheter (CVC)",
+   "category": "anesthesia-respiratory-care",
+   "subcategory": null,
+   "description": "Made of specially formulated polyurethane providing strength and longevity during insertion; softens at body temperature.",
+   "specifications": [
+    {
+     "label": "Variants",
+     "value": "Single / Double / Triple lumen"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "laryngeal-mask",
+   "name": "Laryngeal Mask",
+   "category": "anesthesia-respiratory-care",
+   "subcategory": null,
+   "description": "PVC material with 15 mm connector.",
+   "specifications": [
+    {
+     "label": "Sizes",
+     "value": "1 to 5"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "infant-feeding-tube",
+   "name": "Infant Feeding Tube",
+   "category": "gastroenterology",
+   "subcategory": null,
+   "description": "For neonatal and paediatric feeding.",
+   "specifications": [
+    {
+     "label": "Sizes",
+     "value": "5 FG to 10 FG"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "mucus-extractor",
+   "name": "Mucus Extractor",
+   "category": "gastroenterology",
+   "subcategory": null,
+   "description": "For collecting mucus specimen.",
+   "specifications": [],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "ryels-tube",
+   "name": "Ryels Tube",
+   "category": "gastroenterology",
+   "subcategory": null,
+   "description": "For nutrition and intestinal secretion.",
+   "specifications": [
+    {
+     "label": "Sizes",
+     "value": "6 FG to 24 FG"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "tur-set",
+   "name": "TUR Set",
+   "category": "urology-nephrology",
+   "subcategory": null,
+   "description": "For irrigation during TURP process.",
+   "specifications": [],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "nelaton-catheter",
+   "name": "Nelaton Catheter",
+   "category": "urology-nephrology",
+   "subcategory": null,
+   "description": "For short-term catheterisation for male.",
+   "specifications": [
+    {
+     "label": "Sizes",
+     "value": "6 to 24 FG"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "folleys-catheter",
+   "name": "Folleys Catheter",
+   "category": "urology-nephrology",
+   "subcategory": null,
+   "description": "2-way / 3-way, latex and silicone Foley balloon catheter.",
+   "specifications": [
+    {
+     "label": "Sizes",
+     "value": "12 to 24 FG"
     },
     {
-     "label": "Model",
-     "value": "Gent X nebulizer"
+     "label": "Variants",
+     "value": "2 Way / 3 Way, Latex & Silicone"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "d-j-stent",
+   "name": "D J Stent",
+   "category": "urology-nephrology",
+   "subcategory": null,
+   "description": "Short and long-term connection of urethra and bladder.",
+   "specifications": [
+    {
+     "label": "Variants",
+     "value": "Closed & Open Tip"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "urethral-catheter",
+   "name": "Urethral Catheter",
+   "category": "urology-nephrology",
+   "subcategory": null,
+   "description": "Short-term catheterisation for female.",
+   "specifications": [
+    {
+     "label": "Sizes",
+     "value": "10 to 14 FG"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "hemodialysis-catheter-kit",
+   "name": "Hemodialysis Catheter Kit",
+   "category": "urology-nephrology",
+   "subcategory": null,
+   "description": "Made with polyurethane material for strength during process, with jugular / straight tip.",
+   "specifications": [
+    {
+     "label": "Variants",
+     "value": "Single / Double / Triple"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "femoral-catheter",
+   "name": "Femoral Catheter",
+   "category": "urology-nephrology",
+   "subcategory": null,
+   "description": "Soft tip, small rotating fixation wing, available in a variety of lengths, sizes and shapes.",
+   "specifications": [],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "blood-tubing-set",
+   "name": "Blood Tubing Set",
+   "category": "urology-nephrology",
+   "subcategory": null,
+   "description": "Highly flexible and optimum quality blood tubing set for nephrology.",
+   "specifications": [],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "urometer-with-urine-bag",
+   "name": "Urometer With Urine Bag",
+   "category": "urology-nephrology",
+   "subcategory": null,
+   "description": "Urine bag with urometer designed for urine measurement on an hourly basis during examination; available with sampling port and \"T\" outlet valve.",
+   "specifications": [],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "urine-bag",
+   "name": "Urine Bag",
+   "category": "urology-nephrology",
+   "subcategory": null,
+   "description": "With non-return valve and 2000 ml capacity.",
+   "specifications": [
+    {
+     "label": "Variants",
+     "value": "Super / Premium / Deluxe"
     },
     {
-     "label": "Operation mode",
-     "value": "Portable"
-    },
+     "label": "Capacity",
+     "value": "2000 ml"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "pcn-catheter",
+   "name": "PCN Catheter",
+   "category": "urology-nephrology",
+   "subcategory": null,
+   "description": "Percutaneous nephrostomy catheter available with or without needle. Durable with superior biocompatibility.",
+   "specifications": [
     {
-     "label": "Application",
-     "value": "Nebulization"
+     "label": "Sizes",
+     "value": "8, 10 & 12 F"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "pigtail-catheter",
+   "name": "Pigtail Catheter",
+   "category": "urology-nephrology",
+   "subcategory": null,
+   "description": "Highly radiopaque for better visualisation, tapered at both ends for easy insertion.",
+   "specifications": [
+    {
+     "label": "Sizes",
+     "value": "8, 10 & 12 F"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "guide-wire",
+   "name": "Guide Wire",
+   "category": "urology-nephrology",
+   "subcategory": null,
+   "description": "PTFE-coated or Nitinol guide wire available in various sizes.",
+   "specifications": [
+    {
+     "label": "Variants",
+     "value": "PTFE / Nitinol"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "transducer-protector",
+   "name": "Transducer Protector",
+   "category": "urology-nephrology",
+   "subcategory": null,
+   "description": "Durable and fine-finish transducer protector for haemodialysis.",
+   "specifications": [],
+   "moq": 100,
+   "unit": "Piece",
+   "price": 5.5,
+   "currency": "INR",
+   "quoteOnly": false,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "nephrostomy-kit",
+   "name": "Nephrostomy Kit",
+   "category": "urology-nephrology",
+   "subcategory": null,
+   "description": "Nephrostomy set used for percutaneous placement of a pigtail or malecot catheter in the renal pelvis for nephrostomy drainage.",
+   "specifications": [],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "thoracic-drainage-trocar-catheter",
+   "name": "Thoracic Drainage / Trocar Catheter",
+   "category": "surgery-drainage-system",
+   "subcategory": null,
+   "description": "Trocar with catheter for placement and handling.",
+   "specifications": [
+    {
+     "label": "Sizes",
+     "value": "8 to 40"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "closed-wound-suction-set-mini-wound-suction-set",
+   "name": "Closed Wound Suction Set / Mini Wound Suction Set",
+   "category": "surgery-drainage-system",
+   "subcategory": null,
+   "description": "Universal trocar and X-ray opaque line on the catheter. Also available in mini size for paediatric use.",
+   "specifications": [
+    {
+     "label": "Sizes",
+     "value": "6 to 18"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "silicone-drainage-system",
+   "name": "Silicone Drainage System",
+   "category": "surgery-drainage-system",
+   "subcategory": null,
+   "description": "For drainage after thoracic surgery.",
+   "specifications": [
+    {
+     "label": "Sizes",
+     "value": "8 to 40"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "yankauer-suction-set",
+   "name": "Yankauer Suction Set",
+   "category": "surgery-drainage-system",
+   "subcategory": null,
+   "description": "Handle with siliconised tubing for suction of fluids.",
+   "specifications": [
+    {
+     "label": "Variants",
+     "value": "Plain Tip / Crown Tip"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "abdominal-drainage-kit",
+   "name": "Abdominal Drainage Kit",
+   "category": "surgery-drainage-system",
+   "subcategory": null,
+   "description": "Soft catheter with collection bag capacity of 2000 ml.",
+   "specifications": [
+    {
+     "label": "Sizes",
+     "value": "20 to 36"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "fogarty-catheter",
+   "name": "Fogarty Catheter",
+   "category": "surgery-drainage-system",
+   "subcategory": null,
+   "description": "Embolectomy catheter, Fogarty with 4 Fr x 80 cm, 9 mm balloon size. Arterial PVC body / latex balloon.",
+   "specifications": [],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "water-seal-drainage-system-icd-bag",
+   "name": "Water Seal Drainage System / ICD Bag",
+   "category": "surgery-drainage-system",
+   "subcategory": null,
+   "description": "Specially designed drainage bag suitable for pleural drainage in conjunction with intercostal drainage catheters.",
+   "specifications": [
+    {
+     "label": "Sizes",
+     "value": "1000 ml & 2000 ml"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "introducer-needle",
+   "name": "Introducer Needle",
+   "category": "surgery-drainage-system",
+   "subcategory": null,
+   "description": "Extremely low insertion forces increase accessibility and reduce tissue trauma. Tapered hub inner diameter facilitates smooth insertion of the guide wire.",
+   "specifications": [],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "suction-catheter",
+   "name": "Suction Catheter",
+   "category": "surgery-drainage-system",
+   "subcategory": null,
+   "description": "Designed for tracheal / bronchial suction. Specially designed for easy passage through endotracheal and tracheotomy tubes with minimum irritation to the patient.",
+   "specifications": [
+    {
+     "label": "Sizes",
+     "value": "6.0 to 20.0 FG"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "cord-clamp",
+   "name": "Cord Clamp",
+   "category": "surgery-drainage-system",
+   "subcategory": null,
+   "description": "Clamping for umbilical cord.",
+   "specifications": [],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "surgical-gloves",
+   "name": "Surgical Gloves",
+   "category": "miscellaneous",
+   "subcategory": null,
+   "description": "Made of high-quality natural latex. Powdered or powder-free available as per requirement.",
+   "specifications": [
+    {
+     "label": "Sizes",
+     "value": "6 to 8"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "examination-gloves",
+   "name": "Examination Gloves",
+   "category": "miscellaneous",
+   "subcategory": null,
+   "description": "Medium-weight examination gloves for medical and lab purposes.",
+   "specifications": [
+    {
+     "label": "Sizes",
+     "value": "Small / Medium / Large"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "nebuliser-compressor-machine",
+   "name": "Nebuliser Compressor Machine",
+   "category": "miscellaneous",
+   "subcategory": null,
+   "description": "Compressor with disposable side stream, mouthpiece, tubing, filter and mask.",
+   "specifications": [
+    {
+     "label": "Variants",
+     "value": "Adult / Paediatric"
     }
    ],
    "moq": 8,
@@ -226,113 +1386,79 @@
    "price": 625,
    "currency": "INR",
    "quoteOnly": false,
-   "sourceUrl": "https://www.larkcare.in/compressor-nebulizer-machine.htm",
-   "imageSources": [
-    "https://2.wlimg.com/product_images/bc-full/2024/6/8716357/compressor-nebulizer-machine-1719639713-7499240.jpeg"
-   ]
+   "sourceUrl": null,
+   "imageSources": []
   },
   {
-   "slug": "corrugated-ventilator",
-   "name": "Corrugated Ventilator",
-   "category": "medical-accessories-and-equipments",
+   "slug": "oxygen-flow-meter",
+   "name": "Oxygen Flow Meter",
+   "category": "miscellaneous",
    "subcategory": null,
-   "description": null,
-   "specifications": [
-    {
-     "label": "Application",
-     "value": "Hospital"
-    },
-    {
-     "label": "Material",
-     "value": "Plastic"
-    },
-    {
-     "label": "Brand",
-     "value": "Life O Line"
-    },
-    {
-     "label": "Tube length",
-     "value": "Up to 2 m"
-    },
-    {
-     "label": "Tube size",
-     "value": "22 mm"
-    }
-   ],
+   "description": "Back-pressure compensated oxygen flow meter with accurate gas flow measurement.",
+   "specifications": [],
    "moq": null,
-   "unit": "Piece",
-   "price": 1000,
-   "currency": "INR",
-   "quoteOnly": false,
-   "sourceUrl": "https://www.larkcare.in/corrugated-ventilator.htm",
-   "imageSources": [
-    "https://2.wlimg.com/product_images/bc-full/2024/6/8716357/corrugated-ventilator-1719641230-7499325.jpeg"
-   ]
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
   },
   {
-   "slug": "ctvs-connector",
-   "name": "CTVS Connector",
-   "category": "medical-accessories-and-equipments",
+   "slug": "blood-pressure-instrument",
+   "name": "Blood Pressure Instrument",
+   "category": "miscellaneous",
    "subcategory": null,
-   "description": null,
-   "specifications": [
-    {
-     "label": "Country of origin",
-     "value": "India"
-    },
-    {
-     "label": "Size",
-     "value": "1/2 inch, 3/4 inch"
-    },
-    {
-     "label": "Connector shape",
-     "value": "Y shape"
-    },
-    {
-     "label": "Material",
-     "value": "Plastic"
-    },
-    {
-     "label": "Brand",
-     "value": "Newtech Medical"
-    }
-   ],
-   "moq": 50,
-   "unit": "Piece",
-   "price": 150,
-   "currency": "INR",
-   "quoteOnly": false,
-   "sourceUrl": "https://www.larkcare.in/ctvs-connector.htm",
-   "imageSources": [
-    "https://2.wlimg.com/product_images/bc-full/2024/6/8716357/ctvs-connector-1719640358-7499273.jpeg"
-   ]
+   "description": "300 mm Hg blood pressure equipment for clinical use.",
+   "specifications": [],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
   },
   {
-   "slug": "disposable-monopolar-electrosurgical-cautery-pencil",
-   "name": "Disposable Monopolar Electrosurgical Cautery Pencil",
-   "category": "medical-accessories-and-equipments",
+   "slug": "biopsy-gun",
+   "name": "Biopsy Gun",
+   "category": "miscellaneous",
    "subcategory": null,
-   "description": null,
+   "description": "Single-use, guillotine-type soft tissue biopsy instrument which performs the entire bioptic manoeuvre with precision.",
+   "specifications": [],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "skin-stapler",
+   "name": "Skin Stapler",
+   "category": "miscellaneous",
+   "subcategory": null,
+   "description": "Specially designed and manufactured disposable skin stapler for surgical skin suture.",
+   "specifications": [],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "cautery-pencil",
+   "name": "Cautery Pencil",
+   "category": "miscellaneous",
+   "subcategory": null,
+   "description": "3 m length electrosurgical pencil.",
    "specifications": [
     {
-     "label": "Country of origin",
-     "value": "India"
-    },
-    {
-     "label": "Disposable",
-     "value": "Yes"
-    },
-    {
-     "label": "Brand",
-     "value": "Slaney"
-    },
-    {
-     "label": "Cable length",
+     "label": "Length",
      "value": "3 m"
-    },
-    {
-     "label": "Tip material",
-     "value": "Stainless steel"
     }
    ],
    "moq": 20,
@@ -340,1721 +1466,717 @@
    "price": 65,
    "currency": "INR",
    "quoteOnly": false,
-   "sourceUrl": "https://www.larkcare.in/disposable-monopolar-electrosurgical-cautery-pencil.htm",
-   "imageSources": [
-    "https://2.wlimg.com/product_images/bc-full/2024/6/8716357/disposable-monopolar-electrosurgical-cautery-pencil-1719640033-7498889.jpeg",
-    "https://2.wlimg.com/product_images/bc-full/2024/6/8716357/a2--191735-1719582530_7498889_2146153.jpg"
-   ]
+   "sourceUrl": null,
+   "imageSources": []
   },
   {
-   "slug": "disposable-syringe",
-   "name": "Disposable Syringe",
-   "category": "medical-accessories-and-equipments",
+   "slug": "epidural-kit",
+   "name": "Epidural Kit",
+   "category": "miscellaneous",
    "subcategory": null,
-   "description": null,
+   "description": "Epidural catheter kit designed for short-term and long-term continuous anaesthesia and pain therapy.",
    "specifications": [
     {
-     "label": "Material",
-     "value": "Medical grade polypropylene"
-    },
-    {
-     "label": "Capacity",
-     "value": "1, 2, 3, 5, 10 and 20 ml"
-    },
-    {
-     "label": "Application",
-     "value": "Vaccine and medicine"
-    },
-    {
-     "label": "Brand",
-     "value": "Biomed"
-    },
-    {
-     "label": "Country of origin",
-     "value": "India"
+     "label": "Sizes",
+     "value": "16 & 18 NG"
     }
    ],
-   "moq": 2000,
-   "unit": "Piece",
-   "price": 1.5,
-   "currency": "INR",
-   "quoteOnly": false,
-   "sourceUrl": "https://www.larkcare.in/disposable-syringe.htm",
-   "imageSources": [
-    "https://2.wlimg.com/product_images/bc-full/2024/6/8716357/disposable-syringe-1719576542-7498768.jpeg"
-   ]
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
   },
   {
-   "slug": "folding-commode-chair",
-   "name": "Folding Commode Chair",
-   "category": "medical-accessories-and-equipments",
+   "slug": "spinal-needle",
+   "name": "Spinal Needle",
+   "category": "miscellaneous",
    "subcategory": null,
+   "description": "Easy-to-dispose needles.",
+   "specifications": [
+    {
+     "label": "Sizes",
+     "value": "18 to 27 G"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "bougie",
+   "name": "Bougie",
+   "category": "miscellaneous",
+   "subcategory": null,
+   "description": "Disposable bougie useful in processes involving post-extubation as well as reintroduction of tubes.",
+   "specifications": [],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "id-belt",
+   "name": "ID Belt",
+   "category": "miscellaneous",
+   "subcategory": null,
+   "description": "Designed for managing moderate to heavy incontinence in active and independent people.",
+   "specifications": [],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "chikungunya-ab-test",
+   "name": "Chikungunya Ab Test",
+   "category": "rapid-diagnostic",
+   "subcategory": "Infection",
    "description": null,
    "specifications": [
     {
      "label": "Type",
-     "value": "Foldable"
-    },
-    {
-     "label": "General use",
-     "value": "Bathroom mobile toilet chair"
-    },
-    {
-     "label": "Brand",
-     "value": "Imperius Life Science"
-    },
-    {
-     "label": "Material",
-     "value": "MS and fibre seat"
-    },
-    {
-     "label": "Weight",
-     "value": "3300 g"
-    }
-   ],
-   "moq": 5,
-   "unit": "Piece",
-   "price": 540,
-   "currency": "INR",
-   "quoteOnly": false,
-   "sourceUrl": "https://www.larkcare.in/folding-commode-chair.htm",
-   "imageSources": [
-    "https://2.wlimg.com/product_images/bc-full/2024/6/8716357/folding-commode-chair-1719575997-7498756.jpg"
-   ]
-  },
-  {
-   "slug": "hospital-plane-bed",
-   "name": "Hospital Plane Bed",
-   "category": "medical-accessories-and-equipments",
-   "subcategory": null,
-   "description": null,
-   "specifications": [
-    {
-     "label": "Country of origin",
-     "value": "India"
-    },
-    {
-     "label": "Frame material",
-     "value": "Stainless steel"
-    },
-    {
-     "label": "Bed type",
-     "value": "Semi Fowler"
-    },
-    {
-     "label": "Operation",
-     "value": "Semi-electric"
-    },
-    {
-     "label": "Application",
-     "value": "Clinics"
+     "value": "Rapid diagnostic test kit"
     }
    ],
    "moq": null,
-   "unit": "Piece",
-   "price": 4500,
-   "currency": "INR",
-   "quoteOnly": false,
-   "sourceUrl": "https://www.larkcare.in/hospital-plane-bed.htm",
-   "imageSources": [
-    "https://2.wlimg.com/product_images/bc-full/2024/6/8716357/hospital-plane-bed-1719641035-7499318.jpeg"
-   ]
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": "https://astamdiagno.com/new/products/chikungunya-antibody-test/",
+   "imageSources": []
   },
   {
-   "slug": "introducer-sheath",
-   "name": "Introducer Sheath",
-   "category": "medical-accessories-and-equipments",
-   "subcategory": null,
+   "slug": "filariasis-ab-test",
+   "name": "Filariasis Ab Test",
+   "category": "rapid-diagnostic",
+   "subcategory": "Infection",
    "description": null,
    "specifications": [
-    {
-     "label": "Country of origin",
-     "value": "India"
-    },
-    {
-     "label": "Brand",
-     "value": "Newtech Medical"
-    },
-    {
-     "label": "Application",
-     "value": "Hospital, clinical"
-    },
-    {
-     "label": "Material",
-     "value": "Polyurethane"
-    },
-    {
-     "label": "Size",
-     "value": "7 inch"
-    }
-   ],
-   "moq": 100,
-   "unit": "Piece",
-   "price": 750,
-   "currency": "INR",
-   "quoteOnly": false,
-   "sourceUrl": "https://www.larkcare.in/introducer-sheath.htm",
-   "imageSources": [
-    "https://2.wlimg.com/product_images/bc-full/2024/6/8716357/introducer-sheath-1719641490-7499334.jpeg"
-   ]
-  },
-  {
-   "slug": "iv-cannula-fixator",
-   "name": "IV Cannula Fixator",
-   "category": "medical-accessories-and-equipments",
-   "subcategory": null,
-   "description": null,
-   "specifications": [
-    {
-     "label": "Application",
-     "value": "Clinical and hospital use"
-    },
     {
      "label": "Type",
-     "value": "IV cannula"
-    },
-    {
-     "label": "Country of origin",
-     "value": "India"
-    },
-    {
-     "label": "Material",
-     "value": "Elastic"
-    },
-    {
-     "label": "Size",
-     "value": "Regular"
+     "value": "Rapid diagnostic test kit"
     }
    ],
-   "moq": 100,
-   "unit": "Piece",
-   "price": 3.2,
-   "currency": "INR",
-   "quoteOnly": false,
-   "sourceUrl": "https://www.larkcare.in/iv-cannula-fixator.htm",
-   "imageSources": [
-    "https://2.wlimg.com/product_images/bc-full/2024/6/8716357/iv-cannula-fixator-1719641583-7499338.jpeg"
-   ]
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": "https://astamdiagno.com/new/products/filariasis-antibody-test/",
+   "imageSources": []
   },
   {
-   "slug": "plain-hospital-bed",
-   "name": "Plain Hospital Bed",
-   "category": "medical-accessories-and-equipments",
-   "subcategory": null,
+   "slug": "hiv-ag-ab-test-4th-gen",
+   "name": "HIV Ag Ab Test (4th Gen)",
+   "category": "rapid-diagnostic",
+   "subcategory": "Infection",
    "description": null,
    "specifications": [
-    {
-     "label": "Shape",
-     "value": "Rectangular"
-    },
-    {
-     "label": "Bed type",
-     "value": "Plain"
-    },
-    {
-     "label": "Frame material",
-     "value": "Stainless steel"
-    },
-    {
-     "label": "Wheels",
-     "value": "No"
-    },
-    {
-     "label": "Country of origin",
-     "value": "India"
-    }
-   ],
-   "moq": 3,
-   "unit": "Piece",
-   "price": 4000,
-   "currency": "INR",
-   "quoteOnly": false,
-   "sourceUrl": "https://www.larkcare.in/plain-hospital-bed.htm",
-   "imageSources": [
-    "https://2.wlimg.com/product_images/bc-full/2024/6/8716357/plain-hospital-bed-1719582755-7498893.jpg",
-    "https://2.wlimg.com/product_images/bc-full/2024/6/8716357/0b--192141-1719582757_7498893_2146154.jpg"
-   ]
-  },
-  {
-   "slug": "radial-and-femoral-artery-band",
-   "name": "Radial And Femoral Artery Band",
-   "category": "medical-accessories-and-equipments",
-   "subcategory": null,
-   "description": null,
-   "specifications": [
-    {
-     "label": "Country of origin",
-     "value": "India"
-    },
-    {
-     "label": "Application",
-     "value": "Hospital"
-    },
-    {
-     "label": "Packaging",
-     "value": "Packet"
-    },
-    {
-     "label": "Material",
-     "value": "Plastic"
-    },
-    {
-     "label": "Size",
-     "value": "24 mm"
-    }
-   ],
-   "moq": 10,
-   "unit": "Piece",
-   "price": 150,
-   "currency": "INR",
-   "quoteOnly": false,
-   "sourceUrl": "https://www.larkcare.in/radial-and-femoral-artery-band.htm",
-   "imageSources": [
-    "https://2.wlimg.com/product_images/bc-full/2024/6/8716357/radial-and-femoral-artery-band-1719576389-7498763.jpeg"
-   ]
-  },
-  {
-   "slug": "silicon-foley-catheter",
-   "name": "Silicon Foley Catheter",
-   "category": "medical-accessories-and-equipments",
-   "subcategory": null,
-   "description": null,
-   "specifications": [
-    {
-     "label": "Material",
-     "value": "Silicone"
-    },
-    {
-     "label": "Shape",
-     "value": "2-way Foley"
-    },
-    {
-     "label": "Application",
-     "value": "Hospital, clinic"
-    },
     {
      "label": "Type",
-     "value": "Foley catheter"
-    },
-    {
-     "label": "Size",
-     "value": "14 Fr"
+     "value": "Rapid diagnostic test kit"
     }
    ],
-   "moq": 50,
-   "unit": "Piece",
-   "price": 90,
-   "currency": "INR",
-   "quoteOnly": false,
-   "sourceUrl": "https://www.larkcare.in/silicon-foley-catheter.htm",
-   "imageSources": [
-    "https://2.wlimg.com/product_images/bc-full/2024/6/8716357/silicon-foley-catheter-1719658037-7499245.jpeg"
-   ]
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": "https://astamdiagno.com/new/products/hiv-ag-ab-test-4th-gen/",
+   "imageSources": []
   },
   {
-   "slug": "sterile-disposable-iv-infusion-set",
-   "name": "Sterile Disposable Iv Infusion Set",
-   "category": "medical-accessories-and-equipments",
-   "subcategory": null,
+   "slug": "h-pylori-antibody-test",
+   "name": "H. Pylori Antibody Test",
+   "category": "rapid-diagnostic",
+   "subcategory": "Infection",
    "description": null,
    "specifications": [
-    {
-     "label": "Brand",
-     "value": "Ginomee"
-    },
-    {
-     "label": "Application",
-     "value": "Clinic, hospital"
-    },
-    {
-     "label": "Feature",
-     "value": "Disposable, non-toxic and pyrogen free"
-    },
-    {
-     "label": "Tube material",
-     "value": "PVC"
-    },
-    {
-     "label": "Sterilized",
-     "value": "Yes"
-    }
-   ],
-   "moq": 2500,
-   "unit": "Piece",
-   "price": 4.6,
-   "currency": "INR",
-   "quoteOnly": false,
-   "sourceUrl": "https://www.larkcare.in/sterile-disposable-iv-infusion-set.htm",
-   "imageSources": [
-    "https://2.wlimg.com/product_images/bc-full/2024/6/8716357/sterile-disposable-iv-infusion-set-1719576271-6365128.jpeg"
-   ]
-  },
-  {
-   "slug": "surgical-blades",
-   "name": "Surgical Blades",
-   "category": "medical-accessories-and-equipments",
-   "subcategory": null,
-   "description": null,
-   "specifications": [
-    {
-     "label": "Blade type",
-     "value": "Flat"
-    },
-    {
-     "label": "Shape",
-     "value": "Straight blade"
-    },
-    {
-     "label": "Material",
-     "value": "Carbon steel"
-    },
-    {
-     "label": "Cutting edge",
-     "value": "Pointed"
-    },
-    {
-     "label": "Packaging",
-     "value": "Box"
-    }
-   ],
-   "moq": 10,
-   "unit": "Piece",
-   "price": 165,
-   "currency": "INR",
-   "quoteOnly": false,
-   "sourceUrl": "https://www.larkcare.in/surgical-blades.htm",
-   "imageSources": [
-    "https://2.wlimg.com/product_images/bc-full/2024/6/8716357/surgical-blades-1719576117-7498759.jpeg",
-    "https://2.wlimg.com/product_images/bc-full/2024/6/8716357/product--5-1719576119_7498759_2146033.jpeg"
-   ]
-  },
-  {
-   "slug": "temporary-pacing-lead",
-   "name": "Temporary Pacing Lead",
-   "category": "medical-accessories-and-equipments",
-   "subcategory": null,
-   "description": null,
-   "specifications": [
-    {
-     "label": "Brand",
-     "value": "Newtech Medical"
-    },
-    {
-     "label": "Packaging",
-     "value": "Box"
-    },
-    {
-     "label": "Size",
-     "value": "6 F × 90 cm"
-    },
-    {
-     "label": "Application",
-     "value": "Clinic, laboratory, hospital"
-    },
-    {
-     "label": "Graphic needle",
-     "value": "18 G"
-    }
-   ],
-   "moq": 10,
-   "unit": "Piece",
-   "price": 3000,
-   "currency": "INR",
-   "quoteOnly": false,
-   "sourceUrl": "https://www.larkcare.in/temporary-pacing-lead.htm",
-   "imageSources": [
-    "https://2.wlimg.com/product_images/bc-full/2024/6/8716357/temporary-pacing-lead-1719640443-7499281.jpeg"
-   ]
-  },
-  {
-   "slug": "thumb-disposable-scalpel",
-   "name": "Thumb Disposable Scalpel",
-   "category": "medical-accessories-and-equipments",
-   "subcategory": null,
-   "description": null,
-   "specifications": [
-    {
-     "label": "Material",
-     "value": "Stainless steel and PP"
-    },
-    {
-     "label": "Brand",
-     "value": "DMC"
-    },
-    {
-     "label": "Packaging",
-     "value": "Box"
-    },
-    {
-     "label": "Application",
-     "value": "Hospital"
-    },
-    {
-     "label": "Body type",
-     "value": "Flat body"
-    }
-   ],
-   "moq": 10,
-   "unit": "Piece",
-   "price": 150,
-   "currency": "INR",
-   "quoteOnly": false,
-   "sourceUrl": "https://www.larkcare.in/thumb-disposable-scalpel.htm",
-   "imageSources": [
-    "https://2.wlimg.com/product_images/bc-full/2024/6/8716357/thumb-disposable-scalpel-1719640253-7499266.jpeg"
-   ]
-  },
-  {
-   "slug": "une-protect-transducer-protector",
-   "name": "Une Protect Transducer Protector",
-   "category": "medical-accessories-and-equipments",
-   "subcategory": null,
-   "description": null,
-   "specifications": [
-    {
-     "label": "Brand",
-     "value": "Newtech Medical"
-    },
-    {
-     "label": "Application",
-     "value": "Clinical, hospital"
-    },
-    {
-     "label": "Material",
-     "value": "Plastic"
-    },
     {
      "label": "Type",
-     "value": "Sterile, non-pyrogenic"
-    },
-    {
-     "label": "Pore size",
-     "value": "0.2 micron"
+     "value": "Rapid diagnostic test kit"
     }
    ],
-   "moq": 100,
-   "unit": "Piece",
-   "price": 5.5,
-   "currency": "INR",
-   "quoteOnly": false,
-   "sourceUrl": "https://www.larkcare.in/une-protect-transducer-protector.htm",
-   "imageSources": [
-    "https://2.wlimg.com/product_images/bc-full/2024/6/8716357/une-protect-transducer-protector-1719641321-7499327.jpeg"
-   ]
-  },
-  {
-   "slug": "av-fistula-needle",
-   "name": "A.V Fistula Needle",
-   "category": "medical-catheter",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/a-v-fistula-needle.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "central-venous-catheter-kit",
-   "name": "Central Venous Catheter Kit",
-   "category": "medical-catheter",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/central-venous-catheter-kit.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "chest-drainage-catheters",
-   "name": "Chest Drainage Catheters",
-   "category": "medical-catheter",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/chest-drainage-catheters.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "clear-guide-guiding-catheter",
-   "name": "Clear Guide Guiding Catheter",
-   "category": "medical-catheter",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/clear-guide-guiding-catheter.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "clear-line-ptca-balloon",
-   "name": "Clear Line PTCA Balloon",
-   "category": "medical-catheter",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/clear-line-ptca-balloon.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "cvc-triple-lumen-catheters",
-   "name": "CVC Triple Lumen Catheters",
-   "category": "medical-catheter",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/cvc-triple-lumen-catheters.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "dialysis-catheters",
-   "name": "Dialysis Catheters",
-   "category": "medical-catheter",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/dialysis-catheters.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "iui-catheter",
-   "name": "IUI Catheter",
-   "category": "medical-catheter",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/iui-catheter.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "iv-catheters",
-   "name": "IV Catheters",
-   "category": "medical-catheter",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/iv-catheters.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "newtech-medical-devicess-fistula-needle",
-   "name": "Newtech Medical Devices's Fistula Needle",
-   "category": "medical-catheter",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/newtech-medical-devicess-fistula-needle.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "newtech-medical-introducer-needle",
-   "name": "Newtech Medical Introducer Needle",
-   "category": "medical-catheter",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/newtech-medical-introducer-needle.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "newtech-medical-introducer-sheath",
-   "name": "Newtech Medical Introducer Sheath",
-   "category": "medical-catheter",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/newtech-medical-introducer-sheath.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "pcn-catheter",
-   "name": "PCN Catheter",
-   "category": "medical-catheter",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/pcn-catheter.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "pressure-monitoring-line",
-   "name": "Pressure Monitoring Line",
-   "category": "medical-catheter",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/pressure-monitoring-line.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "ptca-kit",
-   "name": "PTCA Kit",
-   "category": "medical-catheter",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/ptca-kit.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "silicone-catheter",
-   "name": "Silicone Catheter",
-   "category": "medical-catheter",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/silicone-catheter.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "single-lumen-catheter",
-   "name": "Single Lumen Catheter",
-   "category": "medical-catheter",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/single-lumen-catheter.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "suction-catheter",
-   "name": "Suction Catheter",
-   "category": "medical-catheter",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/suction-catheter.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "triple-lumen-hemodialysis-catheter-kit",
-   "name": "Triple Lumen Hemodialysis Catheter Kit",
-   "category": "medical-catheter",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/triple-lumen-hemodialysis-catheter-kit.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "blue-disposable-mat",
-   "name": "Blue Disposable Mat",
-   "category": "medical-safety-cares",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/blue-disposable-mat.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "disposable-delivery-kit",
-   "name": "Disposable Delivery Kit",
-   "category": "medical-safety-cares",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/disposable-delivery-kit.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "disposable-face-mask",
-   "name": "disposable face mask",
-   "category": "medical-safety-cares",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/disposable-face-mask.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "disposable-non-woven-bouffant-cap",
-   "name": "Disposable Non Woven Bouffant Cap",
-   "category": "medical-safety-cares",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/disposable-non-woven-bouffant-cap.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "disposable-shoe-cover",
-   "name": "Disposable Shoe Cover",
-   "category": "medical-safety-cares",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/disposable-shoe-covers.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "latex-examination-gloves",
-   "name": "Latex Examination Gloves",
-   "category": "medical-safety-cares",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/latex-examination-gloves.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "non-woven-disposable-bouffant-cap",
-   "name": "Non Woven Disposable Bouffant Cap",
-   "category": "medical-safety-cares",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/non-woven-disposable-bouffant-cap.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "patient-gown",
-   "name": "Patient Gown",
-   "category": "medical-safety-cares",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/patient-gown.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "plastic-apron-disposable",
-   "name": "Plastic Apron Disposable",
-   "category": "medical-safety-cares",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/plastic-apron-disposable.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "ppe-kit",
-   "name": "PPE Kit",
-   "category": "medical-safety-cares",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/ppe-kit.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "sterile-surgical-gloves",
-   "name": "Sterile Surgical Gloves",
-   "category": "medical-safety-cares",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/sterile-surgical-gloves.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "urine-collection-bag",
-   "name": "Urine Collection Bag",
-   "category": "medical-safety-cares",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/urine-collection-bag.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "control-d-blood-glucose-monitor",
-   "name": "Control D Blood Glucose Monitor",
-   "category": "medical-product",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/control-d-blood-glucose-monitor.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "digital-thermometer",
-   "name": "Digital Thermometer",
-   "category": "medical-product",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/digital-thermometer.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "fine-adjustment-valve-with-oxygen-flow-meter",
-   "name": "Fine Adjustment valve With Oxygen Flow Meter",
-   "category": "medical-product",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/fine-adjustment-valve-with-oxygen-flow-meter.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "infant-mucus-extractor",
-   "name": "Infant Mucus Extractor",
-   "category": "medical-product",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/infant-mucus-extractor.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "portable-and-transport-ventilator",
-   "name": "Portable and Transport Ventilator",
-   "category": "medical-product",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/portable-and-transport-ventilator.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "portable-commode-stool",
-   "name": "Portable Commode Stool",
-   "category": "medical-product",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/portable-commode-stool.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "skin-staplers",
-   "name": "Skin Staplers",
-   "category": "medical-product",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/skin-staplers.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "umbilical-cord-clamp",
-   "name": "Umbilical Cord Clamp",
-   "category": "medical-product",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/umbilical-cord-clamp.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "urine-container",
-   "name": "Urine Container",
-   "category": "medical-product",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/urine-container.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "absorbable-and-non-absorbable-suture",
-   "name": "Absorbable And Non Absorbable Suture",
-   "category": "surgical-suture",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/absorbable-and-non-absorbable-suture.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "centenial-disposable-surgical-suture",
-   "name": "Centenial Disposable Surgical Suture",
-   "category": "surgical-suture",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/centenial-disposable-surgical-suture.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "chromic-catgut-suture",
-   "name": "Chromic Catgut Suture",
-   "category": "surgical-suture",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/chromic-catgut-suture.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "nylon-suture",
-   "name": "Nylon Suture",
-   "category": "surgical-suture",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/nylon-suture.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "3-way-stop-cock",
-   "name": "3 Way Stop Cock",
-   "category": "medical-testing-kit",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/3-way-stop-cock.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "hiv-test-kit",
-   "name": "HIV Test Kit",
-   "category": "medical-testing-kit",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/hiv-test-kit.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "pratham-syphilis-test-kit",
-   "name": "Pratham Syphilis Test Kit",
-   "category": "medical-testing-kit",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/pratham-syphilis-test-kit.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "troponin-i-test-kit",
-   "name": "Troponin I Test Kit",
-   "category": "medical-testing-kit",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/troponin-i-test-kit.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "pratham-dengue-test-kit",
-   "name": "Pratham Dengue NS1 and IgG/IgM Combo Test Kit",
-   "category": "rapid-test-kit",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/pratham-dengue-ns1-and-igg-igm-combo-test-kit.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "pratham-malaria-rapid-test-kit",
-   "name": "Pratham Malaria Rapid Test Kit",
-   "category": "rapid-test-kit",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/pratham-malaria-rapid-test-kit.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "pratham-pregnancy-test-kit",
-   "name": "Pratham One Step Pregnancy Test Kit",
-   "category": "rapid-test-kit",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/pratham-one-step-pregnancy-test-kit.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "elastic-adhesive-bandage",
-   "name": "Elastic Adhesive Bandage",
-   "category": "medical-tape-and-bandage",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
-   "moq": null,
-   "unit": null,
-   "price": null,
-   "currency": null,
-   "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/elastic-adhesive-bandage.htm",
-   "imageSources": []
-  },
-  {
-   "slug": "microporous-surgical-tape",
-   "name": "Microporous Surgical Tape",
-   "category": "medical-tape-and-bandage",
-   "subcategory": null,
-   "description": null,
-   "specifications": [],
    "moq": null,
    "unit": null,
    "price": null,
    "currency": null,
    "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/microporous-surgical-tape.htm",
+   "sourceUrl": "https://astamdiagno.com/new/products/h-pylori-antibody-test/",
    "imageSources": []
   },
   {
-   "slug": "plaster-bandage",
-   "name": "Plaster Bandage",
-   "category": "medical-tape-and-bandage",
-   "subcategory": null,
+   "slug": "leptospira-ab-test",
+   "name": "Leptospira Ab Test",
+   "category": "rapid-diagnostic",
+   "subcategory": "Infection",
    "description": null,
-   "specifications": [],
+   "specifications": [
+    {
+     "label": "Type",
+     "value": "Rapid diagnostic test kit"
+    }
+   ],
    "moq": null,
    "unit": null,
    "price": null,
    "currency": null,
    "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/plaster-bandage.htm",
+   "sourceUrl": "https://astamdiagno.com/new/products/leptospira-antibody-test/",
    "imageSources": []
   },
   {
-   "slug": "digital-fetal-doppler",
-   "name": "Digital Fetal Doppler",
-   "category": "fetal-dopplers",
-   "subcategory": null,
+   "slug": "salmonella-typhi-test",
+   "name": "Salmonella Typhi Test",
+   "category": "rapid-diagnostic",
+   "subcategory": "Infection",
    "description": null,
-   "specifications": [],
+   "specifications": [
+    {
+     "label": "Type",
+     "value": "Rapid diagnostic test kit"
+    }
+   ],
    "moq": null,
    "unit": null,
    "price": null,
    "currency": null,
    "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/digital-fetal-doppler.htm",
+   "sourceUrl": "https://astamdiagno.com/new/products/salmonella-typhi-test/",
    "imageSources": []
   },
   {
-   "slug": "fetal-doppler",
-   "name": "Fetal Doppler",
-   "category": "fetal-dopplers",
-   "subcategory": null,
+   "slug": "widal-test-slide",
+   "name": "WIDAL Test (Slide)",
+   "category": "rapid-diagnostic",
+   "subcategory": "Infection",
    "description": null,
-   "specifications": [],
+   "specifications": [
+    {
+     "label": "Type",
+     "value": "Rapid diagnostic test kit"
+    }
+   ],
    "moq": null,
    "unit": null,
    "price": null,
    "currency": null,
    "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/fetal-doppler.htm",
+   "sourceUrl": "https://astamdiagno.com/new/products/widal-test-slide/",
    "imageSources": []
   },
   {
-   "slug": "nebulizer-sterile-mask",
-   "name": "Nebulizer Sterile Mask",
-   "category": "nebulizer-mask",
-   "subcategory": null,
+   "slug": "dengue-igg-igm-test",
+   "name": "Dengue IgG/IgM Test",
+   "category": "rapid-diagnostic",
+   "subcategory": "Infection",
    "description": null,
-   "specifications": [],
+   "specifications": [
+    {
+     "label": "Type",
+     "value": "Rapid diagnostic test kit"
+    }
+   ],
    "moq": null,
    "unit": null,
    "price": null,
    "currency": null,
    "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/nebulizer-sterile-mask.htm",
+   "sourceUrl": "https://astamdiagno.com/new/products/dengue-igg-igm-test/",
    "imageSources": []
   },
   {
-   "slug": "niv-mask",
-   "name": "Niv Mask",
-   "category": "nebulizer-mask",
-   "subcategory": null,
+   "slug": "hbsag-test",
+   "name": "HBsAg Test",
+   "category": "rapid-diagnostic",
+   "subcategory": "Infection",
    "description": null,
-   "specifications": [],
+   "specifications": [
+    {
+     "label": "Type",
+     "value": "Rapid diagnostic test kit"
+    }
+   ],
    "moq": null,
    "unit": null,
    "price": null,
    "currency": null,
    "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/niv-mask.htm",
+   "sourceUrl": "https://astamdiagno.com/new/products/hbsag-test/",
    "imageSources": []
   },
   {
-   "slug": "digital-baby-weighing-scale",
-   "name": "Digital Baby Weighing Scale",
-   "category": "weighing-scale",
-   "subcategory": null,
+   "slug": "hiv-tp-combo",
+   "name": "HIV & TP Combo",
+   "category": "rapid-diagnostic",
+   "subcategory": "Infection",
    "description": null,
-   "specifications": [],
+   "specifications": [
+    {
+     "label": "Type",
+     "value": "Rapid diagnostic test kit"
+    }
+   ],
    "moq": null,
    "unit": null,
    "price": null,
    "currency": null,
    "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/digital-baby-weighing-scale.htm",
+   "sourceUrl": "https://astamdiagno.com/new/products/hiv-tp-combo/",
    "imageSources": []
   },
   {
-   "slug": "digital-weighing-scale",
-   "name": "Digital Weighing Scale",
-   "category": "weighing-scale",
-   "subcategory": null,
+   "slug": "h-pylori-antigen-test",
+   "name": "H. Pylori Antigen Test",
+   "category": "rapid-diagnostic",
+   "subcategory": "Infection",
    "description": null,
-   "specifications": [],
+   "specifications": [
+    {
+     "label": "Type",
+     "value": "Rapid diagnostic test kit"
+    }
+   ],
    "moq": null,
    "unit": null,
    "price": null,
    "currency": null,
    "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/digital-weighing-scale.htm",
+   "sourceUrl": "https://astamdiagno.com/new/products/h-pylori-antigen-test/",
    "imageSources": []
   },
   {
-   "slug": "cpap-bipap-mask",
-   "name": "Cpap Bipap Mask",
-   "category": "medical-reagent-kit",
-   "subcategory": null,
+   "slug": "malaria-p-f-p-v-ag-test",
+   "name": "Malaria P.f/P.v Ag Test",
+   "category": "rapid-diagnostic",
+   "subcategory": "Infection",
    "description": null,
-   "specifications": [],
+   "specifications": [
+    {
+     "label": "Type",
+     "value": "Rapid diagnostic test kit"
+    }
+   ],
    "moq": null,
    "unit": null,
    "price": null,
    "currency": null,
    "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/cpap-bipap-mask.htm",
+   "sourceUrl": "https://astamdiagno.com/new/products/malaria-pf-pv-antigen-test/",
    "imageSources": []
   },
   {
-   "slug": "introducer-needle",
-   "name": "Introducer Needle",
-   "category": "medical-reagent-kit",
-   "subcategory": null,
+   "slug": "scrub-typhus-antibody",
+   "name": "Scrub Typhus Antibody",
+   "category": "rapid-diagnostic",
+   "subcategory": "Infection",
    "description": null,
-   "specifications": [],
+   "specifications": [
+    {
+     "label": "Type",
+     "value": "Rapid diagnostic test kit"
+    }
+   ],
    "moq": null,
    "unit": null,
    "price": null,
    "currency": null,
    "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/introducer-needle.htm",
+   "sourceUrl": "https://astamdiagno.com/new/products/scrub-typhus-antibody/",
    "imageSources": []
   },
   {
-   "slug": "nasal-cannula",
-   "name": "Nasal Cannula",
-   "category": "nasal-cannulas",
-   "subcategory": null,
+   "slug": "dengue-ns1-ag-test",
+   "name": "Dengue NS1 Ag Test",
+   "category": "rapid-diagnostic",
+   "subcategory": "Infection",
    "description": null,
-   "specifications": [],
+   "specifications": [
+    {
+     "label": "Type",
+     "value": "Rapid diagnostic test kit"
+    }
+   ],
    "moq": null,
    "unit": null,
    "price": null,
    "currency": null,
    "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/nasal-cannula.htm",
+   "sourceUrl": "https://astamdiagno.com/new/products/dengue-ns1-antigen-test/",
    "imageSources": []
   },
   {
-   "slug": "oxygen-mask-with-tubing",
-   "name": "Oxygen Mask With Tubing",
-   "category": "nasal-cannulas",
-   "subcategory": null,
+   "slug": "hcv-test",
+   "name": "HCV Test",
+   "category": "rapid-diagnostic",
+   "subcategory": "Infection",
    "description": null,
-   "specifications": [],
+   "specifications": [
+    {
+     "label": "Type",
+     "value": "Rapid diagnostic test kit"
+    }
+   ],
    "moq": null,
    "unit": null,
    "price": null,
    "currency": null,
    "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/oxygen-mask-with-tubing.htm",
+   "sourceUrl": "https://astamdiagno.com/new/products/hcv-test/",
    "imageSources": []
   },
   {
-   "slug": "cotton-crepe-bandages",
-   "name": "Cotton Crepe Bandages",
-   "category": "ortho-products",
-   "subcategory": null,
+   "slug": "hiv-1-hiv-2-antibody-test",
+   "name": "HIV 1 & HIV 2 Antibody Test",
+   "category": "rapid-diagnostic",
+   "subcategory": "Infection",
    "description": null,
-   "specifications": [],
+   "specifications": [
+    {
+     "label": "Type",
+     "value": "Rapid diagnostic test kit"
+    }
+   ],
    "moq": null,
    "unit": null,
    "price": null,
    "currency": null,
    "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/cotton-crepe-bandages.htm",
+   "sourceUrl": "https://astamdiagno.com/new/products/hiv-1-hiv-2-antibody-test/",
    "imageSources": []
   },
   {
-   "slug": "walking-stick",
-   "name": "Walking Stick",
-   "category": "ortho-products",
-   "subcategory": null,
+   "slug": "kala-azar-antibody-test",
+   "name": "Kala Azar Antibody Test",
+   "category": "rapid-diagnostic",
+   "subcategory": "Infection",
    "description": null,
-   "specifications": [],
+   "specifications": [
+    {
+     "label": "Type",
+     "value": "Rapid diagnostic test kit"
+    }
+   ],
    "moq": null,
    "unit": null,
    "price": null,
    "currency": null,
    "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/walking-stick.htm",
+   "sourceUrl": "https://astamdiagno.com/new/products/kala-azar-antibody-test/",
    "imageSources": []
   },
   {
-   "slug": "blood-transfusion-set",
-   "name": "Blood Transfusion Set",
-   "category": "other-products",
-   "subcategory": null,
+   "slug": "rf-test-latex",
+   "name": "RF Test (Latex)",
+   "category": "rapid-diagnostic",
+   "subcategory": "Infection",
    "description": null,
-   "specifications": [],
+   "specifications": [
+    {
+     "label": "Type",
+     "value": "Rapid diagnostic test kit"
+    }
+   ],
    "moq": null,
    "unit": null,
    "price": null,
    "currency": null,
    "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/blood-transfusion-set.htm",
+   "sourceUrl": "https://astamdiagno.com/new/products/rf-test-latex/",
    "imageSources": []
   },
   {
-   "slug": "blood-pressure-monitor",
-   "name": "Blood Pressure Monitor",
-   "category": "other-products",
-   "subcategory": null,
+   "slug": "syphilis-test",
+   "name": "Syphilis Test",
+   "category": "rapid-diagnostic",
+   "subcategory": "Infection",
    "description": null,
-   "specifications": [],
+   "specifications": [
+    {
+     "label": "Type",
+     "value": "Rapid diagnostic test kit"
+    }
+   ],
    "moq": null,
    "unit": null,
    "price": null,
    "currency": null,
    "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/blood-pressure-monitor.htm",
+   "sourceUrl": "https://astamdiagno.com/new/products/syphilis-test/",
    "imageSources": []
   },
   {
-   "slug": "gent-x-nebulizer-machine",
-   "name": "Gent-X Nebulizer Machine",
-   "category": "other-products",
-   "subcategory": null,
+   "slug": "aso-test",
+   "name": "ASO Test",
+   "category": "rapid-diagnostic",
+   "subcategory": "Cardiac Markers",
    "description": null,
-   "specifications": [],
+   "specifications": [
+    {
+     "label": "Type",
+     "value": "Rapid diagnostic test kit"
+    }
+   ],
    "moq": null,
    "unit": null,
    "price": null,
    "currency": null,
    "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/gent-x-nebulizer-machine.htm",
+   "sourceUrl": "https://astamdiagno.com/new/products/aso-test/",
    "imageSources": []
   },
   {
-   "slug": "folding-walker",
-   "name": "Folding Walker",
-   "category": "other-products",
-   "subcategory": null,
+   "slug": "trop-t-test",
+   "name": "Trop T Test",
+   "category": "rapid-diagnostic",
+   "subcategory": "Cardiac Markers",
    "description": null,
-   "specifications": [],
+   "specifications": [
+    {
+     "label": "Type",
+     "value": "Rapid diagnostic test kit"
+    }
+   ],
    "moq": null,
    "unit": null,
    "price": null,
    "currency": null,
    "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/folding-walker.htm",
+   "sourceUrl": "https://astamdiagno.com/new/products/trop-t-test/",
    "imageSources": []
   },
   {
-   "slug": "edta-blood-collection-tube",
-   "name": "EDTA Blood Collection Tube",
-   "category": "other-products",
-   "subcategory": null,
+   "slug": "crp-test",
+   "name": "CRP Test",
+   "category": "rapid-diagnostic",
+   "subcategory": "Cardiac Markers",
    "description": null,
-   "specifications": [],
+   "specifications": [
+    {
+     "label": "Type",
+     "value": "Rapid diagnostic test kit"
+    }
+   ],
    "moq": null,
    "unit": null,
    "price": null,
    "currency": null,
    "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/edta-blood-collection-tube.htm",
+   "sourceUrl": "https://astamdiagno.com/new/products/crp-test/",
    "imageSources": []
   },
   {
-   "slug": "3-ball-spirometer",
-   "name": "3 Ball Spirometer",
-   "category": "other-products",
-   "subcategory": null,
+   "slug": "myoglobin-test",
+   "name": "Myoglobin Test",
+   "category": "rapid-diagnostic",
+   "subcategory": "Cardiac Markers",
    "description": null,
-   "specifications": [],
+   "specifications": [
+    {
+     "label": "Type",
+     "value": "Rapid diagnostic test kit"
+    }
+   ],
    "moq": null,
    "unit": null,
    "price": null,
    "currency": null,
    "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/3-ball-spirometer.htm",
+   "sourceUrl": "https://astamdiagno.com/new/products/myoglobin-test/",
    "imageSources": []
   },
   {
-   "slug": "patient-care-mattresses",
-   "name": "Patient Care Mattresses",
-   "category": "other-products",
-   "subcategory": null,
+   "slug": "troponin-i-test",
+   "name": "Troponin I Test",
+   "category": "rapid-diagnostic",
+   "subcategory": "Cardiac Markers",
    "description": null,
-   "specifications": [],
+   "specifications": [
+    {
+     "label": "Type",
+     "value": "Rapid diagnostic test kit"
+    }
+   ],
    "moq": null,
    "unit": null,
    "price": null,
    "currency": null,
    "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/patient-care-mattresses.htm",
+   "sourceUrl": "https://astamdiagno.com/new/products/troponin-i-test/",
    "imageSources": []
   },
   {
-   "slug": "portable-suction-unit",
-   "name": "Portable Suction Unit",
-   "category": "other-products",
-   "subcategory": null,
+   "slug": "fsh-test",
+   "name": "FSH Test",
+   "category": "rapid-diagnostic",
+   "subcategory": "Fertility",
    "description": null,
-   "specifications": [],
+   "specifications": [
+    {
+     "label": "Type",
+     "value": "Rapid diagnostic test kit"
+    }
+   ],
    "moq": null,
    "unit": null,
    "price": null,
    "currency": null,
    "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/portable-suction-unit.htm",
+   "sourceUrl": "https://astamdiagno.com/new/products/fsh-test/",
    "imageSources": []
   },
   {
-   "slug": "hiv-protection-kit",
-   "name": "HIV Protection Kit",
-   "category": "other-products",
-   "subcategory": null,
+   "slug": "pregnancy-hcg-test",
+   "name": "Pregnancy (HCG) Test",
+   "category": "rapid-diagnostic",
+   "subcategory": "Fertility",
    "description": null,
-   "specifications": [],
+   "specifications": [
+    {
+     "label": "Type",
+     "value": "Rapid diagnostic test kit"
+    }
+   ],
    "moq": null,
    "unit": null,
    "price": null,
    "currency": null,
    "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/hiv-protection-kit.htm",
+   "sourceUrl": "https://astamdiagno.com/new/products/pregnancy-test-hcg/",
    "imageSources": []
   },
   {
-   "slug": "disposable-cord-clamp",
-   "name": "Disposable Cord Clamp",
-   "category": "other-products",
-   "subcategory": null,
+   "slug": "ovulation-lh-test",
+   "name": "Ovulation (LH) Test",
+   "category": "rapid-diagnostic",
+   "subcategory": "Fertility",
    "description": null,
-   "specifications": [],
+   "specifications": [
+    {
+     "label": "Type",
+     "value": "Rapid diagnostic test kit"
+    }
+   ],
    "moq": null,
    "unit": null,
    "price": null,
    "currency": null,
    "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/disposable-cord-clamp.htm",
+   "sourceUrl": "https://astamdiagno.com/new/products/ovulation-test-lh-test/",
    "imageSources": []
   },
   {
-   "slug": "blood-lancet",
-   "name": "Blood Lancet",
-   "category": "other-products",
-   "subcategory": null,
+   "slug": "urine-test-strip-2p",
+   "name": "Urine Test Strip 2P",
+   "category": "rapid-diagnostic",
+   "subcategory": "Urine",
    "description": null,
-   "specifications": [],
+   "specifications": [
+    {
+     "label": "Type",
+     "value": "Rapid diagnostic test kit"
+    }
+   ],
    "moq": null,
    "unit": null,
    "price": null,
    "currency": null,
    "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/blood-lancet.htm",
+   "sourceUrl": "https://astamdiagno.com/new/products/urine-test-strip-2p/",
    "imageSources": []
   },
   {
-   "slug": "on-call-plus-glucometer",
-   "name": "On Call Plus Glucometer",
-   "category": "other-products",
-   "subcategory": null,
+   "slug": "urine-test-strip-10p",
+   "name": "Urine Test Strip 10P",
+   "category": "rapid-diagnostic",
+   "subcategory": "Urine",
    "description": null,
-   "specifications": [],
+   "specifications": [
+    {
+     "label": "Type",
+     "value": "Rapid diagnostic test kit"
+    }
+   ],
    "moq": null,
    "unit": null,
    "price": null,
    "currency": null,
    "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/on-call-plus-glucometer.htm",
+   "sourceUrl": "https://astamdiagno.com/new/products/urine-test-strip-10p/",
    "imageSources": []
   },
   {
-   "slug": "scalp-vein-set",
-   "name": "Scalp Vein Set",
-   "category": "other-products",
-   "subcategory": null,
+   "slug": "uti-test-strip",
+   "name": "UTI Test Strip",
+   "category": "rapid-diagnostic",
+   "subcategory": "Urine",
    "description": null,
-   "specifications": [],
+   "specifications": [
+    {
+     "label": "Type",
+     "value": "Rapid diagnostic test kit"
+    }
+   ],
    "moq": null,
    "unit": null,
    "price": null,
    "currency": null,
    "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/scalp-vein-set.htm",
+   "sourceUrl": "https://astamdiagno.com/new/products/urinary-tract-infection-test-strip/",
    "imageSources": []
   },
   {
-   "slug": "hemoglobin-meter",
-   "name": "Hemoglobin Meter",
-   "category": "other-products",
-   "subcategory": null,
+   "slug": "fob-test",
+   "name": "FOB Test",
+   "category": "rapid-diagnostic",
+   "subcategory": "Tumour Markers",
    "description": null,
-   "specifications": [],
+   "specifications": [
+    {
+     "label": "Type",
+     "value": "Rapid diagnostic test kit"
+    }
+   ],
    "moq": null,
    "unit": null,
    "price": null,
    "currency": null,
    "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/hemoglobin-meter.htm",
+   "sourceUrl": "https://astamdiagno.com/new/products/fob-test/",
    "imageSources": []
   },
   {
-   "slug": "electric-heating-gel-pad",
-   "name": "Electric Heating Gel Pad",
-   "category": "other-products",
-   "subcategory": null,
+   "slug": "psa-test",
+   "name": "PSA Test",
+   "category": "rapid-diagnostic",
+   "subcategory": "Tumour Markers",
    "description": null,
-   "specifications": [],
+   "specifications": [
+    {
+     "label": "Type",
+     "value": "Rapid diagnostic test kit"
+    }
+   ],
    "moq": null,
    "unit": null,
    "price": null,
    "currency": null,
    "quoteOnly": true,
-   "sourceUrl": "https://www.larkcare.in/electric-heating-gel-pad.htm",
+   "sourceUrl": "https://astamdiagno.com/new/products/psa-test/",
    "imageSources": []
   }
  ]

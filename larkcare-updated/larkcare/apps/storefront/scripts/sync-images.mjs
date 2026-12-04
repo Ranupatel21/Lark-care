@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * Downloads real product photos from the live Lark Care site into public/products/<category>/<slug>/
+ * Downloads real product photos (Rapid Diagnostic products from astamdiagno.com; any product with a sourceUrl) into public/products/<category>/<slug>/
  * and writes src/data/product-images.json (slug -> local paths). Nothing is hotlinked afterwards.
  *
  *   npm run sync:images                 # all products
@@ -24,6 +24,7 @@ const reportPath = path.resolve(arg("report", path.join(root, "scripts/sync-repo
 const delay = Number(arg("delay", 1200));
 const limit = Number(arg("limit", Infinity));
 const imageRe = new RegExp(`https?://[\\w.-]*${arg("image-host", "wlimg\\.com")}/[^"'\\s)<>\\\\]*?/bc-full/[^"'\\s)<>\\\\]+?\\.(?:jpe?g|png|webp)`, "gi");
+const ogImage = (html) => (html.match(/<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)["']/i) ?? html.match(/<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:image["']/i) ?? [])[1] ?? null;
 const UA = "LarkCareCatalogSync/1.0 (+owner migrating own catalogue; contact info@larkcare.in)";
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -77,7 +78,9 @@ for (const product of catalog.products.slice(0, limit)) {
   if (!allowed(new URL(product.sourceUrl).pathname)) { report.products[product.slug] = { status: "blocked-by-robots" }; continue; }
   try {
     const html = await get(product.sourceUrl);
-    const { images, confidence } = pickImages(html.match(imageRe) ?? [], product);
+    // WordPress product pages (Astam): the page's og:image is the product's main photo.
+    const og = /astamdiagno\.com/.test(product.sourceUrl) ? ogImage(html) : null;
+    const { images, confidence } = og ? { images: [og], confidence: "og-image" } : pickImages(html.match(imageRe) ?? [], product);
     if (!images.length) { report.products[product.slug] = { status: "no-images-found" }; await sleep(delay); continue; }
     const saved = [];
     for (const [i, url] of images.entries()) {
@@ -106,6 +109,8 @@ const hashes = new Map();
 for (const [slug, r] of Object.entries(report.products)) for (const s of r.sources ?? []) hashes.set(s.sha256, [...(hashes.get(s.sha256) ?? []), slug]);
 report.duplicateContent = [...hashes.entries()].map(([sha256, v]) => ({ sha256, products: [...new Set(v)] })).filter((d) => d.products.length > 1);
 
+await fs.mkdir(path.dirname(imagesJson), { recursive: true });
+await fs.mkdir(path.dirname(reportPath), { recursive: true });
 await fs.writeFile(imagesJson, JSON.stringify(result, null, 1) + "\n");
 await fs.writeFile(reportPath, JSON.stringify(report, null, 1) + "\n");
 const ok = Object.values(report.products).filter((p) => p.status === "ok").length;

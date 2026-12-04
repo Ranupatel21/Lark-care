@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Accessibility, Activity, ArrowRight, ArrowUpRight, Bandage, Boxes, Check, FlaskConical, Globe2, HeartPulse, PackageCheck, Scale, ShieldPlus, Sparkles, Stethoscope, TestTube2, TestTubeDiagonal, Wind } from "lucide-react";
+import { Activity, ArrowRight, ArrowUpRight, Boxes, Check, Globe2, HeartPulse, PackageCheck, ShieldPlus, Sparkles, Stethoscope, TestTubeDiagonal, Wind } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 import { categories, catalogueStats, products } from "@/lib/catalog";
 import { InfinityBackdrop } from "@/components/storefront/infinity-backdrop";
@@ -7,21 +7,13 @@ import { ProductCard } from "@/components/storefront/product-card";
 import { Reveal } from "@/components/storefront/reveal";
 
 const categoryIcons: Record<string, LucideIcon> = {
-  "medical-accessories-and-equipments": PackageCheck,
-  "medical-catheter": Stethoscope,
-  "medical-safety-cares": ShieldPlus,
-  "medical-product": Activity,
-  "surgical-suture": Bandage,
-  "medical-testing-kit": TestTube2,
-  "rapid-test-kit": TestTubeDiagonal,
-  "medical-tape-and-bandage": Bandage,
-  "fetal-dopplers": HeartPulse,
-  "nebulizer-mask": Wind,
-  "weighing-scale": Scale,
-  "medical-reagent-kit": FlaskConical,
-  "nasal-cannulas": Wind,
-  "ortho-products": Accessibility,
-  "other-products": Boxes,
+  "infusion-therapy": Activity,
+  "anesthesia-respiratory-care": Wind,
+  "gastroenterology": Stethoscope,
+  "urology-nephrology": PackageCheck,
+  "surgery-drainage-system": ShieldPlus,
+  "miscellaneous": Boxes,
+  "rapid-diagnostic": TestTubeDiagonal,
 };
 
 export default function Home() {
