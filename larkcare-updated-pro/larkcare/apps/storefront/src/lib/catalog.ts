@@ -1,10 +1,10 @@
 /**
- * Catalogue data layer. Source of truth is src/data/catalog.json (shared with the API seed).
- * Product photos come ONLY from src/data/product-images.json, which `npm run sync:catalog`
- * fills with locally stored files; nothing is hotlinked from the old website.
+ * The bundled catalogue and photo map provide the initial listings.
+ * The storefront merges admin-managed product changes from the API.
  */
 import rawCatalog from "@/data/catalog.json";
 import rawImages from "@/data/product-images.json";
+import { API_URL } from "@/lib/api";
 
 export type ProductSpecification = { label: string; value: string };
 export type ProductImage = { src: string; alt: string };
@@ -40,6 +40,24 @@ export const productsMissingImages = products.filter((product) => product.images
 
 export const getCategory = (slug: string) => categories.find((category) => category.slug === slug);
 export const getProduct = (slug: string) => products.find((product) => product.slug === slug);
+export type ProductChange = Omit<Product, "id" | "images" | "purchasable"> & { active: boolean; storefrontImages?: ProductImage[] };
+export const productImageUrl = (src: string) => src.startsWith("/api/product-images/") ? `${API_URL}${src}` : src;
+export function applyProductChanges(changes: ProductChange[]) {
+  if (!changes.length) return products;
+  const bySlug = new Map(products.map((product) => [product.slug, product]));
+  for (const change of changes) {
+    const { active, storefrontImages, ...fields } = change;
+    if (!active) {
+      bySlug.delete(fields.slug);
+      continue;
+    }
+    const images = storefrontImages
+      ? storefrontImages.map(({ src, alt }) => ({ src: productImageUrl(src), alt: alt || fields.name }))
+      : bySlug.get(fields.slug)?.images ?? [];
+    bySlug.set(fields.slug, { ...fields, id: fields.slug, images, purchasable: !fields.quoteOnly && fields.price !== null });
+  }
+  return [...bySlug.values()];
+}
 export const getCategoryForProduct = (product: Product) => getCategory(product.category);
 export const productsInCategory = (slug: string) => products.filter((product) => product.category === slug);
 export const categoryCount = (slug: string) => productsInCategory(slug).length;
@@ -51,16 +69,21 @@ export function productSummary(product: Product): string | null {
   return specs.length ? specs.join(" · ") : null;
 }
 
-export function relatedProducts(product: Product, limit = 4): Product[] {
-  const same = products.filter((p) => p.slug !== product.slug && (product.subcategory ? p.subcategory === product.subcategory : p.category === product.category));
+export function relatedProducts(product: Product, limit = 4, listing = products): Product[] {
+  const same = listing.filter((p) => p.slug !== product.slug && p.category === product.category && (!product.subcategory || p.subcategory === product.subcategory));
   return same.sort((a, b) => Number(b.purchasable) - Number(a.purchasable)).slice(0, limit);
 }
 
-export function categoryDescription(category: Category): string {
+export function categoryDescription(category: Category, n = categoryCount(category.slug)): string {
   if (category.description) return category.description;
-  const n = categoryCount(category.slug);
   return `${n} ${n === 1 ? "product" : "products"} listed under ${category.name} in the Lark Care catalogue.`;
 }
+
+/** Browse tiles/menus: a category's subcategories when it has them, otherwise the category itself. */
+export type BrowseEntry = { key: string; name: string; href: string; count: number; categorySlug: string };
+export const browseEntries: BrowseEntry[] = categories.flatMap((c) => c.subcategories.length
+  ? c.subcategories.map((s) => ({ key: `${c.slug}:${s.slug}`, name: s.name, href: `/categories/${c.slug}?subcategory=${encodeURIComponent(s.name)}`, count: products.filter((p) => p.category === c.slug && p.subcategory === s.name).length, categorySlug: c.slug }))
+  : [{ key: c.slug, name: c.name, href: `/categories/${c.slug}`, count: categoryCount(c.slug), categorySlug: c.slug }]);
 
 export const catalogueStats = {
   categories: categories.length,

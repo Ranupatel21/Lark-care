@@ -6,6 +6,37 @@ import { useSearchParams } from "next/navigation";
 import { ArrowRight, CheckCircle2, Clock, XCircle } from "lucide-react";
 import { api, ApiError, type OrderView } from "@/lib/api";
 import { formatPaise } from "@/lib/format";
+import { fulfillmentLabel } from "@/lib/order-status";
+
+const paymentLabel: Record<OrderView["paymentStatus"], string> = {
+  pending: "Awaiting payment",
+  paid: "Paid",
+  failed: "Payment failed",
+};
+
+function TrackingNumber({ value }: { value: string }) {
+  const [message, setMessage] = useState("");
+
+  async function copyTrackingNumber() {
+    try {
+      await navigator.clipboard.writeText(value);
+      setMessage("Copied.");
+    } catch {
+      setMessage("Couldn’t copy. Select the tracking number to copy it manually.");
+    }
+  }
+
+  return <div>
+    <dt>Tracking number</dt>
+    <dd>
+      <div className="confirm-tracking">
+        <span>{value}</span>
+        <button className="confirm-copy" type="button" aria-label="Copy tracking number" onClick={copyTrackingNumber}>Copy</button>
+      </div>
+      <span className="confirm-copy-feedback" role="status">{message}</span>
+    </dd>
+  </div>;
+}
 
 export function OrderConfirmation() {
   const params = useSearchParams();
@@ -36,12 +67,21 @@ export function OrderConfirmation() {
 
   const paid = order.paymentStatus === "paid";
   const failed = order.paymentStatus === "failed";
+  const trackingNumber = order.trackingNumber?.trim();
   return <div className="confirm-wrap">
     <div className={`confirm-banner ${paid ? "ok" : failed ? "bad" : "wait"}`} role="status">
       {paid ? <CheckCircle2 size={30} /> : failed ? <XCircle size={30} /> : <Clock size={30} />}
       <div><h2>{paid ? "Thank you — your payment is confirmed." : failed ? "Your payment didn’t go through." : "We’re confirming your payment…"}</h2>
-        <p>{paid ? "Keep your order number for any enquiry. Our team will contact you about dispatch." : failed ? "No order has been confirmed. You can return to your cart and try again." : "This can take a minute. You don’t need to pay again; this page updates by itself."}</p></div>
+        <p>{paid ? "Keep your order number for any enquiry." : failed ? "No order has been confirmed. You can return to your cart and try again." : "This can take a minute. You don’t need to pay again; this page updates by itself."}</p></div>
     </div>
+    <section className="checkout-card confirm-status">
+      <h3>Payment and delivery</h3>
+      <dl>
+        <div><dt>Payment</dt><dd>{order.status === "cancelled" ? "Cancelled" : paymentLabel[order.paymentStatus]}</dd></div>
+        {paid && <div><dt>Fulfillment</dt><dd>{fulfillmentLabel[order.fulfillmentStatus ?? "unfulfilled"]}</dd></div>}
+        {paid && trackingNumber && <TrackingNumber key={`${order.orderNumber}:${trackingNumber}`} value={trackingNumber} />}
+      </dl>
+    </section>
     <div className="confirm-grid">
       <section className="checkout-card"><h3>Order {order.orderNumber}</h3>
         {order.lines.map((l) => <div className="summary-row" key={l.productSlug}><span>{l.name} × {l.quantity}</span><strong>{formatPaise(l.lineTotalPaise)}</strong></div>)}

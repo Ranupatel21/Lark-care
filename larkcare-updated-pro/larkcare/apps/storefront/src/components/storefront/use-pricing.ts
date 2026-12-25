@@ -24,7 +24,7 @@ export function usePricing(lines: Line[]) {
   }, [key]);
   const fresh = result?.key === key;
   return {
-    pricing: lines.length ? result?.pricing ?? null : null,
+    pricing: lines.length && fresh ? result?.pricing ?? null : null,
     error: lines.length && fresh ? result?.error ?? null : null,
     loading: lines.length > 0 && !fresh,
   };

@@ -20,6 +20,10 @@ export const errorHandler: ErrorRequestHandler = (err, _req, res, _next) => {
     res.status(400).json({ error: { code: "BAD_JSON", message: "Malformed JSON body" } });
     return;
   }
+  if (typeof err === "object" && err && "type" in err && err.type === "entity.too.large") {
+    res.status(413).json({ error: { code: "PAYLOAD_TOO_LARGE", message: "The file is larger than the upload limit." } });
+    return;
+  }
   if (typeof err === "object" && err && (err as { code?: number }).code === 11000) {
     res.status(409).json({ error: { code: "DUPLICATE", message: "Resource already exists" } });
     return;

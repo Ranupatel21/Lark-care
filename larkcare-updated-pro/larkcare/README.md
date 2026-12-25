@@ -1,10 +1,11 @@
 # Lark Care — storefront + API
 
-Monorepo with two independent apps:
+Monorepo with three apps:
 
 | App | Stack | Purpose |
 |---|---|---|
 | `apps/storefront` | Next.js 16 (App Router), React 19, Tailwind 4 | Catalogue, cart, checkout UI, RFQ, account |
+| `apps/admin` | Next.js 16 (App Router), React 19 | Local operator sign-in, product and order management |
 | `apps/api` | Node 20+, Express 5, TypeScript, MongoDB + Mongoose, Zod, JWT, bcryptjs, Razorpay SDK | Pricing, orders, payments, webhooks, RFQ, auth, addresses |
 
 ## Architecture in one paragraph
@@ -48,6 +49,14 @@ cd apps/api        && npm ci && npm run build && NODE_ENV=production npm start
 cd apps/storefront && npm ci && npm run build && npm start
 ```
 Checks: `npm run lint`, `npm run typecheck`, `npm test` (API; needs a local MongoDB, override with `TEST_MONGODB_URI`).
+
+## Store admin
+
+Register a dedicated operator account through the storefront. From `apps/api`, run `npm run admin:grant -- operator@example.com` against the same database as the API. In a separate terminal, start the operator app from `apps/admin` with `npm ci` and `npm run dev`. Open `http://localhost:3001/` while the API is running. The storefront and operator apps run on separate ports and use the same backend and database.
+
+Admin API access defaults to loopback in development and is disabled in production. Keep `/api/admin` out of public reverse-proxy routes. For a private HTTPS loopback setup, explicitly enable `ADMIN_ACCESS=loopback`, set `ADMIN_CORS_ORIGINS` to the admin app’s origin, and use matching loopback hostnames for the admin app and API.
+
+The panel manages product listings and photos, fulfillment and tracking for paid orders, customer records, and enquiry status. Uploaded photos are stored in MongoDB. Include the product image collection when backing up the database. Product edits and additions made in the panel are preserved by catalogue seeding.
 
 ## Razorpay configuration
 
@@ -106,7 +115,6 @@ Secrets only via env; `.env*` is git-ignored. The browser never supplies prices.
 
 ## Known gaps
 * No order-confirmation **email** (on-screen confirmation only; hook point: `onOrderPaid` in `apps/api/src/app.ts`).
-* No admin UI for orders/RFQs (data lives in MongoDB collections `orders`, `payments`, `rfqs`).
 * Not implemented: international payments, refunds UI, stock levels, GST invoices.
 * Saved addresses exist in the API but checkout does not yet pre-fill from them.
 * Astam product pages (specifications, descriptions) were not read individually; Rapid Diagnostic products currently have name and subcategory only.

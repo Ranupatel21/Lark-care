@@ -9,7 +9,9 @@ const schema = z.object({
   MONGODB_URI: z.string().min(1, "MONGODB_URI is required"),
   JWT_SECRET: z.string().min(32, "JWT_SECRET must be at least 32 characters"),
   JWT_EXPIRES_IN: z.string().default("7d"),
-  CORS_ORIGINS: z.string().default("http://localhost:3000"),
+  CORS_ORIGINS: z.string().default("http://localhost:3000,http://127.0.0.1:3000"),
+  ADMIN_ACCESS: z.enum(["loopback", "disabled"]).optional(),
+  ADMIN_CORS_ORIGINS: z.string().default("http://localhost:3001,http://127.0.0.1:3001"),
   // Razorpay (use TEST keys while developing: rzp_test_...). All optional so the API can boot without them.
   RAZORPAY_KEY_ID: z.string().optional(),
   RAZORPAY_KEY_SECRET: z.string().optional(),

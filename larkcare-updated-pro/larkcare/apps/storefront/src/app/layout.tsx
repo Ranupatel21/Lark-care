@@ -1,8 +1,10 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import "./storefront-design.css";
 import { CartProvider } from "@/components/storefront/cart-provider";
 import { SiteHeader } from "@/components/storefront/site-header";
 import { SiteFooter } from "@/components/storefront/site-footer";
+import { loadProductChanges } from "@/lib/live-catalog";
 
 const site = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 export const metadata: Metadata = {
@@ -14,6 +16,7 @@ export const metadata: Metadata = {
 };
 export const viewport: Viewport = { themeColor: "#000000" };
 
-export default function RootLayout({ children }: LayoutProps<"/">) {
-  return <html lang="en" className="h-full antialiased"><body className="min-h-full flex flex-col"><CartProvider><SiteHeader />{children}<SiteFooter /></CartProvider></body></html>;
+export default async function RootLayout({ children }: LayoutProps<"/">) {
+  const productChanges = await loadProductChanges();
+  return <html lang="en" className="h-full antialiased"><body className="min-h-full flex flex-col"><CartProvider productChanges={productChanges}><SiteHeader />{children}<SiteFooter /></CartProvider></body></html>;
 }

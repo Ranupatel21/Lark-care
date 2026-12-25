@@ -39,6 +39,9 @@ const productSchema = new Schema({
   active: { type: Boolean, default: true },
   sourceUrl: { type: String, default: null },
   imageSources: [String],
+  storefrontImages: { type: [{ src: String, alt: String, _id: false }], default: undefined },
+  adminManaged: { type: Boolean, default: false, index: true },
+  revision: { type: Number, default: 0 },
 });
 
 const customerSchema = new Schema({
@@ -47,7 +50,10 @@ const customerSchema = new Schema({
   name: { type: String, required: true },
   phone: String,
   company: String,
+  role: { type: String, enum: ["customer", "admin"], default: "customer" },
   addresses: [addressSchema],
+  cartItems: [{ slug: String, quantity: Number, _id: false }],
+  cartRevision: { type: Number, default: 0 },
 }, { timestamps: true });
 
 const orderLine = new Schema({
@@ -68,6 +74,9 @@ const orderSchema = new Schema({
   paymentStatus: { type: String, enum: ["pending", "paid", "failed"], default: "pending" },
   payment: { type: Schema.Types.ObjectId, ref: "Payment" },
   paidAt: Date,
+  fulfillmentStatus: { type: String, enum: ["unfulfilled", "processing", "shipped", "delivered"], default: "unfulfilled" },
+  trackingNumber: String,
+  adminNote: { type: String, select: false },
 }, { timestamps: true });
 
 const paymentSchema = new Schema({
@@ -101,10 +110,19 @@ const rfqSchema = new Schema({
 export const Category = mongoose.model("Category", categorySchema);
 export const Product = mongoose.model("Product", productSchema);
 export const Customer = mongoose.model("Customer", customerSchema);
+export const AdminSession = mongoose.model("AdminSession", new Schema({
+  tokenHash: { type: String, required: true, unique: true },
+  customer: { type: Schema.Types.ObjectId, ref: "Customer", required: true },
+  expiresAt: { type: Date, required: true, expires: 0 },
+}));
 export const Order = mongoose.model("Order", orderSchema);
 export const Payment = mongoose.model("Payment", paymentSchema);
 export const WebhookEvent = mongoose.model("WebhookEvent", webhookEventSchema);
 export const Rfq = mongoose.model("Rfq", rfqSchema);
+export const ProductImageAsset = mongoose.model("ProductImageAsset", new Schema({
+  contentType: { type: String, required: true },
+  data: { type: Buffer, required: true },
+}));
 
 export type OrderDoc = InferSchemaType<typeof orderSchema> & { _id: Types.ObjectId };
 export type ProductDoc = InferSchemaType<typeof productSchema> & { _id: Types.ObjectId };

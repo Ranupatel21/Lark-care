@@ -15,6 +15,7 @@ import { ordersRouter } from "./routes/orders.js";
 import { paymentsRouter } from "./routes/payments.js";
 import { webhookRouter } from "./routes/webhooks.js";
 import { rfqRouter } from "./routes/rfq.js";
+import { adminRouter } from "./routes/admin.js";
 
 export type AppDeps = { env: Env; gateway: RazorpayGateway | null; onOrderPaid?: (orderNumber: string) => void | Promise<void> };
 
@@ -24,7 +25,12 @@ export function createApp({ env, gateway, onOrderPaid }: AppDeps) {
   app.disable("x-powered-by");
   app.set("trust proxy", 1);
   app.use(helmet());
-  app.use(cors({ origin: env.CORS_ORIGINS.split(",").map((s) => s.trim()) }));
+  const allowedOrigins = env.CORS_ORIGINS.split(",").map((s) => s.trim());
+  const adminOrigins = env.ADMIN_CORS_ORIGINS.split(",").map((s) => s.trim());
+  app.use(cors<express.Request>((req, done) => {
+    const admin = req.path === "/api/admin" || req.path.startsWith("/api/admin/");
+    done(null, { origin: admin ? adminOrigins : allowedOrigins, credentials: admin });
+  }));
 
   // Webhooks first: they need the raw body and are authenticated by signature, not by origin or rate limit.
   app.use("/api/webhooks", webhookRouter(env, gateway, fx));
@@ -43,6 +49,7 @@ export function createApp({ env, gateway, onOrderPaid }: AppDeps) {
   app.use("/api/orders", ordersRouter(env));
   app.use("/api/payments", limiter(100), paymentsRouter(env, gateway, fx));
   app.use("/api/rfq", limiter(30), rfqRouter(env));
+  app.use("/api/admin", adminRouter(env));
 
   app.use((_req, res) => { res.status(404).json({ error: { code: "NOT_FOUND", message: "Route not found" } }); });
   app.use(errorHandler);

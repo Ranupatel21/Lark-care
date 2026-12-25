@@ -1,6 +1,8 @@
 import { afterAll, beforeEach, describe, expect, it } from "vitest";
+import { readFileSync } from "node:fs";
 import mongoose from "mongoose";
-import { Order, Payment, WebhookEvent } from "../src/models/index.js";
+import { Customer, Order, Payment, WebhookEvent } from "../src/models/index.js";
+import { seedCatalog } from "../src/services/seed.js";
 import { signCheckout, signWebhook } from "../src/lib/crypto.js";
 import { KEY_SECRET, WEBHOOK_SECRET, address, checkoutBody, contact, setup } from "./helpers.js";
 
@@ -17,12 +19,16 @@ const webhook = (event: string, payment: object, id = `evt_${Math.random().toStr
   const raw = JSON.stringify({ event, payload: { payment: { entity: payment } } });
   return ctx.api.post("/api/webhooks/razorpay").set("content-type", "application/json").set("x-razorpay-signature", signWebhook(raw, secret)).set("x-razorpay-event-id", id).send(raw);
 };
+const catalogue = JSON.parse(readFileSync(new URL("../../storefront/src/data/catalog.json", import.meta.url), "utf8")) as {
+  categories: { slug: string }[];
+  products: { slug: string; category: string }[];
+};
 
 describe("catalogue", () => {
-  it("serves 7 categories / 110 products and flags quote-only items", async () => {
+  it("serves the seeded categories and products and flags quote-only items", async () => {
     const c = await ctx.api.get("/api/categories");
-    expect(c.body.categories).toHaveLength(7);
-    expect(c.body.categories.reduce((n: number, x: { productCount: number }) => n + x.productCount, 0)).toBe(110);
+    expect(c.body.categories.map(({ slug }: { slug: string }) => slug).sort()).toEqual(catalogue.categories.map(({ slug }) => slug).sort());
+    expect(c.body.categories.reduce((n: number, x: { productCount: number }) => n + x.productCount, 0)).toBe(catalogue.products.length);
     const priced = await ctx.api.get("/api/products/bain-circuit");
     expect(priced.body.product).toMatchObject({ purchasable: true, price: 220, moq: 50 });
     const quote = await ctx.api.get("/api/products/hiv-1-hiv-2-antibody-test");
@@ -30,8 +36,13 @@ describe("catalogue", () => {
     expect((await ctx.api.get("/api/products/nope")).status).toBe(404);
   });
   it("filters by category and paginates", async () => {
-    const r = await ctx.api.get("/api/products?category=anesthesia-respiratory-care&limit=5");
-    expect(r.body.total).toBe(28); expect(r.body.products).toHaveLength(5); expect(r.body.pages).toBe(6);
+    const category = "surgical-disposable-products";
+    const total = catalogue.products.filter((product) => product.category === category).length;
+    const r = await ctx.api.get(`/api/products?category=${category}&limit=5`);
+    expect(r.body.total).toBe(total);
+    expect(r.body.products).toHaveLength(5);
+    expect(r.body.products.every((product: { category: string }) => product.category === category)).toBe(true);
+    expect(r.body.pages).toBe(Math.ceil(total / 5));
   });
 });
 
@@ -57,6 +68,112 @@ describe("cart pricing (server is the source of truth)", () => {
   it("merges duplicate lines before checking MOQ", async () => {
     const r = await ctx.api.post("/api/cart/validate").send({ items: [{ slug: "bain-circuit", quantity: 30 }, { slug: "bain-circuit", quantity: 20 }] });
     expect(r.status).toBe(200); expect(r.body.pricing.lines).toHaveLength(1);
+  });
+});
+
+describe("saved account cart", () => {
+  it("stores validated lines for the owner and prevents stale writes", async () => {
+    const register = async (email: string) => {
+      const result = await ctx.api.post("/api/auth/register").send({ name: "Cart Customer", email, password: "Example42" });
+      expect(result.status).toBe(201);
+      return `Bearer ${result.body.token}`;
+    };
+    const owner = await register("cart-owner@example.com");
+    const other = await register("cart-other@example.com");
+    const original = await ctx.api.get("/api/cart").set("Authorization", owner);
+    expect(original.body).toEqual({ revision: 0, items: [] });
+    const product = { slug: "bain-circuit", quantity: 50 };
+    const write = await ctx.api.put("/api/cart").set("Authorization", owner).send({ revision: 0, items: [{ ...product, price: 1 }] });
+    expect(write.body).toEqual({ revision: 1, items: [product] });
+    expect((await ctx.api.get("/api/cart").set("Authorization", owner)).body).toEqual(write.body);
+    expect((await ctx.api.get("/api/cart").set("Authorization", other)).body.items).toEqual([]);
+    expect((await ctx.api.get("/api/cart")).status).toBe(401);
+    expect((await ctx.api.put("/api/cart").set("Authorization", owner).send({ revision: 1, items: [{ ...product, quantity: 1 }] })).status).toBe(422);
+    expect((await ctx.api.put("/api/cart").set("Authorization", owner).send({ revision: 0, items: [] })).status).toBe(409);
+    expect((await ctx.api.put("/api/cart").set("Authorization", owner).send({ revision: 1, items: [] })).body).toEqual({ revision: 2, items: [] });
+  });
+});
+
+describe("store admin", () => {
+  async function accounts() {
+    const register = (email: string) => ctx.api.post("/api/auth/register").send({ name: "Test Operator", email, password: "Example42", role: "admin" });
+    const owner = await register("operator@example.com");
+    const customer = await register("customer@example.com");
+    expect(customer.body.customer.role).toBe("customer");
+    await Customer.updateOne({ email: "operator@example.com" }, { $set: { role: "admin" } });
+    const login = await ctx.api.post("/api/admin/login").send({ email: "operator@example.com", password: "Example42" });
+    expect(login.status).toBe(204);
+    const cookie = String(login.headers["set-cookie"]?.[0]);
+    expect(cookie).toContain("HttpOnly");
+    expect(cookie).toContain("SameSite=Strict");
+    return { admin: cookie.split(";")[0]!, oldOwner: `Bearer ${owner.body.token}`, shopper: `Bearer ${customer.body.token}` };
+  }
+
+  it("protects admin records and keeps password hashes out of customer results", async () => {
+    const { admin, shopper, oldOwner } = await accounts();
+    expect((await ctx.api.get("/api/admin/overview")).status).toBe(401);
+    expect((await ctx.api.get("/api/admin/customers").set("Authorization", shopper)).status).toBe(401);
+    expect((await ctx.api.get("/api/admin/customers").set("Authorization", oldOwner)).status).toBe(401);
+    expect((await ctx.api.post("/api/admin/login").send({ email: "customer@example.com", password: "Example42" })).status).toBe(401);
+    expect((await ctx.api.post("/api/auth/login").send({ email: "operator@example.com", password: "Example42" })).status).toBe(401);
+    expect((await ctx.api.get("/api/auth/me").set("Cookie", admin)).status).toBe(401);
+    expect((await ctx.api.get("/api/admin/overview").set("Cookie", admin).set("Host", "public.example.com")).status).toBe(403);
+    expect((await ctx.api.get("/api/admin/overview").set("Cookie", admin).set("X-Forwarded-For", "192.0.2.10")).status).toBe(403);
+    expect((await ctx.api.get("/api/admin/overview").set("Cookie", admin).set("Origin", "http://127.0.0.1:3000")).status).toBe(403);
+    expect((await ctx.api.get("/api/admin/overview").set("Cookie", admin).set("Origin", "http://127.0.0.1:3001")).status).toBe(200);
+    expect((await ctx.api.post("/api/admin/logout").set("Cookie", admin).set("Origin", "https://public.example.com")).status).toBe(403);
+    const customers = await ctx.api.get("/api/admin/customers?q=customer").set("Cookie", admin);
+    expect(customers.body.items).toHaveLength(1);
+    expect(customers.body.items[0]).toMatchObject({ email: "customer@example.com", orderCount: 0 });
+    expect(customers.body.items[0]).not.toHaveProperty("passwordHash");
+    expect((await ctx.api.post("/api/admin/logout").set("Cookie", admin)).status).toBe(204);
+    expect((await ctx.api.get("/api/admin/overview").set("Cookie", admin)).status).toBe(401);
+    expect((await ctx.api.get("/api/auth/me").set("Authorization", shopper)).status).toBe(200);
+  });
+
+  it("publishes product edits and validated photos and preserves them on reseed", async () => {
+    const { admin } = await accounts();
+    const photo = Buffer.from("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jEioAAAAASUVORK5CYII=", "base64");
+    const upload = await ctx.api.post("/api/admin/images").set("Cookie", admin).type("image/png").send(photo);
+    expect(upload.status).toBe(201);
+    const image = await ctx.api.get(upload.body.src);
+    expect(image.status).toBe(200);
+    expect(image.body).toEqual(photo);
+    expect((await ctx.api.post("/api/admin/images").set("Cookie", admin).type("image/png").send(Buffer.from("text"))).status).toBe(415);
+    const category = catalogue.products.find(({ slug }) => slug === "bain-circuit")!.category;
+    const fields = {
+      slug: "admin-product", name: "Admin Product", category, subcategory: null, description: "New description",
+      active: true, quoteOnly: false, price: 125, moq: 1, unit: "Piece", specifications: [], revision: 0,
+      storefrontImages: [{ src: upload.body.src, alt: "New photo" }],
+    };
+    expect((await ctx.api.post("/api/admin/products").set("Cookie", admin).send(fields)).status).toBe(201);
+    const change = await ctx.api.put("/api/admin/products/bain-circuit").set("Cookie", admin).send({ ...fields, price: 350, name: "Updated Bain Circuit", moq: 50 });
+    expect(change.status).toBe(200);
+    expect((await ctx.api.put("/api/admin/products/bain-circuit").set("Cookie", admin).send(fields)).status).toBe(409);
+    await seedCatalog(ctx.env.CATALOG_PATH);
+    expect((await ctx.api.get("/api/storefront/overrides")).body.products).toEqual(expect.arrayContaining([
+      expect.objectContaining({ slug: "admin-product", active: true, storefrontImages: fields.storefrontImages }),
+      expect.objectContaining({ slug: "bain-circuit", name: "Updated Bain Circuit", price: 350 }),
+    ]));
+    expect((await ctx.api.post("/api/cart/validate").send({ items: [{ slug: "bain-circuit", quantity: 50 }] })).body.pricing.subtotalPaise).toBe(1_750_000);
+    expect((await ctx.api.put("/api/admin/products/admin-product").set("Cookie", admin).send({ ...fields, active: false })).status).toBe(200);
+    expect((await ctx.api.get("/api/products/admin-product")).status).toBe(404);
+  });
+
+  it("records fulfillment independently of payment and updates enquiry status", async () => {
+    const { admin } = await accounts();
+    const order = await startCheckout();
+    const update = { fulfillmentStatus: "shipped", trackingNumber: "SHIP-123", adminNote: "Warehouse note" };
+    expect((await ctx.api.patch(`/api/admin/orders/${order.orderNumber}`).set("Cookie", admin).send(update)).status).toBe(422);
+    ctx.gateway.setPayment("pay_admin1", order.razorpay.orderId, "captured");
+    await webhook("payment.captured", ctx.gateway.payments.get("pay_admin1")!);
+    const shipped = await ctx.api.patch(`/api/admin/orders/${order.orderNumber}`).set("Cookie", admin).send(update);
+    expect(shipped.body.item).toMatchObject({ ...update, paymentStatus: "paid", status: "paid" });
+    const publicView = await ctx.api.get(`/api/orders/${order.orderNumber}?token=${order.accessToken}`);
+    expect(publicView.body.order).not.toHaveProperty("adminNote");
+    const request = await ctx.api.post("/api/rfq").send({ type: "contact", contact: { name: "Test Client", email: "client@example.com" }, message: "Please send your catalogue." });
+    const enquiry = await ctx.api.patch(`/api/admin/enquiries/${request.body.reference}`).set("Cookie", admin).send({ status: "in_review" });
+    expect(enquiry.body.item.status).toBe("in_review");
   });
 });
 

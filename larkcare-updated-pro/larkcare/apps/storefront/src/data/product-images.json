@@ -1,470 +1,2328 @@
 {
  "infusion-set-standard": [
   {
-   "src": "/products/infusion-therapy/infusion-set-standard/1.png",
+   "src": "/products/surgical-disposable-products/infusion-set-standard/catalogue.webp",
    "alt": "Infusion Set (Standard)"
   }
  ],
  "infusion-set-premium": [
   {
-   "src": "/products/infusion-therapy/infusion-set-premium/1.png",
+   "src": "/products/surgical-disposable-products/infusion-set-premium/catalogue.webp",
    "alt": "Infusion Set (Premium)"
   }
  ],
  "blood-transfusion-set": [
   {
-   "src": "/products/infusion-therapy/blood-transfusion-set/1.png",
+   "src": "/products/surgical-disposable-products/blood-transfusion-set/catalogue.webp",
    "alt": "Blood Transfusion Set"
   }
  ],
  "i-v-cannula": [
   {
-   "src": "/products/infusion-therapy/i-v-cannula/1.png",
+   "src": "/products/surgical-disposable-products/i-v-cannula/catalogue.webp",
    "alt": "I V Cannula"
   }
  ],
  "measure-volume-set": [
   {
-   "src": "/products/infusion-therapy/measure-volume-set/1.png",
+   "src": "/products/surgical-disposable-products/measure-volume-set/catalogue.webp",
    "alt": "Measure Volume Set"
   }
  ],
  "dial-flow-regulator": [
   {
-   "src": "/products/infusion-therapy/dial-flow-regulator/1.png",
+   "src": "/products/surgical-disposable-products/dial-flow-regulator/catalogue.webp",
    "alt": "Dial Flow Regulator"
   }
  ],
  "extension-line": [
   {
-   "src": "/products/infusion-therapy/extension-line/1.png",
+   "src": "/products/surgical-disposable-products/extension-line/catalogue.webp",
    "alt": "Extension Line"
   }
  ],
  "pressure-monitoring-line": [
   {
-   "src": "/products/infusion-therapy/pressure-monitoring-line/1.png",
+   "src": "/products/surgical-disposable-products/pressure-monitoring-line/catalogue.webp",
    "alt": "Pressure Monitoring Line"
   }
  ],
  "codan-set": [
   {
-   "src": "/products/infusion-therapy/codan-set/1.png",
+   "src": "/products/surgical-disposable-products/codan-set/catalogue.webp",
    "alt": "Codan Set"
   }
  ],
  "a-v-fistula-needle": [
   {
-   "src": "/products/infusion-therapy/a-v-fistula-needle/1.png",
+   "src": "/products/surgical-disposable-products/a-v-fistula-needle/catalogue.webp",
    "alt": "A V Fistula Needle"
   }
  ],
  "nasal-cannula": [
   {
-   "src": "/products/anesthesia-respiratory-care/nasal-cannula/1.png",
+   "src": "/products/surgical-disposable-products/nasal-cannula/catalogue.webp",
    "alt": "Nasal Cannula"
   }
  ],
  "oxygen-mask": [
   {
-   "src": "/products/anesthesia-respiratory-care/oxygen-mask/1.png",
+   "src": "/products/surgical-disposable-products/oxygen-mask/catalogue.webp",
    "alt": "Oxygen Mask"
   }
  ],
  "high-concentration-mask": [
   {
-   "src": "/products/anesthesia-respiratory-care/high-concentration-mask/1.png",
+   "src": "/products/surgical-disposable-products/high-concentration-mask/catalogue.webp",
    "alt": "High Concentration Mask"
   }
  ],
  "nebuliser-mask-with-t-piece": [
   {
-   "src": "/products/anesthesia-respiratory-care/nebuliser-mask-with-t-piece/1.png",
+   "src": "/products/surgical-disposable-products/nebuliser-mask-with-t-piece/catalogue.webp",
    "alt": "Nebuliser Mask With T Piece"
   }
  ],
  "nebuliser-mask": [
   {
-   "src": "/products/anesthesia-respiratory-care/nebuliser-mask/1.png",
+   "src": "/products/surgical-disposable-products/nebuliser-mask/catalogue.webp",
    "alt": "Nebuliser Mask"
   }
  ],
  "nebuliser-kit": [
   {
-   "src": "/products/anesthesia-respiratory-care/nebuliser-kit/1.png",
+   "src": "/products/surgical-disposable-products/nebuliser-kit/catalogue.webp",
    "alt": "Nebuliser Kit"
   }
  ],
  "multi-flow-venturi-mask": [
   {
-   "src": "/products/anesthesia-respiratory-care/multi-flow-venturi-mask/1.png",
+   "src": "/products/surgical-disposable-products/multi-flow-venturi-mask/catalogue.webp",
    "alt": "Multi Flow Venturi Mask"
   }
  ],
  "multi-flow-single-dial-venturi-mask": [
   {
-   "src": "/products/anesthesia-respiratory-care/multi-flow-single-dial-venturi-mask/1.png",
+   "src": "/products/surgical-disposable-products/multi-flow-single-dial-venturi-mask/catalogue.webp",
    "alt": "Multi Flow Single Dial Venturi Mask"
   }
  ],
  "t-oxygenator": [
   {
-   "src": "/products/anesthesia-respiratory-care/t-oxygenator/1.png",
+   "src": "/products/surgical-disposable-products/t-oxygenator/catalogue.webp",
    "alt": "T-Oxygenator"
   }
  ],
  "3-ball-spirometer": [
   {
-   "src": "/products/anesthesia-respiratory-care/3-ball-spirometer/1.png",
+   "src": "/products/surgical-disposable-products/3-ball-spirometer/catalogue.webp",
    "alt": "3 Ball Spirometer"
   }
  ],
  "air-cushion-mask": [
   {
-   "src": "/products/anesthesia-respiratory-care/air-cushion-mask/1.png",
+   "src": "/products/surgical-disposable-products/air-cushion-mask/catalogue.webp",
    "alt": "Air Cushion Mask"
   }
  ],
  "bi-pap-mask": [
   {
-   "src": "/products/anesthesia-respiratory-care/bi-pap-mask/1.png",
+   "src": "/products/surgical-disposable-products/bi-pap-mask/catalogue.webp",
    "alt": "Bi-Pap Mask"
   }
  ],
  "catheter-mount": [
   {
-   "src": "/products/anesthesia-respiratory-care/catheter-mount/1.png",
+   "src": "/products/surgical-disposable-products/catheter-mount/catalogue.webp",
    "alt": "Catheter Mount"
   }
  ],
  "hme-filter": [
   {
-   "src": "/products/anesthesia-respiratory-care/hme-filter/1.png",
+   "src": "/products/surgical-disposable-products/hme-filter/catalogue.webp",
    "alt": "HME Filter"
   }
  ],
  "bvf-filter": [
   {
-   "src": "/products/anesthesia-respiratory-care/bvf-filter/1.png",
+   "src": "/products/surgical-disposable-products/bvf-filter/catalogue.webp",
    "alt": "BVF Filter"
   }
  ],
  "hme-bvf-filter": [
   {
-   "src": "/products/anesthesia-respiratory-care/hme-bvf-filter/1.png",
+   "src": "/products/surgical-disposable-products/hme-bvf-filter/catalogue.webp",
    "alt": "HME / BVF Filter"
   }
  ],
  "ventilator-circuit-plain": [
   {
-   "src": "/products/anesthesia-respiratory-care/ventilator-circuit-plain/1.png",
+   "src": "/products/surgical-disposable-products/ventilator-circuit-plain/catalogue.webp",
    "alt": "Ventilator Circuit (Plain)"
   }
  ],
  "ventilator-circuit-swt": [
   {
-   "src": "/products/anesthesia-respiratory-care/ventilator-circuit-swt/1.png",
+   "src": "/products/surgical-disposable-products/ventilator-circuit-swt/catalogue.webp",
    "alt": "Ventilator Circuit (SWT)"
   }
  ],
  "ventilator-circuit-dwt": [
   {
-   "src": "/products/anesthesia-respiratory-care/ventilator-circuit-dwt/1.png",
+   "src": "/products/surgical-disposable-products/ventilator-circuit-dwt/catalogue.webp",
    "alt": "Ventilator Circuit (DWT)"
   }
  ],
  "ventilator-kit": [
   {
-   "src": "/products/anesthesia-respiratory-care/ventilator-kit/1.png",
+   "src": "/products/surgical-disposable-products/ventilator-kit/catalogue.webp",
    "alt": "Ventilator Kit"
   }
  ],
  "bain-circuit": [
   {
-   "src": "/products/anesthesia-respiratory-care/bain-circuit/1.png",
+   "src": "/products/surgical-disposable-products/bain-circuit/catalogue.webp",
    "alt": "Bain Circuit"
   }
  ],
  "guedel-airways": [
   {
-   "src": "/products/anesthesia-respiratory-care/guedel-airways/1.png",
+   "src": "/products/surgical-disposable-products/guedel-airways/catalogue.webp",
    "alt": "Guedel Airways"
   }
  ],
  "ambu-bag-silicone": [
   {
-   "src": "/products/anesthesia-respiratory-care/ambu-bag-silicone/1.png",
+   "src": "/products/surgical-disposable-products/ambu-bag-silicone/catalogue.webp",
    "alt": "Ambu Bag (Silicone)"
   }
  ],
  "e-t-tube-plain": [
   {
-   "src": "/products/anesthesia-respiratory-care/e-t-tube-plain/1.png",
+   "src": "/products/surgical-disposable-products/e-t-tube-plain/catalogue.webp",
    "alt": "E T Tube Plain"
   }
  ],
  "e-t-tube-cuffed": [
   {
-   "src": "/products/anesthesia-respiratory-care/e-t-tube-cuffed/1.png",
+   "src": "/products/surgical-disposable-products/e-t-tube-cuffed/catalogue.webp",
    "alt": "E T Tube Cuffed"
   }
  ],
  "re-inforced-e-t-tube": [
   {
-   "src": "/products/anesthesia-respiratory-care/re-inforced-e-t-tube/1.png",
+   "src": "/products/surgical-disposable-products/re-inforced-e-t-tube/catalogue.webp",
    "alt": "Re-Inforced E.T. Tube"
   }
  ],
  "central-venous-catheter-cvc": [
   {
-   "src": "/products/anesthesia-respiratory-care/central-venous-catheter-cvc/1.png",
-   "alt": "Central Venous Catheter (CVC)"
+   "src": "/products/surgical-disposable-products/central-venous-catheter-cvc/manish-medi.webp",
+   "alt": "Triple-lumen central venous catheter"
   }
  ],
  "laryngeal-mask": [
   {
-   "src": "/products/anesthesia-respiratory-care/laryngeal-mask/1.png",
+   "src": "/products/surgical-disposable-products/laryngeal-mask/catalogue.webp",
    "alt": "Laryngeal Mask"
   }
  ],
  "infant-feeding-tube": [
   {
-   "src": "/products/gastroenterology/infant-feeding-tube/1.png",
+   "src": "/products/surgical-disposable-products/infant-feeding-tube/catalogue.webp",
    "alt": "Infant Feeding Tube"
   }
  ],
  "mucus-extractor": [
   {
-   "src": "/products/gastroenterology/mucus-extractor/1.png",
+   "src": "/products/surgical-disposable-products/mucus-extractor/catalogue.webp",
    "alt": "Mucus Extractor"
   }
  ],
  "ryels-tube": [
   {
-   "src": "/products/gastroenterology/ryels-tube/1.png",
+   "src": "/products/surgical-disposable-products/ryels-tube/catalogue.webp",
    "alt": "Ryels Tube"
   }
  ],
  "tur-set": [
   {
-   "src": "/products/urology-nephrology/tur-set/1.png",
-   "alt": "TUR Set"
+   "src": "/products/surgical-disposable-products/tur-set/manish-medi.webp",
+   "alt": "TUR irrigation set"
   }
  ],
  "nelaton-catheter": [
   {
-   "src": "/products/urology-nephrology/nelaton-catheter/1.png",
+   "src": "/products/surgical-disposable-products/nelaton-catheter/catalogue.webp",
    "alt": "Nelaton Catheter"
   }
  ],
  "folleys-catheter": [
   {
-   "src": "/products/urology-nephrology/folleys-catheter/1.png",
-   "alt": "Folleys Catheter"
+   "src": "/products/surgical-disposable-products/folleys-catheter/manish-medi.webp",
+   "alt": "Foley balloon catheters"
   }
  ],
  "d-j-stent": [
   {
-   "src": "/products/urology-nephrology/d-j-stent/1.png",
-   "alt": "D J Stent"
+   "src": "/products/surgical-disposable-products/d-j-stent/manish-medi.webp",
+   "alt": "Double J ureteral stents"
   }
  ],
  "urethral-catheter": [
   {
-   "src": "/products/urology-nephrology/urethral-catheter/1.png",
+   "src": "/products/surgical-disposable-products/urethral-catheter/catalogue.webp",
    "alt": "Urethral Catheter"
   }
  ],
  "hemodialysis-catheter-kit": [
   {
-   "src": "/products/urology-nephrology/hemodialysis-catheter-kit/1.png",
+   "src": "/products/surgical-disposable-products/hemodialysis-catheter-kit/catalogue.webp",
    "alt": "Hemodialysis Catheter Kit"
   }
  ],
  "femoral-catheter": [
   {
-   "src": "/products/urology-nephrology/femoral-catheter/1.png",
-   "alt": "Femoral Catheter"
+   "src": "/products/surgical-disposable-products/femoral-catheter/manish-medi.webp",
+   "alt": "Single-lumen femoral catheter"
   }
  ],
  "blood-tubing-set": [
   {
-   "src": "/products/urology-nephrology/blood-tubing-set/1.png",
+   "src": "/products/surgical-disposable-products/blood-tubing-set/catalogue.webp",
    "alt": "Blood Tubing Set"
   }
  ],
  "urometer-with-urine-bag": [
   {
-   "src": "/products/urology-nephrology/urometer-with-urine-bag/1.png",
+   "src": "/products/surgical-disposable-products/urometer-with-urine-bag/catalogue.webp",
    "alt": "Urometer With Urine Bag"
   }
  ],
  "urine-bag": [
   {
-   "src": "/products/urology-nephrology/urine-bag/1.png",
+   "src": "/products/surgical-disposable-products/urine-bag/catalogue.webp",
    "alt": "Urine Bag"
   }
  ],
  "pcn-catheter": [
   {
-   "src": "/products/urology-nephrology/pcn-catheter/1.png",
-   "alt": "PCN Catheter"
+   "src": "/products/surgical-disposable-products/pcn-catheter/manish-medi.webp",
+   "alt": "Percutaneous nephrostomy (PCN) catheter"
   }
  ],
  "pigtail-catheter": [
   {
-   "src": "/products/urology-nephrology/pigtail-catheter/1.png",
-   "alt": "Pigtail Catheter"
+   "src": "/products/surgical-disposable-products/pigtail-catheter/manish-medi.webp",
+   "alt": "Percutaneous nephrostomy pigtail catheter"
   }
  ],
  "guide-wire": [
   {
-   "src": "/products/urology-nephrology/guide-wire/1.png",
-   "alt": "Guide Wire"
+   "src": "/products/surgical-disposable-products/guide-wire/manish-medi.webp",
+   "alt": "PTFE guide wires"
   }
  ],
  "transducer-protector": [
   {
-   "src": "/products/urology-nephrology/transducer-protector/1.png",
+   "src": "/products/surgical-disposable-products/transducer-protector/catalogue.webp",
    "alt": "Transducer Protector"
   }
  ],
  "nephrostomy-kit": [
   {
-   "src": "/products/urology-nephrology/nephrostomy-kit/1.png",
-   "alt": "Nephrostomy Kit"
+   "src": "/products/surgical-disposable-products/nephrostomy-kit/manish-medi.webp",
+   "alt": "Pigtail nephrostomy drainage kit"
   }
  ],
  "thoracic-drainage-trocar-catheter": [
   {
-   "src": "/products/surgery-drainage-system/thoracic-drainage-trocar-catheter/1.png",
+   "src": "/products/surgical-disposable-products/thoracic-drainage-trocar-catheter/catalogue.webp",
    "alt": "Thoracic Drainage / Trocar Catheter"
   }
  ],
  "closed-wound-suction-set-mini-wound-suction-set": [
   {
-   "src": "/products/surgery-drainage-system/closed-wound-suction-set-mini-wound-suction-set/1.png",
+   "src": "/products/surgical-disposable-products/closed-wound-suction-set-mini-wound-suction-set/catalogue.webp",
    "alt": "Closed Wound Suction Set / Mini Wound Suction Set"
   }
  ],
  "silicone-drainage-system": [
   {
-   "src": "/products/surgery-drainage-system/silicone-drainage-system/1.png",
+   "src": "/products/surgical-disposable-products/silicone-drainage-system/catalogue.webp",
    "alt": "Silicone Drainage System"
   }
  ],
  "yankauer-suction-set": [
   {
-   "src": "/products/surgery-drainage-system/yankauer-suction-set/1.png",
+   "src": "/products/surgical-disposable-products/yankauer-suction-set/catalogue.webp",
    "alt": "Yankauer Suction Set"
   }
  ],
  "abdominal-drainage-kit": [
   {
-   "src": "/products/surgery-drainage-system/abdominal-drainage-kit/1.png",
+   "src": "/products/surgical-disposable-products/abdominal-drainage-kit/catalogue.webp",
    "alt": "Abdominal Drainage Kit"
   }
  ],
  "fogarty-catheter": [
   {
-   "src": "/products/surgery-drainage-system/fogarty-catheter/1.png",
+   "src": "/products/surgical-disposable-products/fogarty-catheter/catalogue.webp",
    "alt": "Fogarty Catheter"
   }
  ],
  "water-seal-drainage-system-icd-bag": [
   {
-   "src": "/products/surgery-drainage-system/water-seal-drainage-system-icd-bag/1.png",
+   "src": "/products/surgical-disposable-products/water-seal-drainage-system-icd-bag/catalogue.webp",
    "alt": "Water Seal Drainage System / ICD Bag"
   }
  ],
  "introducer-needle": [
   {
-   "src": "/products/surgery-drainage-system/introducer-needle/1.png",
-   "alt": "Introducer Needle"
+   "src": "/products/surgical-disposable-products/introducer-needle/manish-medi.webp",
+   "alt": "Introducer needles"
   }
  ],
  "suction-catheter": [
   {
-   "src": "/products/surgery-drainage-system/suction-catheter/1.png",
+   "src": "/products/surgical-disposable-products/suction-catheter/catalogue.webp",
    "alt": "Suction Catheter"
   }
  ],
  "cord-clamp": [
   {
-   "src": "/products/surgery-drainage-system/cord-clamp/1.png",
+   "src": "/products/surgical-disposable-products/cord-clamp/catalogue.webp",
    "alt": "Cord Clamp"
   }
  ],
  "surgical-gloves": [
   {
-   "src": "/products/miscellaneous/surgical-gloves/1.png",
+   "src": "/products/surgical-disposable-products/surgical-gloves/catalogue.webp",
    "alt": "Surgical Gloves"
   }
  ],
  "examination-gloves": [
   {
-   "src": "/products/miscellaneous/examination-gloves/1.png",
+   "src": "/products/surgical-disposable-products/examination-gloves/catalogue.webp",
    "alt": "Examination Gloves"
   }
  ],
  "nebuliser-compressor-machine": [
   {
-   "src": "/products/miscellaneous/nebuliser-compressor-machine/1.png",
+   "src": "/products/surgical-disposable-products/nebuliser-compressor-machine/catalogue.webp",
    "alt": "Nebuliser Compressor Machine"
   }
  ],
  "oxygen-flow-meter": [
   {
-   "src": "/products/miscellaneous/oxygen-flow-meter/1.png",
+   "src": "/products/surgical-disposable-products/oxygen-flow-meter/catalogue.webp",
    "alt": "Oxygen Flow Meter"
   }
  ],
  "blood-pressure-instrument": [
   {
-   "src": "/products/miscellaneous/blood-pressure-instrument/1.png",
+   "src": "/products/surgical-disposable-products/blood-pressure-instrument/catalogue.webp",
    "alt": "Blood Pressure Instrument"
   }
  ],
  "biopsy-gun": [
   {
-   "src": "/products/miscellaneous/biopsy-gun/1.png",
-   "alt": "Biopsy Gun"
+   "src": "/products/surgical-disposable-products/biopsy-gun/manish-medi.webp",
+   "alt": "Biopsy gun"
   }
  ],
  "skin-stapler": [
   {
-   "src": "/products/miscellaneous/skin-stapler/1.png",
+   "src": "/products/surgical-disposable-products/skin-stapler/catalogue.webp",
    "alt": "Skin Stapler"
   }
  ],
  "cautery-pencil": [
   {
-   "src": "/products/miscellaneous/cautery-pencil/1.png",
+   "src": "/products/surgical-disposable-products/cautery-pencil/catalogue.webp",
    "alt": "Cautery Pencil"
   }
  ],
  "epidural-kit": [
   {
-   "src": "/products/miscellaneous/epidural-kit/1.png",
+   "src": "/products/surgical-disposable-products/epidural-kit/catalogue.webp",
    "alt": "Epidural Kit"
   }
  ],
  "spinal-needle": [
   {
-   "src": "/products/miscellaneous/spinal-needle/1.png",
+   "src": "/products/surgical-disposable-products/spinal-needle/catalogue.webp",
    "alt": "Spinal Needle"
   }
  ],
  "bougie": [
   {
-   "src": "/products/miscellaneous/bougie/1.png",
+   "src": "/products/surgical-disposable-products/bougie/catalogue.webp",
    "alt": "Bougie"
   }
  ],
  "id-belt": [
   {
-   "src": "/products/miscellaneous/id-belt/1.png",
+   "src": "/products/surgical-disposable-products/id-belt/catalogue.webp",
    "alt": "ID Belt"
+  }
+ ],
+ "meril-mitsu": [
+  {
+   "src": "/products/surgical-sutures/meril-mitsu/1.webp",
+   "alt": "Meril Mitsu Suture packaging"
+  }
+ ],
+ "meril-filamide": [
+  {
+   "src": "/products/surgical-sutures/meril-filamide/1.webp",
+   "alt": "Meril Filamide Suture packaging"
+  }
+ ],
+ "meril-filasilk": [
+  {
+   "src": "/products/surgical-sutures/meril-filasilk/1.webp",
+   "alt": "Meril Filasilk Suture packaging"
+  }
+ ],
+ "meril-filapron": [
+  {
+   "src": "/products/surgical-sutures/meril-filapron/1.webp",
+   "alt": "Meril Filapron Suture packaging"
+  }
+ ],
+ "meril-filaprop": [
+  {
+   "src": "/products/surgical-sutures/meril-filaprop/1.webp",
+   "alt": "Meril Filaprop Suture packaging"
+  }
+ ],
+ "dolphin-petcryl-910": [
+  {
+   "src": "/products/surgical-sutures/dolphin-petcryl-910/1.webp",
+   "alt": "Dolphin Petcryl 910 Suture packaging"
+  },
+  {
+   "src": "/products/surgical-sutures/dolphin-petcryl-910/2.webp",
+   "alt": "Dolphin Petcryl 910 Suture, individual foil"
+  }
+ ],
+ "dolphin-linex": [
+  {
+   "src": "/products/surgical-sutures/dolphin-linex/1.webp",
+   "alt": "Dolphin Linex Suture packaging"
+  },
+  {
+   "src": "/products/surgical-sutures/dolphin-linex/2.webp",
+   "alt": "Dolphin Linex Suture, individual foil"
+  }
+ ],
+ "dolphin-sutura": [
+  {
+   "src": "/products/surgical-sutures/dolphin-sutura/1.webp",
+   "alt": "Dolphin Sutura Suture packaging"
+  },
+  {
+   "src": "/products/surgical-sutures/dolphin-sutura/2.webp",
+   "alt": "Dolphin Sutura Suture, individual foil"
+  }
+ ],
+ "dolphin-petcryl-mono": [
+  {
+   "src": "/products/surgical-sutures/dolphin-petcryl-mono/1.webp",
+   "alt": "Dolphin Petcryl Mono Suture packaging"
+  }
+ ],
+ "dolphin-duracare": [
+  {
+   "src": "/products/surgical-sutures/dolphin-duracare/1.webp",
+   "alt": "Dolphin Duracare Suture packaging"
+  },
+  {
+   "src": "/products/surgical-sutures/dolphin-duracare/2.webp",
+   "alt": "Dolphin Duracare Suture, individual foil"
+  }
+ ],
+ "sutures-india-trusynth": [
+  {
+   "src": "/products/surgical-sutures/sutures-india-trusynth/1.webp",
+   "alt": "Sutures India (Healthium) Trusynth Suture packaging"
+  }
+ ],
+ "sutures-india-trulon": [
+  {
+   "src": "/products/surgical-sutures/sutures-india-trulon/1.webp",
+   "alt": "Sutures India (Healthium) Trulon Suture packaging"
+  }
+ ],
+ "sutures-india-trusilk": [
+  {
+   "src": "/products/surgical-sutures/sutures-india-trusilk/1.webp",
+   "alt": "Sutures India (Healthium) Trusilk Suture packaging"
+  }
+ ],
+ "sutures-india-monoglyde": [
+  {
+   "src": "/products/surgical-sutures/sutures-india-monoglyde/1.webp",
+   "alt": "Sutures India (Healthium) Monoglyde Suture packaging"
+  }
+ ],
+ "sutures-india-trulene": [
+  {
+   "src": "/products/surgical-sutures/sutures-india-trulene/1.webp",
+   "alt": "Sutures India (Healthium) Trulene Suture packaging"
+  }
+ ],
+ "ethicon-vicryl": [
+  {
+   "src": "/products/surgical-sutures/ethicon-vicryl/1.webp",
+   "alt": "Ethicon Vicryl Suture packaging"
+  }
+ ],
+ "ethicon-ethilon": [
+  {
+   "src": "/products/surgical-sutures/ethicon-ethilon/1.webp",
+   "alt": "Ethicon Ethilon Suture packaging"
+  }
+ ],
+ "ethicon-mersilk": [
+  {
+   "src": "/products/surgical-sutures/ethicon-mersilk/1.webp",
+   "alt": "Ethicon Mersilk Suture packaging"
+  }
+ ],
+ "ethicon-monocryl": [
+  {
+   "src": "/products/surgical-sutures/ethicon-monocryl/1.webp",
+   "alt": "Ethicon Monocryl Suture packaging"
+  }
+ ],
+ "ethicon-prolene": [
+  {
+   "src": "/products/surgical-sutures/ethicon-prolene/1.webp",
+   "alt": "Ethicon Prolene Suture packaging"
+  }
+ ],
+ "chikungunya-ab-test": [
+  {
+   "src": "/products/surgical-disposable-products/chikungunya-ab-test/catalogue.webp",
+   "alt": "Chikungunya Ab Test"
+  }
+ ],
+ "hiv-ag-ab-test-4th-gen": [
+  {
+   "src": "/products/surgical-disposable-products/hiv-ag-ab-test-4th-gen/catalogue.webp",
+   "alt": "HIV Ag Ab Test (4th Gen)"
+  }
+ ],
+ "h-pylori-antibody-test": [
+  {
+   "src": "/products/surgical-disposable-products/h-pylori-antibody-test/catalogue.webp",
+   "alt": "H. Pylori Antibody Test"
+  }
+ ],
+ "leptospira-ab-test": [
+  {
+   "src": "/products/surgical-disposable-products/leptospira-ab-test/catalogue.webp",
+   "alt": "Leptospira Ab Test"
+  }
+ ],
+ "salmonella-typhi-test": [
+  {
+   "src": "/products/surgical-disposable-products/salmonella-typhi-test/catalogue.webp",
+   "alt": "Salmonella Typhi Test"
+  }
+ ],
+ "widal-test-slide": [
+  {
+   "src": "/products/surgical-disposable-products/widal-test-slide/catalogue.webp",
+   "alt": "WIDAL Test (Slide)"
+  }
+ ],
+ "dengue-igg-igm-test": [
+  {
+   "src": "/products/surgical-disposable-products/dengue-igg-igm-test/catalogue.webp",
+   "alt": "Dengue IgG/IgM Test"
+  }
+ ],
+ "hbsag-test": [
+  {
+   "src": "/products/surgical-disposable-products/hbsag-test/catalogue.webp",
+   "alt": "HBsAg Test"
+  }
+ ],
+ "hiv-tp-combo": [
+  {
+   "src": "/products/surgical-disposable-products/hiv-tp-combo/catalogue.webp",
+   "alt": "HIV & TP Combo"
+  }
+ ],
+ "h-pylori-antigen-test": [
+  {
+   "src": "/products/surgical-disposable-products/h-pylori-antigen-test/catalogue.webp",
+   "alt": "H. Pylori Antigen Test"
+  }
+ ],
+ "malaria-p-f-p-v-ag-test": [
+  {
+   "src": "/products/surgical-disposable-products/malaria-p-f-p-v-ag-test/catalogue.webp",
+   "alt": "Malaria P.f/P.v Ag Test"
+  }
+ ],
+ "scrub-typhus-antibody": [
+  {
+   "src": "/products/surgical-disposable-products/scrub-typhus-antibody/catalogue.webp",
+   "alt": "Scrub Typhus Antibody"
+  }
+ ],
+ "dengue-ns1-ag-test": [
+  {
+   "src": "/products/surgical-disposable-products/dengue-ns1-ag-test/catalogue.webp",
+   "alt": "Dengue NS1 Ag Test"
+  }
+ ],
+ "hcv-test": [
+  {
+   "src": "/products/surgical-disposable-products/hcv-test/catalogue.webp",
+   "alt": "HCV Test"
+  }
+ ],
+ "hiv-1-hiv-2-antibody-test": [
+  {
+   "src": "/products/surgical-disposable-products/hiv-1-hiv-2-antibody-test/catalogue.webp",
+   "alt": "HIV 1 & HIV 2 Antibody Test"
+  }
+ ],
+ "kala-azar-antibody-test": [
+  {
+   "src": "/products/surgical-disposable-products/kala-azar-antibody-test/catalogue.webp",
+   "alt": "Kala Azar Antibody Test"
+  }
+ ],
+ "rf-test-latex": [
+  {
+   "src": "/products/surgical-disposable-products/rf-test-latex/catalogue.webp",
+   "alt": "RF Test (Latex)"
+  }
+ ],
+ "syphilis-test": [
+  {
+   "src": "/products/surgical-disposable-products/syphilis-test/catalogue.webp",
+   "alt": "Syphilis Test"
+  }
+ ],
+ "aso-test": [
+  {
+   "src": "/products/surgical-disposable-products/aso-test/catalogue.webp",
+   "alt": "ASO Test"
+  }
+ ],
+ "trop-t-test": [
+  {
+   "src": "/products/surgical-disposable-products/trop-t-test/catalogue.webp",
+   "alt": "Trop T Test"
+  }
+ ],
+ "crp-test": [
+  {
+   "src": "/products/surgical-disposable-products/crp-test/catalogue.webp",
+   "alt": "CRP Test"
+  }
+ ],
+ "myoglobin-test": [
+  {
+   "src": "/products/surgical-disposable-products/myoglobin-test/catalogue.webp",
+   "alt": "Myoglobin Test"
+  }
+ ],
+ "troponin-i-test": [
+  {
+   "src": "/products/surgical-disposable-products/troponin-i-test/catalogue.webp",
+   "alt": "Troponin I Test"
+  }
+ ],
+ "fsh-test": [
+  {
+   "src": "/products/surgical-disposable-products/fsh-test/catalogue.webp",
+   "alt": "FSH Test"
+  }
+ ],
+ "pregnancy-hcg-test": [
+  {
+   "src": "/products/surgical-disposable-products/pregnancy-hcg-test/catalogue.webp",
+   "alt": "Pregnancy (HCG) Test"
+  }
+ ],
+ "ovulation-lh-test": [
+  {
+   "src": "/products/surgical-disposable-products/ovulation-lh-test/catalogue.webp",
+   "alt": "Ovulation (LH) Test"
+  }
+ ],
+ "urine-test-strip-2p": [
+  {
+   "src": "/products/diagnostic-products/urine-test-strip-2p/catalogue.webp",
+   "alt": "Urine Test Strip 2P packaging"
+  }
+ ],
+ "urine-test-strip-10p": [
+  {
+   "src": "/products/diagnostic-products/urine-test-strip-10p/catalogue.webp",
+   "alt": "Urine Test Strip 10P packaging"
+  }
+ ],
+ "uti-test-strip": [
+  {
+   "src": "/products/diagnostic-products/uti-test-strip/catalogue.webp",
+   "alt": "UTI Test Strip packaging"
+  }
+ ],
+ "fob-test": [
+  {
+   "src": "/products/surgical-disposable-products/fob-test/catalogue.webp",
+   "alt": "FOB Test"
+  }
+ ],
+ "psa-test": [
+  {
+   "src": "/products/surgical-disposable-products/psa-test/catalogue.webp",
+   "alt": "PSA Test"
+  }
+ ],
+ "filariasis-ab-test": [
+  {
+   "src": "/products/surgical-disposable-products/filariasis-ab-test/catalogue.webp",
+   "alt": "Filariasis Ab Test"
+  }
+ ],
+ "cannula-fixator": [
+  {
+   "src": "/products/surgical-disposable-products/cannula-fixator/catalogue.webp",
+   "alt": "Cannula Fixator"
+  }
+ ],
+ "paper-tape": [
+  {
+   "src": "/products/surgical-disposable-products/paper-tape/catalogue.webp",
+   "alt": "Paper Tape"
+  }
+ ],
+ "elastic-adhesive-bandage": [
+  {
+   "src": "/products/surgical-disposable-products/elastic-adhesive-bandage/catalogue.webp",
+   "alt": "Elastic Adhesive Bandage"
+  }
+ ],
+ "crepe-bandage": [
+  {
+   "src": "/products/surgical-disposable-products/crepe-bandage/catalogue.webp",
+   "alt": "Crepe Bandage"
+  }
+ ],
+ "gamjee-roll": [
+  {
+   "src": "/products/surgical-disposable-products/gamjee-roll/catalogue.webp",
+   "alt": "Gamjee Roll"
+  }
+ ],
+ "combine-dressing": [
+  {
+   "src": "/products/surgical-disposable-products/combine-dressing/catalogue.webp",
+   "alt": "Combine Dressing"
+  }
+ ],
+ "bouffant-cap": [
+  {
+   "src": "/products/surgical-disposable-products/bouffant-cap/catalogue.webp",
+   "alt": "Bouffant Cap"
+  }
+ ],
+ "surgeon-caps": [
+  {
+   "src": "/products/surgical-disposable-products/surgeon-caps/catalogue.webp",
+   "alt": "Surgeon Caps"
+  }
+ ],
+ "shoe-cover": [
+  {
+   "src": "/products/surgical-disposable-products/shoe-cover/catalogue.webp",
+   "alt": "Shoe Cover"
+  }
+ ],
+ "2-3-ply-face-mask": [
+  {
+   "src": "/products/surgical-disposable-products/2-3-ply-face-mask/catalogue.webp",
+   "alt": "2 / 3 Ply Face Mask"
+  }
+ ],
+ "surgeon-gown": [
+  {
+   "src": "/products/surgical-disposable-products/surgeon-gown/catalogue.webp",
+   "alt": "Surgeon Gown"
+  }
+ ],
+ "plastic-apron": [
+  {
+   "src": "/products/surgical-disposable-products/plastic-apron/catalogue.webp",
+   "alt": "Plastic Apron"
+  }
+ ],
+ "plastic-bedsheet": [
+  {
+   "src": "/products/surgical-disposable-products/plastic-bedsheet/catalogue.webp",
+   "alt": "Plastic Bedsheet"
+  }
+ ],
+ "nitrile-gloves": [
+  {
+   "src": "/products/surgical-disposable-products/nitrile-gloves/catalogue.webp",
+   "alt": "Nitrile Gloves"
+  }
+ ],
+ "plastic-gloves": [
+  {
+   "src": "/products/surgical-disposable-products/plastic-gloves/catalogue.webp",
+   "alt": "Plastic Gloves"
+  }
+ ],
+ "delivery-kit": [
+  {
+   "src": "/products/surgical-disposable-products/delivery-kit/catalogue.webp",
+   "alt": "Delivery Kit"
+  }
+ ],
+ "hbsag-elisa": [
+  {
+   "src": "/products/diagnostic-products/hbsag-elisa/catalogue.webp",
+   "alt": "HBsAg ELISA Test Kit packaging"
+  }
+ ],
+ "hiv-1-hiv-2-elisa-3rd-gen": [
+  {
+   "src": "/products/diagnostic-products/hiv-1-hiv-2-elisa-3rd-gen/catalogue.webp",
+   "alt": "HIV 1 & HIV 2 ELISA Test Kit (3rd Gen) packaging"
+  }
+ ],
+ "hcv-elisa": [
+  {
+   "src": "/products/diagnostic-products/hcv-elisa/catalogue.webp",
+   "alt": "HCV ELISA Test Kit packaging"
+  }
+ ],
+ "hiv-1-hiv-2-elisa-4th-gen": [
+  {
+   "src": "/products/diagnostic-products/hiv-1-hiv-2-elisa-4th-gen/catalogue.webp",
+   "alt": "HIV 1 & HIV 2 ELISA Test Kit (4th Gen) packaging"
+  }
+ ],
+ "syphilis-tp-elisa": [
+  {
+   "src": "/products/diagnostic-products/syphilis-tp-elisa/catalogue.webp",
+   "alt": "Syphilis / TP ELISA Test Kit packaging"
+  }
+ ],
+ "dengue-ns1-elisa": [
+  {
+   "src": "/products/diagnostic-products/dengue-ns1-elisa/catalogue.webp",
+   "alt": "Dengue NS1 Antigen ELISA Test Kit packaging"
+  }
+ ],
+ "pratham-flexi-digital-thermometer": [
+  {
+   "src": "/products/home-healthcare-products/pratham-flexi-digital-thermometer/catalogue.webp",
+   "alt": "Blue Pratham Flexi Digital Thermometer and packaging"
+  }
+ ],
+ "pratham-easy-compressor-nebulizer": [
+  {
+   "src": "/products/home-healthcare-products/pratham-easy-compressor-nebulizer/catalogue.webp",
+   "alt": "Pratham Easy Compressor Nebulizer, mask, tubing, and packaging"
+  }
+ ],
+ "pratham-digital-bp-monitor": [
+  {
+   "src": "/products/home-healthcare-products/pratham-digital-bp-monitor/catalogue.webp",
+   "alt": "Pratham Digital BP Monitor and packaging"
+  }
+ ],
+ "romsons-nosor-air-bed": [
+  {
+   "src": "/products/home-healthcare-products/romsons-nosor-air-bed/catalogue.webp",
+   "alt": "Romsons Nosor bubble air mattress and pump"
+  }
+ ],
+ "pratham-hot-water-bag-2l": [
+  {
+   "src": "/products/home-healthcare-products/pratham-hot-water-bag-2l/catalogue.webp",
+   "alt": "Pratham 2 litre hot water bags in red, blue, green, and orange"
+  }
+ ],
+ "hucl-disposable-syringe-2ml": [
+  {
+   "src": "/products/surgical-disposable-syringes/hucl-disposable-syringe-2ml/catalogue.webp",
+   "alt": "HUCL Disposable Syringe (2 mL)"
+  }
+ ],
+ "hucl-disposable-syringe-3ml": [
+  {
+   "src": "/products/surgical-disposable-syringes/hucl-disposable-syringe-3ml/catalogue.webp",
+   "alt": "HUCL Disposable Syringe (3 mL)"
+  }
+ ],
+ "hucl-disposable-syringe-5ml": [
+  {
+   "src": "/products/surgical-disposable-syringes/hucl-disposable-syringe-5ml/catalogue.webp",
+   "alt": "HUCL Disposable Syringe (5 mL)"
+  }
+ ],
+ "hucl-disposable-syringe-10ml": [
+  {
+   "src": "/products/surgical-disposable-syringes/hucl-disposable-syringe-10ml/catalogue.webp",
+   "alt": "HUCL Disposable Syringe (10 mL)"
+  }
+ ],
+ "nubeno-nulok-syringe-2ml": [
+  {
+   "src": "/products/surgical-disposable-syringes/nubeno-nulok-range.webp",
+   "alt": "Nubeno Nulok range photo showing the 2 mL, 3 mL, 5 mL and 10 mL syringes"
+  }
+ ],
+ "nubeno-nulok-syringe-3ml": [
+  {
+   "src": "/products/surgical-disposable-syringes/nubeno-nulok-range.webp",
+   "alt": "Nubeno Nulok range photo showing the 2 mL, 3 mL, 5 mL and 10 mL syringes"
+  }
+ ],
+ "nubeno-nulok-syringe-5ml": [
+  {
+   "src": "/products/surgical-disposable-syringes/nubeno-nulok-range.webp",
+   "alt": "Nubeno Nulok range photo showing the 2 mL, 3 mL, 5 mL and 10 mL syringes"
+  }
+ ],
+ "nubeno-nulok-syringe-10ml": [
+  {
+   "src": "/products/surgical-disposable-syringes/nubeno-nulok-range.webp",
+   "alt": "Nubeno Nulok range photo showing the 2 mL, 3 mL, 5 mL and 10 mL syringes"
+  }
+ ],
+ "manish-medi-ureteric-catheter": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-ureteric-catheter/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Ureteric Catheter"
+  }
+ ],
+ "manish-medi-ureteral-access-sheath": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-ureteral-access-sheath/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Ureteral Access Sheath"
+  }
+ ],
+ "manish-medi-chiba-needle": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-chiba-needle/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Chiba Needle"
+  }
+ ],
+ "manish-medi-initial-puncture-needle": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-initial-puncture-needle/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Initial Puncture Needle"
+  }
+ ],
+ "manish-medi-hydro-tip-guide-wire": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-hydro-tip-guide-wire/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Hydro Tip Guide Wire"
+  }
+ ],
+ "manish-medi-hydrophilic-guide-wire": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-hydrophilic-guide-wire/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Hydrophilic Guide Wire"
+  }
+ ],
+ "manish-medi-lunderquist-guide-wire": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-lunderquist-guide-wire/catalogue.webp",
+   "alt": "Manish Medi Innovation Lunderquist Guide Wire"
+  }
+ ],
+ "manish-medi-stainless-steel-ptfe-guide-wire": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-stainless-steel-ptfe-guide-wire/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Stainless Steel PTFE Guide Wire"
+  }
+ ],
+ "manish-medi-path-finder-irrigation-accessory": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-path-finder-irrigation-accessory/catalogue.webp",
+   "alt": "Manish Medi Innovation Path Finder Irrigation Accessory"
+  }
+ ],
+ "manish-medi-tur-irrigation-set": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-tur-irrigation-set/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation TUR Irrigation Set"
+  }
+ ],
+ "manish-medi-amplatz-renal-dilator-set": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-amplatz-renal-dilator-set/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Amplatz Renal Dilator Set"
+  }
+ ],
+ "manish-medi-amplatz-sheath-and-dilator": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-amplatz-sheath-and-dilator/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Amplatz Sheath and Dilator"
+  }
+ ],
+ "manish-medi-fascial-dilator-set": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-fascial-dilator-set/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Fascial Dilator Set"
+  }
+ ],
+ "manish-medi-filiform-urethral-dilator": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-filiform-urethral-dilator/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Filiform Urethral Dilator"
+  }
+ ],
+ "manish-medi-meatal-dilator": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-meatal-dilator/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Meatal Dilator"
+  }
+ ],
+ "manish-medi-nephrotrac-balloon-dilator": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-nephrotrac-balloon-dilator/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Nephrotrac Balloon Dilator"
+  }
+ ],
+ "manish-medi-nottingham-one-step-dilator": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-nottingham-one-step-dilator/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Nottingham One-Step Dilator"
+  }
+ ],
+ "manish-medi-screw-dilator": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-screw-dilator/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Screw Dilator"
+  }
+ ],
+ "manish-medi-ureteral-balloon-dilator": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-ureteral-balloon-dilator/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Ureteral Balloon Dilator"
+  }
+ ],
+ "manish-medi-ureteral-dilator-set": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-ureteral-dilator-set/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Ureteral Dilator Set"
+  }
+ ],
+ "manish-medi-urethral-dilator": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-urethral-dilator/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation single urethral dilator"
+  }
+ ],
+ "manish-medi-s-shaped-urethral-dilator": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-s-shaped-urethral-dilator/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation S-Shaped Urethral Dilator"
+  }
+ ],
+ "manish-medi-foley-balloon-catheter": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-foley-balloon-catheter/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Foley balloon catheter range"
+  }
+ ],
+ "manish-medi-pigtail-nephrostomy-drainage-kit": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-pigtail-nephrostomy-drainage-kit/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Pigtail Nephrostomy Drainage Kit"
+  }
+ ],
+ "manish-medi-malecot-nephrostomy-drainage-kit": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-malecot-nephrostomy-drainage-kit/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Malecot Nephrostomy Drainage Kit"
+  }
+ ],
+ "manish-medi-nephrostomy-tube": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-nephrostomy-tube/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Nephrostomy Tube"
+  }
+ ],
+ "manish-medi-percutaneous-nephrostomy-drainage-catheter": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-percutaneous-nephrostomy-drainage-catheter/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Percutaneous nephrostomy drainage catheter with lock"
+  }
+ ],
+ "manish-medi-percutaneous-nephrostomy-drainage-catheter-with-needle": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-percutaneous-nephrostomy-drainage-catheter-with-needle/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation pigtail nephrostomy drainage catheter with trocar needle"
+  }
+ ],
+ "manish-medi-percutaneous-nephrostomy-drainage-catheter-set": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-percutaneous-nephrostomy-drainage-catheter-set/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Percutaneous nephrostomy drainage catheter set, pigtail configuration"
+  }
+ ],
+ "manish-medi-percutaneous-nephrostomy-drainage-catheter-set-with-needle": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-percutaneous-nephrostomy-drainage-catheter-set-with-needle/catalogue.webp",
+   "alt": "Manish Medi Innovation Percutaneous nephrostomy drainage catheter set range"
+  }
+ ],
+ "manish-medi-re-entry-malecot-nephrostomy-catheter": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-re-entry-malecot-nephrostomy-catheter/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Re-Entry Malecot Nephrostomy Catheter"
+  }
+ ],
+ "manish-medi-malecot-nephrostomy-catheter": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-malecot-nephrostomy-catheter/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Malecot Nephrostomy Catheter"
+  }
+ ],
+ "manish-medi-suprapubic-malecot-catheter": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-suprapubic-malecot-catheter/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Suprapubic Malecot Catheter"
+  }
+ ],
+ "manish-medi-suprapubic-cystostomy-kit": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-suprapubic-cystostomy-kit/catalogue.webp",
+   "alt": "Manish Medi Innovation Suprapubic Cystostomy Kit"
+  }
+ ],
+ "manish-medi-suprapubic-drainage-kit-with-silicone-balloon-catheter": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-suprapubic-drainage-kit-with-silicone-balloon-catheter/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Suprapubic Drainage Kit with Silicone Balloon Catheter"
+  }
+ ],
+ "manish-medi-ureteral-double-j-stent-with-pulling-string": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-ureteral-double-j-stent-with-pulling-string/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Ureteral Double J Stent with Pulling String"
+  }
+ ],
+ "manish-medi-double-j-stent": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-double-j-stent/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Double J Stent"
+  }
+ ],
+ "manish-medi-urethral-stent": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-urethral-stent/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Urethral Stent"
+  }
+ ],
+ "manish-medi-disposable-biopsy-forceps": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-disposable-biopsy-forceps/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Disposable Biopsy Forceps"
+  }
+ ],
+ "manish-medi-stone-retrieval-basket": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-stone-retrieval-basket/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Stainless steel stone retrieval basket"
+  }
+ ],
+ "manish-medi-perk-pcnl-basket": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-perk-pcnl-basket/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Perk PCNL Basket"
+  }
+ ],
+ "manish-medi-triple-lumen-central-venous-catheter": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-triple-lumen-central-venous-catheter/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Triple Lumen Central Venous Catheter"
+  }
+ ],
+ "manish-medi-single-lumen-femoral-catheter": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-single-lumen-femoral-catheter/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Single Lumen Femoral Catheter"
+  }
+ ],
+ "manish-medi-nephrology-ptfe-guide-wire": [
+  {
+   "src": "/products/surgical-disposable-products/guide-wire/manish-medi.webp",
+   "alt": "Manish Medi Innovation Nephrology PTFE Guide Wire"
+  }
+ ],
+ "manish-medi-hemodialysis-catheter": [
+  {
+   "src": "/products/urology-nephrology-surgical-disposables/manish-medi-hemodialysis-catheter/catalogue-hd.webp",
+   "alt": "Manish Medi Innovation Double lumen hemodialysis catheter"
+  }
+ ],
+ "manish-medi-nephrology-introducer-needle": [
+  {
+   "src": "/products/surgical-disposable-products/introducer-needle/manish-medi.webp",
+   "alt": "Manish Medi Innovation Nephrology Introducer Needle"
+  }
+ ],
+ "edgelabs-edgechem-200": [
+  {
+   "src": "/products/machine-biochemistry/edgelabs-edgechem-200/catalogue.webp",
+   "alt": "EdgeLabs EdgeChem-200 biochemistry analyzer"
+  }
+ ],
+ "edgelabs-el-360": [
+  {
+   "src": "/products/machine-biochemistry/edgelabs-el-360/catalogue.webp",
+   "alt": "EdgeLabs EL-360 biochemistry analyzer"
+  }
+ ],
+ "edgelabs-el-360-smart": [
+  {
+   "src": "/products/machine-biochemistry/edgelabs-el-360-smart/catalogue.webp",
+   "alt": "EdgeLabs EL-360 Smart biochemistry analyzer"
+  }
+ ],
+ "avecon-automax-200": [
+  {
+   "src": "/products/machine-biochemistry/avecon-automax-200/catalogue.webp",
+   "alt": "Avecon AutoMAX 200 biochemistry analyzer"
+  }
+ ],
+ "avecon-automax-400": [
+  {
+   "src": "/products/machine-biochemistry/avecon-automax-400/catalogue.webp",
+   "alt": "Avecon AutoMAX 400 biochemistry analyzer"
+  }
+ ],
+ "avecon-automax-800": [
+  {
+   "src": "/products/machine-biochemistry/avecon-automax-800/catalogue.webp",
+   "alt": "Avecon AutoMAX 800 biochemistry analyzer"
+  }
+ ],
+ "avecon-maxlyzer-smart": [
+  {
+   "src": "/products/machine-biochemistry/avecon-maxlyzer-smart/catalogue.webp",
+   "alt": "Avecon MaxLYZER Smart biochemistry analyzer"
+  }
+ ],
+ "avecon-maxlyzer-smart-plus": [
+  {
+   "src": "/products/machine-biochemistry/avecon-maxlyzer-smart-plus/catalogue.webp",
+   "alt": "Avecon MaxLYZER Smart Plus biochemistry analyzer"
+  }
+ ],
+ "lark-hospicare-lk-a1": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a1/catalogue.webp",
+   "alt": "Five-Function Electric ICU Bed with ABS Rails (LK-A1)"
+  }
+ ],
+ "lark-hospicare-lk-a2": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a2/catalogue.webp",
+   "alt": "Five-Function Electric ICU Bed with Collapsible Rails (LK-A2)"
+  }
+ ],
+ "lark-hospicare-lk-a3": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a3/catalogue.webp",
+   "alt": "Four-Function Manual Hi-Low ICU Bed with Stainless Steel Panels (LK-A3)"
+  }
+ ],
+ "lark-hospicare-lk-a4": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a4/catalogue.webp",
+   "alt": "Four-Function Manual Hi-Low ICU Bed with ABS Panels (LK-A4)"
+  }
+ ],
+ "lark-hospicare-lk-a5": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a5/catalogue.webp",
+   "alt": "Three-Function Manual ICU Bed (LK-A5)"
+  }
+ ],
+ "lark-hospicare-lk-a6": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a6/catalogue.webp",
+   "alt": "Fowler Bed with ABS Panels (LK-A6)"
+  }
+ ],
+ "lark-hospicare-lk-a7": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a7/catalogue.webp",
+   "alt": "Fowler Bed with Stainless Steel Panels and Rails (LK-A7)"
+  }
+ ],
+ "lark-hospicare-lk-a8": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a8/catalogue.webp",
+   "alt": "Remote-Controlled Electric Fowler Bed (LK-A8)"
+  }
+ ],
+ "lark-hospicare-lk-a9": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a9/catalogue.webp",
+   "alt": "Semi-Fowler Bed with ABS Panels (LK-A9)"
+  }
+ ],
+ "lark-hospicare-lk-a10": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a10/catalogue.webp",
+   "alt": "Heavy-Duty Semi-Fowler Bed with Stainless Steel Panels (LK-A10)"
+  }
+ ],
+ "lark-hospicare-lk-a11": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a11/catalogue.webp",
+   "alt": "Remote-Controlled Electric Semi-Fowler Bed (LK-A11)"
+  }
+ ],
+ "lark-hospicare-lk-a12": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a12/catalogue.webp",
+   "alt": "Powder-Coated Semi-Fowler Bed (LK-A12)"
+  }
+ ],
+ "lark-hospicare-lk-a13": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a13/catalogue.webp",
+   "alt": "Full Stainless Steel Semi-Fowler Bed (LK-A13)"
+  }
+ ],
+ "lark-hospicare-lk-a26": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a26/catalogue.webp",
+   "alt": "Plain Gynaecology Labour Table (LK-A26)"
+  }
+ ],
+ "lark-hospicare-lk-a27": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a27/catalogue.webp",
+   "alt": "Heavy-Duty Examination Table with Adjustable End (LK-A27)"
+  }
+ ],
+ "lark-hospicare-lk-a28": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a28/catalogue.webp",
+   "alt": "Heavy-Duty Plain Examination Table (LK-A28)"
+  }
+ ],
+ "lark-hospicare-lk-a29": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a29/catalogue.webp",
+   "alt": "Deluxe Gynaecology Labour Table (LK-A29)"
+  }
+ ],
+ "lark-hospicare-lk-a30": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a30/catalogue.webp",
+   "alt": "Powder-Coated Child Bed and Cot (LK-A30)"
+  }
+ ],
+ "lark-hospicare-lk-a31": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a31/catalogue.webp",
+   "alt": "Patient Attendant Bed-Cum-Chair (LK-A31)"
+  }
+ ],
+ "lark-hospicare-lk-a32": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a32/catalogue.webp",
+   "alt": "Blood Collection Chair with Movable Armrest (LK-A32)"
+  }
+ ],
+ "lark-hospicare-lk-a33": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a33/catalogue.webp",
+   "alt": "Deluxe Blood Collection Chair (LK-A33)"
+  }
+ ],
+ "lark-hospicare-lk-a34": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a34/catalogue.webp",
+   "alt": "Kangaroo Mother Care Chair (LK-A34)"
+  }
+ ],
+ "lark-hospicare-lk-a35": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a35/catalogue.webp",
+   "alt": "Regular Baby Cradle (LK-A35)"
+  }
+ ],
+ "lark-hospicare-lk-a36": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a36/catalogue.webp",
+   "alt": "Deluxe Baby Cradle (LK-A36)"
+  }
+ ],
+ "lark-hospicare-lk-a37": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a37/catalogue.webp",
+   "alt": "Super Deluxe Stainless Steel Baby Cradle (LK-A37)"
+  }
+ ],
+ "lark-hospicare-lk-a38": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a38/catalogue.webp",
+   "alt": "Heavy-Duty Plain Examination Couch with Footstep (LK-A38)"
+  }
+ ],
+ "lark-hospicare-lk-a39": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a39/catalogue.webp",
+   "alt": "Plain Mini Examination Couch with Two Drawers (LK-A39)"
+  }
+ ],
+ "lark-hospicare-lk-a40": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a40/catalogue.webp",
+   "alt": "Adjustable-Head Mini Examination Couch with Two Drawers (LK-A40)"
+  }
+ ],
+ "lark-hospicare-lk-a41": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a41/catalogue.webp",
+   "alt": "Heavy-Duty Examination Couch with Adjustable Head (LK-A41)"
+  }
+ ],
+ "lark-hospicare-lk-a42": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a42/catalogue.webp",
+   "alt": "Plain Gynaecology Examination Couch (LK-A42)"
+  }
+ ],
+ "lark-hospicare-lk-a43": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a43/catalogue.webp",
+   "alt": "Powder-Coated Patient Stretcher Trolley (LK-A43)"
+  }
+ ],
+ "lark-hospicare-lk-a44": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a44/catalogue.webp",
+   "alt": "Heavy-Duty Stainless Steel Stretcher Trolley (LK-A44)"
+  }
+ ],
+ "lark-hospicare-lk-a45": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a45/catalogue.webp",
+   "alt": "Deluxe Stretcher Trolley with Adjustable Head and Footrests (LK-A45)"
+  }
+ ],
+ "lark-hospicare-lk-a46": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a46/catalogue.webp",
+   "alt": "Stainless Steel Emergency Trolley (LK-A46)"
+  }
+ ],
+ "lark-hospicare-lk-a47": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a47/catalogue.webp",
+   "alt": "Stainless Steel Crash Cart with Six PVC Drawers (LK-A47)"
+  }
+ ],
+ "lark-hospicare-lk-a48": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a48/catalogue.webp",
+   "alt": "Powder-Coated Mild Steel Crash Cart (LK-A48)"
+  }
+ ],
+ "lark-hospicare-lk-a49": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a49/catalogue.webp",
+   "alt": "Crash Cart with Stainless Steel Top and Six PVC Drawers (LK-A49)"
+  }
+ ],
+ "lark-hospicare-lk-a50": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a50/catalogue.webp",
+   "alt": "Fibre-Body OT Emergency Recovery Trolley (LK-A50)"
+  }
+ ],
+ "lark-hospicare-lk-a51": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a51/catalogue.webp",
+   "alt": "Full-Size Laparoscopy Monitor Trolley (LK-A51)"
+  }
+ ],
+ "lark-hospicare-lk-a52": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a52/catalogue.webp",
+   "alt": "Mini Mild Steel Laparoscopy Monitor Trolley (LK-A52)"
+  }
+ ],
+ "lark-hospicare-lk-a53": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a53/catalogue.webp",
+   "alt": "Mini Stainless Steel Laparoscopy Monitor Trolley (LK-A53)"
+  }
+ ],
+ "lark-hospicare-lk-a54": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a54/catalogue.webp",
+   "alt": "Single-Door Instrument Cabinet (LK-A54)"
+  }
+ ],
+ "lark-hospicare-lk-a55": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a55/catalogue.webp",
+   "alt": "Double-Door Instrument Cabinet (LK-A55)"
+  }
+ ],
+ "lark-hospicare-lk-a56": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a56/catalogue.webp",
+   "alt": "Double-Door Office Cupboard with Lock (LK-A56)"
+  }
+ ],
+ "lark-hospicare-lk-a57": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a57/catalogue.webp",
+   "alt": "18-Compartment Locker Cabinet (LK-A57)"
+  }
+ ],
+ "lark-hospicare-lk-a58": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a58/catalogue.webp",
+   "alt": "Seven-Tier OT Drug Trolley with Coloured Bins (LK-A58)"
+  }
+ ],
+ "lark-hospicare-lk-a59": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a59/catalogue.webp",
+   "alt": "Five-Tier OT Drug Trolley with Plastic Bins (LK-A59)"
+  }
+ ],
+ "lark-hospicare-lk-a60": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a60/catalogue.webp",
+   "alt": "Mini OT Drug Trolley with Six Bins (LK-A60)"
+  }
+ ],
+ "lark-hospicare-lk-a61": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a61/catalogue.webp",
+   "alt": "Powder-Coated Dressing Trolley with Bowl and Bucket (LK-A61)"
+  }
+ ],
+ "lark-hospicare-lk-a62": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a62/catalogue.webp",
+   "alt": "Stainless Steel Dressing Trolley with Bowl and Bucket (LK-A62)"
+  }
+ ],
+ "lark-hospicare-lk-a63": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a63/catalogue.webp",
+   "alt": "Mild Steel Dressing Trolley with Stainless Steel Bowl and Bucket (LK-A63)"
+  }
+ ],
+ "lark-hospicare-lk-a64": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a64/catalogue.webp",
+   "alt": "Medicine Trolley with Drawer and Stainless Steel Top (LK-A64)"
+  }
+ ],
+ "lark-hospicare-lk-a65": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a65/catalogue.webp",
+   "alt": "Grade 202 Stainless Steel Instrument Trolley (LK-A65)"
+  }
+ ],
+ "lark-hospicare-lk-a66": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a66/catalogue.webp",
+   "alt": "Instrument Trolley with Stainless Steel Top (LK-A66)"
+  }
+ ],
+ "lark-hospicare-lk-a67": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a67/catalogue.webp",
+   "alt": "Powder-Coated Mild Steel Instrument Trolley (LK-A67)"
+  }
+ ],
+ "lark-hospicare-lk-a68": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a68/catalogue.webp",
+   "alt": "ECG Trolley with Drawer and Stainless Steel Top (LK-A68)"
+  }
+ ],
+ "lark-hospicare-lk-a69": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a69/catalogue.webp",
+   "alt": "Z-Type ECG Trolley (LK-A69)"
+  }
+ ],
+ "lark-hospicare-lk-a70": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a70/catalogue.webp",
+   "alt": "ECG Trolley with Stainless Steel Rails and Top (LK-A70)"
+  }
+ ],
+ "lark-hospicare-lk-a71": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a71/catalogue.webp",
+   "alt": "Movable Wall-Mounted Monitor Stand (LK-A71)"
+  }
+ ],
+ "lark-hospicare-lk-a72": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a72/catalogue.webp",
+   "alt": "Overbed Food Table with Novapan or Mild Steel Top (LK-A72)"
+  }
+ ],
+ "lark-hospicare-lk-a73": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a73/catalogue.webp",
+   "alt": "Overbed Food Table with Stainless Steel Top (LK-A73)"
+  }
+ ],
+ "lark-hospicare-lk-a74": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a74/catalogue.webp",
+   "alt": "Stainless Steel Linen Trolley with 30 L Bucket (LK-A74)"
+  }
+ ],
+ "lark-hospicare-lk-a75": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a75/catalogue.webp",
+   "alt": "Powder-Coated Linen Trolley with Cloth Bag (LK-A75)"
+  }
+ ],
+ "lark-hospicare-lk-a76": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a76/catalogue.webp",
+   "alt": "Single-Bucket Waste Trolley (LK-A76)"
+  }
+ ],
+ "lark-hospicare-lk-a77": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a77/catalogue.webp",
+   "alt": "Three-Bin Stainless Steel Biomedical Waste Trolley (LK-A77)"
+  }
+ ],
+ "lark-hospicare-lk-a78": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a78/catalogue.webp",
+   "alt": "Three-Bin Mild Steel Biomedical Waste Trolley (LK-A78)"
+  }
+ ],
+ "lark-hospicare-lk-a79": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a79/catalogue.webp",
+   "alt": "Three-Bin Wringer Trolley (LK-A79)"
+  }
+ ],
+ "lark-hospicare-lk-a80": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a80/catalogue.webp",
+   "alt": "Black Three-Seater Waiting Chair (LK-A80)"
+  }
+ ],
+ "lark-hospicare-lk-a81": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a81/catalogue.webp",
+   "alt": "Chrome Three-Seater Waiting Chair (LK-A81)"
+  }
+ ],
+ "lark-hospicare-lk-a82": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a82/catalogue.webp",
+   "alt": "Fixed Waiting Bench with Backrest (LK-A82)"
+  }
+ ],
+ "lark-hospicare-lk-a83": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a83/catalogue.webp",
+   "alt": "Fixed Waiting Bench without Backrest (LK-A83)"
+  }
+ ],
+ "lark-hospicare-lk-a84": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a84/catalogue.webp",
+   "alt": "Medicine Trolley with Plastic Alkon Drawers (LK-A84)"
+  }
+ ],
+ "lark-hospicare-lk-a85": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a85/catalogue.webp",
+   "alt": "Medicine Trolley with Mild Steel Drawers (LK-A85)"
+  }
+ ],
+ "lark-hospicare-lk-a86": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a86/catalogue.webp",
+   "alt": "Deluxe Glass-Top Medicine Trolley (LK-A86)"
+  }
+ ],
+ "lark-hospicare-lk-a87": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a87/catalogue.webp",
+   "alt": "Knob-Adjustable Overbed Cardiac Table (LK-A87)"
+  }
+ ],
+ "lark-hospicare-lk-a88": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a88/catalogue.webp",
+   "alt": "Gearbox-Adjustable Overbed Cardiac Table (LK-A88)"
+  }
+ ],
+ "lark-hospicare-lk-a89": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a89/catalogue.webp",
+   "alt": "Powder-Coated Wash Basin Stand with Bowl (LK-A89)"
+  }
+ ],
+ "lark-hospicare-lk-a90": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a90/catalogue.webp",
+   "alt": "Stainless Steel Wash Basin Trolley (LK-A90)"
+  }
+ ],
+ "lark-hospicare-lk-a91": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a91/catalogue.webp",
+   "alt": "Stainless Steel Basin Kick Bucket (LK-A91)"
+  }
+ ],
+ "lark-hospicare-lk-a92": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a92/catalogue.webp",
+   "alt": "Mild Steel Wash Basin Stand with Stainless Steel Bowl (LK-A92)"
+  }
+ ],
+ "lark-hospicare-lk-a93": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a93/catalogue.webp",
+   "alt": "Floor-Standing OT Scrub Station with Two Taps (LK-A93)"
+  }
+ ],
+ "lark-hospicare-lk-a94": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a94/catalogue.webp",
+   "alt": "Wall-Mounted Grade 304 OT Scrub Station (LK-A94)"
+  }
+ ],
+ "lark-hospicare-lk-a95": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a95/catalogue.webp",
+   "alt": "Wall-Mounted OT Scrub Station with One Tap (LK-A95)"
+  }
+ ],
+ "lark-hospicare-lk-a96": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a96/catalogue.webp",
+   "alt": "Wall-Mounted Grade 202 OT Scrub Station (LK-A96)"
+  }
+ ],
+ "lark-hospicare-lk-a97": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a97/catalogue.webp",
+   "alt": "Three-Fold Powder-Coated Bedside Screen (LK-A97)"
+  }
+ ],
+ "lark-hospicare-lk-a98": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a98/catalogue.webp",
+   "alt": "Four-Fold Powder-Coated Bedside Screen (LK-A98)"
+  }
+ ],
+ "lark-hospicare-lk-a99": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a99/catalogue.webp",
+   "alt": "Three-Fold Stainless Steel Bedside Screen (LK-A99)"
+  }
+ ],
+ "lark-hospicare-lk-a100": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a100/catalogue.webp",
+   "alt": "Three-Leg Powder-Coated IV Stand (LK-A100)"
+  }
+ ],
+ "lark-hospicare-lk-a101": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a101/catalogue.webp",
+   "alt": "Four-Leg Powder-Coated IV Stand (LK-A101)"
+  }
+ ],
+ "lark-hospicare-lk-a102": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a102/catalogue.webp",
+   "alt": "Four-Leg Stainless Steel IV Stand with Wheels (LK-A102)"
+  }
+ ],
+ "lark-hospicare-lk-a103": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a103/catalogue.webp",
+   "alt": "Three-Leg Stainless Steel IV Stand without Wheels (LK-A103)"
+  }
+ ],
+ "lark-hospicare-lk-a104": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a104/catalogue.webp",
+   "alt": "Powder-Coated Bedside IV Rod (LK-A104)"
+  }
+ ],
+ "lark-hospicare-lk-a105": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a105/catalogue.webp",
+   "alt": "Stainless Steel Bedside IV Rod (LK-A105)"
+  }
+ ],
+ "lark-hospicare-lk-a106": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a106/catalogue.webp",
+   "alt": "Knob-Adjustable Stainless Steel Bedside IV Rod (LK-A106)"
+  }
+ ],
+ "lark-hospicare-lk-a108": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a108/catalogue.webp",
+   "alt": "Double-Fold Aluminium Stretcher with Bag (LK-A108)"
+  }
+ ],
+ "lark-hospicare-lk-a109": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a109/catalogue.webp",
+   "alt": "Double-Fold Mild Steel Stretcher with Bag (LK-A109)"
+  }
+ ],
+ "lark-hospicare-lk-a110": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a110/catalogue.webp",
+   "alt": "Single-Fold Canvas Stretcher (LK-A110)"
+  }
+ ],
+ "lark-hospicare-lk-a112": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a112/catalogue.webp",
+   "alt": "Super Deluxe Bedside Locker with Stainless Steel Top (LK-A112)"
+  }
+ ],
+ "lark-hospicare-lk-a113": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a113/catalogue.webp",
+   "alt": "Super Deluxe ABS Bedside Locker (LK-A113)"
+  }
+ ],
+ "lark-hospicare-lk-a114": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a114/catalogue.webp",
+   "alt": "Deluxe Bedside Locker with Stainless Steel Top and Rail (LK-A114)"
+  }
+ ],
+ "lark-hospicare-lk-a116": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a116/catalogue.webp",
+   "alt": "Regular Bedside Locker with Stainless Steel Top (LK-A116)"
+  }
+ ],
+ "lark-hospicare-lk-a117": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a117/catalogue.webp",
+   "alt": "Office Desk with Drawer and Cabinet (LK-A117)"
+  }
+ ],
+ "lark-hospicare-lk-a119": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a119/catalogue.webp",
+   "alt": "Jumbo Oxygen Cylinder Trolley (LK-A119)"
+  }
+ ],
+ "lark-hospicare-lk-a120": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a120/catalogue.webp",
+   "alt": "Medium Oxygen Cylinder Trolley (LK-A120)"
+  }
+ ],
+ "lark-hospicare-lk-a121": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a121/catalogue.webp",
+   "alt": "Jumbo Oxygen Cylinder (LK-A121)"
+  }
+ ],
+ "lark-hospicare-lk-a122": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a122/catalogue.webp",
+   "alt": "Medium Oxygen Cylinder (LK-A122)"
+  }
+ ],
+ "lark-hospicare-lk-a124": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a124/catalogue.webp",
+   "alt": "Double-Step Powder-Coated Footstool (LK-A124)"
+  }
+ ],
+ "lark-hospicare-lk-a125": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a125/catalogue.webp",
+   "alt": "Double-Step Stainless Steel Footstool (LK-A125)"
+  }
+ ],
+ "lark-hospicare-lk-a126": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a126/catalogue.webp",
+   "alt": "Single-Step Powder-Coated Footstool (LK-A126)"
+  }
+ ],
+ "lark-hospicare-lk-a127": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a127/catalogue.webp",
+   "alt": "Single-Step Stainless Steel Footstool (LK-A127)"
+  }
+ ],
+ "lark-hospicare-lk-a129": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a129/catalogue.webp",
+   "alt": "Height-Adjustable Revolving Surgeon Chair (LK-A129)"
+  }
+ ],
+ "lark-hospicare-lk-a130": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a130/catalogue.webp",
+   "alt": "Fixed Mild Steel Stool (LK-A130)"
+  }
+ ],
+ "lark-hospicare-lk-a131": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a131/catalogue.webp",
+   "alt": "Fixed Stool with Stainless Steel Top (LK-A131)"
+  }
+ ],
+ "lark-hospicare-lk-a132": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a132/catalogue.webp",
+   "alt": "Regular Stainless Steel Revolving Stool (LK-A132)"
+  }
+ ],
+ "lark-hospicare-lk-a133": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a133/catalogue.webp",
+   "alt": "Deluxe Stainless Steel Revolving Stool with Support Ring (LK-A133)"
+  }
+ ],
+ "lark-hospicare-lk-a134": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a134/catalogue.webp",
+   "alt": "Regular Revolving Stool with Stainless Steel Top (LK-A134)"
+  }
+ ],
+ "lark-hospicare-lk-a135": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a135/catalogue.webp",
+   "alt": "Deluxe Revolving Stool with Stainless Steel Top (LK-A135)"
+  }
+ ],
+ "lark-hospicare-lk-a137": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a137/catalogue.webp",
+   "alt": "Rechargeable Electric Wheelchair (LK-A137)"
+  }
+ ],
+ "lark-hospicare-lk-a138": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a138/catalogue.webp",
+   "alt": "Imported Folding Chrome Wheelchair (LK-A138)"
+  }
+ ],
+ "lark-hospicare-lk-a140": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a140/catalogue.webp",
+   "alt": "Fixed Cushioned Wheelchair (LK-A140)"
+  }
+ ],
+ "lark-hospicare-lk-a141": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a141/catalogue.webp",
+   "alt": "Folding Wheelchair with Mag Wheels (LK-A141)"
+  }
+ ],
+ "lark-hospicare-lk-a142": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a142/catalogue.webp",
+   "alt": "Folding Wheelchair with Commode Attachment (LK-A142)"
+  }
+ ],
+ "lark-hospicare-lk-a144": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a144/catalogue.webp",
+   "alt": "Height-Adjustable Folding Walker (LK-A144)"
+  }
+ ],
+ "lark-hospicare-lk-a146": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a146/catalogue.webp",
+   "alt": "Chrome Elbow Walking Stick (LK-A146)"
+  }
+ ],
+ "lark-hospicare-lk-a147": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a147/catalogue.webp",
+   "alt": "Powder-Coated Crutches (LK-A147)"
+  }
+ ],
+ "lark-hospicare-lk-a148": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a148/catalogue.webp",
+   "alt": "Four-Leg Quadripod Walking Stick (LK-A148)"
+  }
+ ],
+ "lark-hospicare-lk-a149": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a149/catalogue.webp",
+   "alt": "Powder-Coated Single-Point Walking Stick (LK-A149)"
+  }
+ ],
+ "lark-hospicare-lk-a152": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a152/catalogue.webp",
+   "alt": "Quarter-HP Double-Bottle Electric Suction Machine (LK-A152)"
+  }
+ ],
+ "lark-hospicare-lk-a153": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a153/catalogue.webp",
+   "alt": "Half-HP Double-Bottle Electric Suction Machine (LK-A153)"
+  }
+ ],
+ "lark-hospicare-lk-a154": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a154/catalogue.webp",
+   "alt": "Regular Foot Suction Machine (LK-A154)"
+  }
+ ],
+ "lark-hospicare-lk-a155": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a155/catalogue.webp",
+   "alt": "Single-Bottle Electric Suction Machine (LK-A155)"
+  }
+ ],
+ "lark-hospicare-lk-a157": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a157/catalogue.webp",
+   "alt": "Folding Commode Chair with Backrest and Armrests (LK-A157)"
+  }
+ ],
+ "lark-hospicare-lk-a158": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a158/catalogue.webp",
+   "alt": "Single-Pipe Commode Chair with Backrest (LK-A158)"
+  }
+ ],
+ "lark-hospicare-lk-a159": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a159/catalogue.webp",
+   "alt": "Folding Commode Stool without Support (LK-A159)"
+  }
+ ],
+ "lark-hospicare-lk-a161": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a161/catalogue.webp",
+   "alt": "Rexine-Cushion Backrest Support (LK-A161)"
+  }
+ ],
+ "lark-hospicare-lk-a162": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a162/catalogue.webp",
+   "alt": "Metal Backrest Support (LK-A162)"
+  }
+ ],
+ "lark-hospicare-lk-a164": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a164/catalogue.webp",
+   "alt": "Manual Hydraulic Gynaecology Table (LK-A164)"
+  }
+ ],
+ "lark-hospicare-lk-a165": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a165/catalogue.webp",
+   "alt": "Super Deluxe ABS Gynaecology Bed (LK-A165)"
+  }
+ ],
+ "lark-hospicare-lk-a166": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a166/catalogue.webp",
+   "alt": "Remote-Controlled Electric ABS Gynaecology Bed (LK-A166)"
+  }
+ ],
+ "lark-hospicare-lk-a168": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a168/catalogue.webp",
+   "alt": "Stainless Steel Hydraulic Operating Table (LK-A168)"
+  }
+ ],
+ "lark-hospicare-lk-a169": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a169/catalogue.webp",
+   "alt": "Four-Function Electric Operating Table (LK-A169)"
+  }
+ ],
+ "lark-hospicare-lk-a170": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a170/catalogue.webp",
+   "alt": "Manual C-Arm-Compatible Hydraulic Operating Table (LK-A170)"
+  }
+ ],
+ "lark-hospicare-lk-a171": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a171/catalogue.webp",
+   "alt": "Ceiling-Mounted Single-Dome LED Operating Light (LK-A171)"
+  }
+ ],
+ "lark-hospicare-lk-a172": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a172/catalogue.webp",
+   "alt": "Floor-Standing 20-Inch LED Operating Light (LK-A172)"
+  }
+ ],
+ "lark-hospicare-lk-a173": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a173/catalogue.webp",
+   "alt": "Floor-Standing Minor Operating Lamp (LK-A173)"
+  }
+ ],
+ "lark-hospicare-lk-a174": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a174/catalogue.webp",
+   "alt": "Floor-Standing Four-Reflector LED Operating Light (LK-A174)"
+  }
+ ],
+ "lark-hospicare-lk-a175": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a175/catalogue.webp",
+   "alt": "Ceiling-Mounted Double-Dome LED Operating Light (LK-A175)"
+  }
+ ],
+ "lark-hospicare-lk-a178": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a178/catalogue.webp",
+   "alt": "Maxlife Horizontal Triple-Chamber Autoclave (LK-A178)"
+  }
+ ],
+ "lark-hospicare-lk-a180": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a180/catalogue.webp",
+   "alt": "Vertical Autoclave with Low-Water Cutoff (LK-A180)"
+  }
+ ],
+ "lark-hospicare-lk-a181": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a181/catalogue.webp",
+   "alt": "Single-Drum Electric Autoclave (LK-A181)"
+  }
+ ],
+ "lark-hospicare-lk-a182": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a182/catalogue.webp",
+   "alt": "Stainless Steel Fumigation Machine (LK-A182)"
+  }
+ ],
+ "lark-hospicare-lk-a183": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a183/catalogue.webp",
+   "alt": "Stainless Steel Fogger Machine (LK-A183)"
+  }
+ ],
+ "lark-hospicare-lk-a183-dressing-drum": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a183-dressing-drum/catalogue.webp",
+   "alt": "6 × 6 Inch Seamless Stainless Steel Dressing Drum (LK-A183)"
+  }
+ ],
+ "lark-hospicare-lk-a185": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a185/catalogue.webp",
+   "alt": "9 × 9 Inch Seamless Stainless Steel Dressing Drum (LK-A185)"
+  }
+ ],
+ "lark-hospicare-lk-a186": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a186/catalogue.webp",
+   "alt": "11 × 9 Inch Seamless Stainless Steel Dressing Drum (LK-A186)"
+  }
+ ],
+ "lark-hospicare-lk-a188": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a188/catalogue.webp",
+   "alt": "Stainless Steel Mayo Trolley with Single Adjustment Knob (LK-A188)"
+  }
+ ],
+ "lark-hospicare-lk-a189": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a189/catalogue.webp",
+   "alt": "Gear-Adjustable Mayo Trolley with Stainless Steel Top (LK-A189)"
+  }
+ ],
+ "lark-hospicare-lk-a190": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a190/catalogue.webp",
+   "alt": "Double-Knob Stainless Steel Mayo Trolley (LK-A190)"
+  }
+ ],
+ "lark-hospicare-lk-a192": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a192/catalogue.webp",
+   "alt": "Double-Surface LED Phototherapy Unit (LK-A192)"
+  }
+ ],
+ "lark-hospicare-lk-a193": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a193/catalogue.webp",
+   "alt": "Radiant Warmer with Double Probe and Trolley (LK-A193)"
+  }
+ ],
+ "lark-hospicare-lk-a195": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a195/catalogue.webp",
+   "alt": "Royal 1 Exercise Cycle (LK-A195)"
+  }
+ ],
+ "lark-hospicare-lk-a196": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a196/catalogue.webp",
+   "alt": "Mini Exercise Cycle (LK-A196)"
+  }
+ ],
+ "lark-hospicare-lk-a197": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a197/catalogue.webp",
+   "alt": "Electric Exercise Treadmill (LK-A197)"
+  }
+ ],
+ "lark-hospicare-lk-a198": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a198/catalogue.webp",
+   "alt": "Roller Jogger Exercise Treadmill (LK-A198)"
+  }
+ ],
+ "lark-hospicare-lk-a200": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a200/catalogue.webp",
+   "alt": "KMS KM-12T Multiparameter Patient Monitor (LK-A200)"
+  }
+ ],
+ "lark-hospicare-lk-a201": [
+  {
+   "src": "/products/hospital-furniture/lark-hospicare-lk-a201/catalogue.webp",
+   "alt": "KMS 300 W Analogue Cautery Machine (LK-A201)"
   }
  ]
 }

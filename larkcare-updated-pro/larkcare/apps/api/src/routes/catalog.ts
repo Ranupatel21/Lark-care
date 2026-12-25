@@ -1,12 +1,24 @@
 import { Router } from "express";
 import { z } from "zod";
-import { Category, Product } from "../models/index.js";
+import { Category, Product, ProductImageAsset } from "../models/index.js";
 import { AppError } from "../lib/errors.js";
 
 const publicProduct = (p: Record<string, unknown>) => ({ ...p, purchasable: !p.quoteOnly && p.price !== null && p.price !== undefined });
 
 export function catalogRouter() {
   const r = Router();
+  r.get("/storefront/overrides", async (_req, res) => {
+    const products = await Product.find({ adminManaged: true }).select("-_id -__v -adminManaged").lean();
+    res.json({ products });
+  });
+
+  r.get("/product-images/:id", async (req, res) => {
+    if (!/^[a-f\d]{24}$/i.test(req.params.id)) throw new AppError(404, "NOT_FOUND", "Image not found");
+    const image = await ProductImageAsset.findById(req.params.id);
+    if (!image) throw new AppError(404, "NOT_FOUND", "Image not found");
+    res.set({ "Content-Type": image.contentType, "Cache-Control": "public, max-age=31536000, immutable", "Cross-Origin-Resource-Policy": "cross-origin" });
+    res.send(image.data);
+  });
 
   r.get("/categories", async (_req, res) => {
     const [cats, counts] = await Promise.all([
