@@ -71,11 +71,11 @@ button { color: inherit; }
 .announcement-bar a { display: inline-flex; align-items: center; gap: 6px; color: white; font-weight: 600; }
 .site-header { border-bottom: 1px solid #262626; background: #000000; }
 .site-header-main { display: flex; height: 90px; align-items: center; justify-content: space-between; gap: 24px; }
-.brand-lockup { --brand-logo-width: 118px; --brand-lettering-width: 172px; display: inline-flex; flex: 0 0 auto; flex-direction: column; align-items: center; gap: 1px; }
+.brand-lockup { --brand-logo-width: 118px; --brand-lettering-width: 172px; display: inline-flex; flex: 0 0 auto; flex-direction: column; align-items: center; gap: 1px; mix-blend-mode: lighten; }
 .brand-logo-frame { display: block; width: var(--brand-logo-width); aspect-ratio: 100 / 53; overflow: hidden; }
 .brand-logo { display: block; width: 100%; height: auto; transform: translateY(-20%); }
 /* Frame the two lettering rows from the original artwork so their colors and texture carry through. */
-.brand-lettering { display: block; width: var(--brand-lettering-width); background-image: url("/lark-care-official-logo.jpeg"); background-repeat: no-repeat; }
+.brand-lettering { display: block; width: var(--brand-lettering-width); background-image: url("/lark-care-bold-neon.png"); background-repeat: no-repeat; }
 .brand-india { height: 14px; background-size: 122.94% 1741.67%; background-position: 57.69% 78.17%; }
 .brand-tagline { height: 15px; background-size: 122.94% 2559.18%; background-position: 57.69% 84.15%; }
 .brand-mark { display: grid; width: 37px; height: 37px; place-items: center; border: 1px solid #dce0e6; border-radius: 50%; background: #edf0f3; color: var(--navy); }
@@ -435,7 +435,6 @@ h1, h2, h3, p { margin-top: 0; }
   .site-header-main .brand-india, .mobile-menu-head .brand-india { height: 12px; }
   .site-header-main .brand-tagline, .mobile-menu-head .brand-tagline { height: 13px; }
 }
-.footer-brand .brand-lockup { padding: 6px 8px 8px; border-radius: 12px; background: #000; }
 
 /* Infinity motif: decorative, pure SVG/CSS, subtle */
 .inf-backdrop { position: absolute; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
@@ -455,7 +454,9 @@ h1, h2, h3, p { margin-top: 0; }
 @keyframes inf-drift { to { transform: translateY(-53%) translateX(-16px) rotate(-5deg); } }
 @keyframes inf-float { to { translate: 0 -14px; } }
 @media (prefers-reduced-motion: reduce) { .inf-backdrop *, .pc { animation: none !important; } }
-.hero-content, .hero-bottom, .footer-inner, .b2b-band-inner { position: relative; z-index: 1; }
+.hero-content, .hero-bottom, .b2b-band-inner { position: relative; z-index: 1; }
+.footer-inner { position: relative; }
+.site-footer { isolation: isolate; }
 .site-footer, .b2b-band { position: relative; overflow: hidden; }
 .hero-section { background: linear-gradient(180deg, #f5f6f9, #eef0f5); }
 
