@@ -36,7 +36,7 @@ export function catalogRouter() {
   });
 
   const listQuery = z.object({
-    category: z.string().optional(), subcategory: z.string().optional(), q: z.string().max(100).optional(),
+    category: z.string().optional(), subcategory: z.string().optional(), brand: z.string().max(100).optional(), q: z.string().max(100).optional(),
     purchasable: z.enum(["true", "false"]).optional(),
     page: z.coerce.number().int().min(1).default(1), limit: z.coerce.number().int().min(1).max(100).default(24),
   });
@@ -45,6 +45,13 @@ export function catalogRouter() {
     const filter: Record<string, unknown> = { active: true };
     if (q.category) filter.category = q.category;
     if (q.subcategory) filter.subcategory = q.subcategory;
+    if (q.brand) {
+      const category = q.category ? await Category.findOne({ slug: q.category }).select("brands").lean() : null;
+      const brand = category?.brands?.find(({ slug }) => slug === q.brand);
+      if (!brand?.name) throw new AppError(400, "INVALID_BRAND", "Choose a brand from the selected category.");
+      const escape = (name: string) => name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+      filter.specifications = { $elemMatch: { label: /^\s*Brand\s*$/i, value: { $in: [brand.name, ...(brand.aliases ?? [])].map((name) => new RegExp(`^\\s*${escape(name)}\\s*$`, "i")) } } };
+    }
     if (q.purchasable) filter.quoteOnly = q.purchasable === "false";
     if (q.q) filter.name = { $regex: q.q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), $options: "i" };
     const [items, total] = await Promise.all([

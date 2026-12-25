@@ -3,7 +3,7 @@ import path from "node:path";
 import { Category, Product } from "../models/index.js";
 
 type CatalogFile = {
-  categories: { slug: string; name: string; shortName?: string; description: string | null; sourceUrl: string | null; subcategories: { slug: string; name: string }[] }[];
+  categories: { slug: string; name: string; shortName?: string; description: string | null; sourceUrl: string | null; subcategories: { slug: string; name: string }[]; brands?: { slug: string; name: string; aliases?: string[] }[] }[];
   products: { slug: string; name: string; category: string; subcategory: string | null; description: string | null; specifications: { label: string; value: string }[]; moq: number | null; unit: string | null; price: number | null; currency: string | null; quoteOnly: boolean; sourceUrl: string | null; imageSources: string[] }[];
 };
 

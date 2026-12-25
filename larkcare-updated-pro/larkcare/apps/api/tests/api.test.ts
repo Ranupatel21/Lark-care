@@ -25,6 +25,19 @@ const catalogue = JSON.parse(readFileSync(new URL("../../storefront/src/data/cat
 };
 
 describe("catalogue", () => {
+  it("uses the documented suture brands and keeps material filters scoped to the brand", async () => {
+    const category = await ctx.api.get("/api/categories/surgical-sutures");
+    expect(category.body.category.brands.map((brand: { slug: string }) => brand.slug)).toEqual(["meril", "centinial", "suture-india", "dolphin", "lotus"]);
+    const nylon = await ctx.api.get("/api/products").query({ category: "surgical-sutures", brand: "suture-india", subcategory: "Nylon" });
+    expect(nylon.status).toBe(200);
+    expect(nylon.body.products.map((item: { slug: string }) => item.slug)).toEqual(["sutures-india-trulon"]);
+    const lotus = await ctx.api.get("/api/products").query({ category: "surgical-sutures", brand: "lotus", subcategory: "Nylon" });
+    expect(lotus.status).toBe(200);
+    expect(lotus.body.products.map((item: { slug: string }) => item.slug)).toEqual(["lotus-nylus"]);
+    const centenial = await ctx.api.get("/api/products").query({ category: "surgical-sutures", brand: "centinial", subcategory: "Monofilament" });
+    expect(centenial.status).toBe(200);
+    expect(centenial.body.products.map((item: { slug: string }) => item.slug)).toEqual(["centenial-centisynth"]);
+  });
   it("serves the seeded categories and products and flags quote-only items", async () => {
     const c = await ctx.api.get("/api/categories");
     expect(c.body.categories.map(({ slug }: { slug: string }) => slug).sort()).toEqual(catalogue.categories.map(({ slug }) => slug).sort());

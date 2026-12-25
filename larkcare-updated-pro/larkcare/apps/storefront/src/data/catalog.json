@@ -124,7 +124,7 @@
    "slug": "surgical-sutures",
    "name": "Surgical Sutures",
    "shortName": "Surgical Sutures",
-   "description": "Browse surgical sutures from Meril, Ethicon, Sutures India (Healthium), and Dolphin by material and construction.",
+   "description": "Browse surgical sutures by brand and material.",
    "sourceUrl": null,
    "subcategories": [
     {
@@ -146,6 +146,37 @@
     {
      "slug": "polypropylene",
      "name": "Polypropylene"
+    }
+   ],
+   "brands": [
+    {
+     "slug": "meril",
+     "name": "Meril"
+    },
+    {
+     "slug": "centinial",
+     "name": "Centenial",
+     "aliases": [
+      "Centinial",
+      "Centennial"
+     ]
+    },
+    {
+     "slug": "suture-india",
+     "name": "Suture India",
+     "aliases": [
+      "Sutures India",
+      "Sutures India (Healthium)",
+      "Suture India (Healthium)"
+     ]
+    },
+    {
+     "slug": "dolphin",
+     "name": "Dolphin"
+    },
+    {
+     "slug": "lotus",
+     "name": "Lotus"
     }
    ]
   },
@@ -3607,6 +3638,346 @@
    "sourceUrl": "https://surginatal.com/brands/ethicon-johnson/ethicon-suture-prolene-nw018-12-foils",
    "imageSources": [
     "https://d29azk3rh443yy.cloudfront.net/static/Products/ethicon-sutupak-suture-nw018-surginatal.com-001.webp"
+   ]
+  },
+  {
+   "slug": "centenial-centisorb",
+   "name": "Centenial Centisorb Suture",
+   "category": "surgical-sutures",
+   "subcategory": "Vicryl / Polyglactin 910",
+   "description": null,
+   "specifications": [
+    {
+     "label": "Brand",
+     "value": "Centenial"
+    },
+    {
+     "label": "Material",
+     "value": "Polyglactin 910"
+    },
+    {
+     "label": "Construction",
+     "value": "Braided, coated"
+    },
+    {
+     "label": "Absorption",
+     "value": "Absorbable"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": "https://centenialindia.com/product/centisorb/",
+   "imageSources": [
+    "https://centenialindia.com/wp-content/uploads/2023/06/3-4.jpg"
+   ]
+  },
+  {
+   "slug": "centenial-centlon",
+   "name": "Centenial Centlon Suture",
+   "category": "surgical-sutures",
+   "subcategory": "Nylon",
+   "description": null,
+   "specifications": [
+    {
+     "label": "Brand",
+     "value": "Centenial"
+    },
+    {
+     "label": "Material",
+     "value": "Polyamide (nylon)"
+    },
+    {
+     "label": "Construction",
+     "value": "Monofilament"
+    },
+    {
+     "label": "Absorption",
+     "value": "Non-absorbable"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": "https://centenialindia.com/product/centlon/",
+   "imageSources": [
+    "https://centenialindia.com/wp-content/uploads/2023/06/7-1.jpg"
+   ]
+  },
+  {
+   "slug": "centenial-centisilk",
+   "name": "Centenial Centisilk Suture",
+   "category": "surgical-sutures",
+   "subcategory": "Silk",
+   "description": null,
+   "specifications": [
+    {
+     "label": "Brand",
+     "value": "Centenial"
+    },
+    {
+     "label": "Material",
+     "value": "Silk"
+    },
+    {
+     "label": "Construction",
+     "value": "Braided, coated"
+    },
+    {
+     "label": "Absorption",
+     "value": "Non-absorbable"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": "https://centenialindia.com/product/centisilk/",
+   "imageSources": [
+    "https://centenialindia.com/wp-content/uploads/2023/06/3-12.jpg"
+   ]
+  },
+  {
+   "slug": "centenial-centisynth",
+   "name": "Centenial Centisynth Suture",
+   "category": "surgical-sutures",
+   "subcategory": "Monofilament",
+   "description": null,
+   "specifications": [
+    {
+     "label": "Brand",
+     "value": "Centenial"
+    },
+    {
+     "label": "Material",
+     "value": "Poly(glycolide-co-caprolactone) (PGCL)"
+    },
+    {
+     "label": "Construction",
+     "value": "Monofilament"
+    },
+    {
+     "label": "Absorption",
+     "value": "Absorbable"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": "https://centenialindia.com/product/centisynth/",
+   "imageSources": [
+    "https://centenialindia.com/wp-content/uploads/2023/06/4-5.jpg"
+   ]
+  },
+  {
+   "slug": "centenial-centilene",
+   "name": "Centenial Centilene Suture",
+   "category": "surgical-sutures",
+   "subcategory": "Polypropylene",
+   "description": null,
+   "specifications": [
+    {
+     "label": "Brand",
+     "value": "Centenial"
+    },
+    {
+     "label": "Material",
+     "value": "Polypropylene"
+    },
+    {
+     "label": "Construction",
+     "value": "Monofilament"
+    },
+    {
+     "label": "Absorption",
+     "value": "Non-absorbable"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": "https://centenialindia.com/product/centilene/",
+   "imageSources": [
+    "https://centenialindia.com/wp-content/uploads/2023/06/2A6A3032.jpg"
+   ]
+  },
+  {
+   "slug": "lotus-solus-910",
+   "name": "Lotus Solus 910 Suture",
+   "category": "surgical-sutures",
+   "subcategory": "Vicryl / Polyglactin 910",
+   "description": null,
+   "specifications": [
+    {
+     "label": "Brand",
+     "value": "Lotus"
+    },
+    {
+     "label": "Material",
+     "value": "Polyglactin 910"
+    },
+    {
+     "label": "Construction",
+     "value": "Braided, coated"
+    },
+    {
+     "label": "Absorption",
+     "value": "Absorbable"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": "https://www.lotus-surgicals.com/product-details/solus-910-braided-coated-polyglactine-910-suture",
+   "imageSources": [
+    "https://www.lotus-surgicals.com/books/1773122952.Solus910.jpg"
+   ]
+  },
+  {
+   "slug": "lotus-nylus",
+   "name": "Lotus Nylus Suture",
+   "category": "surgical-sutures",
+   "subcategory": "Nylon",
+   "description": null,
+   "specifications": [
+    {
+     "label": "Brand",
+     "value": "Lotus"
+    },
+    {
+     "label": "Material",
+     "value": "Polyamide (nylon)"
+    },
+    {
+     "label": "Construction",
+     "value": "Monofilament"
+    },
+    {
+     "label": "Absorption",
+     "value": "Non-absorbable"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": "https://www.lotus-surgicals.com/public/product-details/nylus-black-monofilament-polyamide-suture",
+   "imageSources": [
+    "https://www.lotus-surgicals.com/public/books/1773647819.Nylus.png"
+   ]
+  },
+  {
+   "slug": "lotus-silkus",
+   "name": "Lotus Silkus Suture",
+   "category": "surgical-sutures",
+   "subcategory": "Silk",
+   "description": null,
+   "specifications": [
+    {
+     "label": "Brand",
+     "value": "Lotus"
+    },
+    {
+     "label": "Material",
+     "value": "Silk"
+    },
+    {
+     "label": "Construction",
+     "value": "Braided"
+    },
+    {
+     "label": "Absorption",
+     "value": "Non-absorbable"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": "https://www.lotus-surgicals.com/product-details/silkus-black-braided-silk-suture",
+   "imageSources": [
+    "https://www.lotus-surgicals.com/books/1773647840.Silkus.png"
+   ]
+  },
+  {
+   "slug": "lotus-monolus",
+   "name": "Lotus Monolus Suture",
+   "category": "surgical-sutures",
+   "subcategory": "Monofilament",
+   "description": null,
+   "specifications": [
+    {
+     "label": "Brand",
+     "value": "Lotus"
+    },
+    {
+     "label": "Material",
+     "value": "Poliglecaprone 25"
+    },
+    {
+     "label": "Construction",
+     "value": "Monofilament"
+    },
+    {
+     "label": "Absorption",
+     "value": "Absorbable"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": "https://www.lotus-surgicals.com/public/index.php/product-details/monolus-poliglecaprone-25-suture",
+   "imageSources": [
+    "https://www.lotus-surgicals.com/books/1773647535.Monolus.png"
+   ]
+  },
+  {
+   "slug": "lotus-prolus-suture",
+   "name": "Lotus Prolus Suture",
+   "category": "surgical-sutures",
+   "subcategory": "Polypropylene",
+   "description": null,
+   "specifications": [
+    {
+     "label": "Brand",
+     "value": "Lotus"
+    },
+    {
+     "label": "Material",
+     "value": "Polypropylene"
+    },
+    {
+     "label": "Construction",
+     "value": "Monofilament"
+    },
+    {
+     "label": "Absorption",
+     "value": "Non-absorbable"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": "https://www.lotus-surgicals.com/public/product-details/prolus-blue-monofilament-polypropylene-suture",
+   "imageSources": [
+    "https://www.lotus-surgicals.com/public/books/1773647741.Prolus.png"
    ]
   },
   {

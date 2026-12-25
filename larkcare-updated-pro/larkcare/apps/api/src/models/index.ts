@@ -22,6 +22,7 @@ const categorySchema = new Schema({
   description: { type: String, default: null },
   sourceUrl: { type: String, default: null },
   subcategories: [{ slug: String, name: String, _id: false }],
+  brands: { type: [{ slug: String, name: String, aliases: [String], _id: false }], default: undefined },
 });
 
 const productSchema = new Schema({

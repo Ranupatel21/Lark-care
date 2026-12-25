@@ -21,9 +21,5 @@ export function InfinityBackdrop({ variant = "hero" }: { variant?: "hero" | "sof
   return <div className={`inf-backdrop inf-${variant}`} aria-hidden="true">
     <span className="inf-glow inf-glow-a" /><span className="inf-glow inf-glow-b" />
     <Mark className="inf-mark inf-mark-main" width={9} trace={variant === "hero"} />
-    {variant === "hero" && <>
-      <Mark className="inf-mark inf-mini inf-mini-1" width={7} /><Mark className="inf-mark inf-mini inf-mini-2" width={7} />
-      <Mark className="inf-mark inf-mini inf-mini-3" width={7} /><Mark className="inf-mark inf-mini inf-mini-4" width={7} />
-    </>}
   </div>;
 }

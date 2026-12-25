@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { useState } from "react";
+import { useRef, useState } from "react";
+import { useInView } from "framer-motion";
 import { ArrowUpRight, Check, FileText, Heart, ShoppingBag } from "lucide-react";
 import { getCategoryForProduct, productSummary, type Product } from "@/lib/catalog";
 import { formatINR } from "@/lib/format";
@@ -17,12 +18,19 @@ export function ProductCard({ product, index = 0, compact = false }: { product: 
   const [flash, setFlash] = useState<"cart" | "quote" | null>(null);
   const [adding, setAdding] = useState(false);
   const [addFailed, setAddFailed] = useState(false);
+  const cardRef = useRef<HTMLElement>(null);
+  const hasEntered = useInView(cardRef, { once: true, amount: 0.18 });
   const photo = product.images[0];
   const summary = productSummary(product);
   const unit = product.unit ?? "unit";
   const mark = (kind: "cart" | "quote") => { setFlash(kind); window.setTimeout(() => setFlash(null), 1600); };
 
-  return <article className={`pc ${compact ? "pc-compact" : ""}`} style={{ animationDelay: `${Math.min(index * 30, 240)}ms` }}>
+  return <article
+    ref={cardRef}
+    className={`pc ${compact ? "pc-compact" : ""}`}
+    data-entered={hasEntered}
+    style={{ animationDelay: `${Math.min(index * 45, 225)}ms` }}
+  >
     <Link href={`/products/${product.slug}`} className="pc-media" aria-label={`View ${product.name}`}>
       {photo
         ? <Image src={photo.src} unoptimized={!photo.src.startsWith("/")} alt={photo.alt} fill sizes="(max-width: 760px) 50vw, (max-width: 1100px) 33vw, 25vw" className="pc-photo" />

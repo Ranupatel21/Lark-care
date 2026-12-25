@@ -1,10 +1,10 @@
+import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, Globe2, HeartPulse, PackageCheck, Stethoscope } from "lucide-react";
-import { categories } from "@/lib/catalog";
+import { ArrowRight, ArrowUpRight, LayoutGrid, PackageCheck } from "lucide-react";
+import { categories, categoryHref } from "@/lib/catalog";
 import { loadProducts } from "@/lib/live-catalog";
 import { InfinityBackdrop } from "@/components/storefront/infinity-backdrop";
 import { HomeCategoryGrid, HomeProductShowcase } from "@/components/storefront/home-catalogue";
-import { Reveal } from "@/components/storefront/reveal";
 
 const featuredSlugs: Record<string, string> = {
   "surgical-disposable-products": "cannula-fixator",
@@ -17,6 +17,13 @@ const featuredSlugs: Record<string, string> = {
   "hospital-furniture": "lark-hospicare-lk-a1",
 };
 
+const machineCategory = "machine-biochemistry";
+const featuredMachineSlugs = [
+  featuredSlugs[machineCategory],
+  "avecon-automax-200",
+  "edgelabs-el-360-smart",
+];
+
 export default async function Home() {
   const products = await loadProducts();
   const shelves = categories.map(category => {
@@ -27,6 +34,11 @@ export default async function Home() {
     return { category, count: items.length, previews };
   });
   const buyable = products.filter(product => product.purchasable);
+  const machines = featuredMachineSlugs.flatMap(slug => {
+    const product = products.find(item => item.slug === slug && item.category === machineCategory);
+    const photo = product?.images[0];
+    return product && photo ? [{ product, photo }] : [];
+  });
 
   return <main>
     <section className="hero-section home-hero">
@@ -41,22 +53,74 @@ export default async function Home() {
             <Link href="/wholesale" className="button-text">Request a quote <ArrowUpRight size={15} /></Link>
           </div>
         </div>
-        <dl className="hero-catalogue-stats">
-          <div><dt>{products.length}</dt><dd>Products</dd></div>
-          <div><dt>{categories.length}</dt><dd>Categories</dd></div>
-        </dl>
       </div>
     </section>
 
     <HomeProductShowcase shelves={shelves} buyable={buyable} />
     <HomeCategoryGrid shelves={shelves} />
 
-    <section className="b2b-band"><InfinityBackdrop variant="dark" /><div className="page-shell b2b-band-inner"><div className="b2b-band-kicker"><span className="eyebrow">For healthcare businesses</span><span className="b2b-band-mark"><Globe2 size={18} /></span></div><div className="b2b-band-copy"><h2>Supply starts<br />with a <em>conversation.</em></h2><p>Share the products and quantities you need. Lark Care’s team can help confirm availability and pricing.</p><Link href="/wholesale" className="button-light">Request a quote <ArrowRight size={16} /></Link></div><div className="b2b-band-aside"><span>01</span><p>Tell us what<br />you are sourcing</p><i /><span>02</span><p>Discuss your<br />requirements</p><i /><span>03</span><p>Receive a<br />tailored quote</p></div><span className="b2b-watermark">LC</span></div></section>
+    <section className="page-shell home-catalogue-summary" aria-labelledby="home-catalogue-summary-title">
+      <h2 id="home-catalogue-summary-title">Catalogue at a glance</h2>
+      <dl className="home-catalogue-counts">
+        <div>
+          <PackageCheck size={20} aria-hidden="true" />
+          <dt>Products</dt>
+          <dd>{products.length.toLocaleString("en-IN")}</dd>
+        </div>
+        <div>
+          <LayoutGrid size={20} aria-hidden="true" />
+          <dt>Categories</dt>
+          <dd>{shelves.length.toLocaleString("en-IN")}</dd>
+        </div>
+      </dl>
+    </section>
 
-    <section className="why-section section-pad"><div className="page-shell"><Reveal><div className="section-heading"><div><span className="eyebrow">04 — The Lark Care approach</span><h2>Built around <em>care.</em></h2></div><p className="section-heading-aside">A personal approach to medical supplies, shaped by care for the details.</p></div></Reveal><div className="why-grid"><Reveal><div className="why-card"><span className="why-icon"><HeartPulse size={22} strokeWidth={1.4} /></span><span className="eyebrow">01 / Who we are</span><h3>Indore roots.<br />A wider outlook.</h3><p>Founded in 2000 in Indore, Lark Care supplies medical accessories and equipment for professionals and individuals.</p><Link href="/about" className="text-link">Meet Lark Care <ArrowRight size={14} /></Link></div></Reveal><Reveal delay={.07}><div className="why-card"><span className="why-icon"><PackageCheck size={22} strokeWidth={1.4} /></span><span className="eyebrow">02 / How we work</span><h3>Considered sourcing.<br />Careful checks.</h3><p>Lark Care’s published company information describes sourcing from manufacturers and inspecting products before delivery.</p><Link href="/about" className="text-link">Our approach <ArrowRight size={14} /></Link></div></Reveal><Reveal delay={.14}><div className="why-card why-cta"><span className="why-icon"><ArrowUpRight size={22} strokeWidth={1.4} /></span><span className="eyebrow">03 / Here to help</span><h3>Let’s find<br />what you need.</h3><p>Connect with the Lark Care team about an individual product or a larger procurement list.</p><Link href="/contact" className="text-link">Get in touch <ArrowRight size={14} /></Link></div></Reveal></div></div></section>
+    <section className="page-shell home-who section-pad" aria-labelledby="home-who-title">
+      <div>
+        <span className="eyebrow">Who we are</span>
+        <h2 id="home-who-title">Rooted in Indore.<br /><em>Focused on care.</em></h2>
+      </div>
+      <div className="home-who-copy">
+        <p>Founded in Indore in 2000, Lark Care supplies medical products to healthcare professionals and individuals. Our catalogue covers surgical supplies, diagnostics, home healthcare equipment and hospital furniture.</p>
+        <Link href="/about" className="text-link">Meet Lark Care <ArrowRight size={16} /></Link>
+      </div>
+    </section>
 
-    <section className="service-strip"><div className="page-shell service-strip-grid"><div><span className="service-icon"><PackageCheck size={18} /></span><span><strong>Product enquiries</strong><small>Ask about availability and pricing</small></span></div><div><span className="service-icon"><Stethoscope size={18} /></span><span><strong>Individual & business</strong><small>A catalogue for varied needs</small></span></div><div><span className="service-icon"><Globe2 size={18} /></span><span><strong>India & international markets</strong><small>Contact us about your requirements</small></span></div></div></section>
+    <section className="b2b-band" aria-labelledby="home-quote-title">
+      <InfinityBackdrop variant="dark" />
+      <div className="page-shell home-quote">
+        <div className="b2b-band-copy">
+          <span className="eyebrow">For healthcare businesses</span>
+          <h2 id="home-quote-title">Supply starts with a <em>conversation.</em></h2>
+          <p>Share your product list and estimated quantities. Our team can help confirm availability and pricing.</p>
+        </div>
+        <Link href="/wholesale" className="button-light">Request a quote <ArrowRight size={16} /></Link>
+      </div>
+    </section>
 
-    <section className="home-contact"><div className="page-shell home-contact-inner"><div><span className="eyebrow">Questions, sourcing, or a list to share?</span><h2>We’re here to <em>listen.</em></h2></div><Link href="/contact" className="button-primary">Contact Lark Care <ArrowRight size={16} /></Link></div></section>
+    {machines.length > 0 && (
+      <section className="home-machines section-pad" aria-labelledby="home-machines-title">
+        <div className="page-shell">
+          <div className="section-heading home-machines-heading">
+            <h2 id="home-machines-title">Biochemistry <em>analyzers.</em></h2>
+            <Link className="text-link" href={categoryHref(machineCategory)}>Browse all machines <ArrowRight size={16} /></Link>
+          </div>
+          <div className="home-machine-grid">
+            {machines.map(({ product, photo }) => (
+              <Link key={product.id} className="home-machine-card" href={`/products/${product.slug}`} aria-labelledby={`home-machine-${product.slug}`}>
+                <div className="home-machine-image">
+                  <Image src={photo.src} alt={photo.alt} fill sizes="(max-width: 760px) 90vw, (max-width: 1050px) 55vw, 700px" unoptimized={!photo.src.startsWith("/")} />
+                </div>
+                <div className="home-machine-copy">
+                  <h3 id={`home-machine-${product.slug}`}>{product.name}</h3>
+                  {product.description && <p>{product.description}</p>}
+                  <span className="home-machine-details">View details <ArrowUpRight size={15} aria-hidden="true" /></span>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+    )}
   </main>;
 }

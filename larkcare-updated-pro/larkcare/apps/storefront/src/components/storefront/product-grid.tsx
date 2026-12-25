@@ -16,6 +16,8 @@ type ProductGridProps = {
   initialAvailability?: "all" | "buy";
   initialPage?: number;
   showCategoryFilter?: boolean;
+  subcategoryLabel?: string;
+  showSubcategoryFilter?: boolean;
 };
 
 function syncUrl(search: string, categorySlugs: string[], subcategory: string, sort: string, page: number, availability = "all") {
@@ -26,7 +28,7 @@ function syncUrl(search: string, categorySlugs: string[], subcategory: string, s
   window.history.replaceState(null, "", `${window.location.pathname}${query ? `?${query}` : ""}${window.location.hash}`);
 }
 
-export function ProductGrid({ initialProducts, initialQuery = "", initialCategories = [], initialSubcategory = "", initialSort = "relevance", initialAvailability = "all", initialPage = 1, showCategoryFilter = true }: ProductGridProps) {
+export function ProductGrid({ initialProducts, initialQuery = "", initialCategories = [], initialSubcategory = "", initialSort = "relevance", initialAvailability = "all", initialPage = 1, showCategoryFilter = true, subcategoryLabel = "Subcategory", showSubcategoryFilter = true }: ProductGridProps) {
   const [search, setSearch] = useState(initialQuery);
   const [selectedCategories, setSelectedCategories] = useState(initialCategories);
   const [subcategory, setSubcategory] = useState(initialSubcategory);
@@ -102,7 +104,7 @@ export function ProductGrid({ initialProducts, initialQuery = "", initialCategor
   const filters = <>
     {showCategoryFilter && <div className="filter-block"><h3>Category</h3><div className="filter-options">{categoryCounts.filter(({ count, category }) => count > 0 || selectedCategories.includes(category.slug)).map(({ category, count }) => <label key={category.slug} className="filter-check"><input type="checkbox" checked={selectedCategories.includes(category.slug)} onChange={() => toggleCategory(category.slug)} /><span>{category.name}</span><small>{count}</small></label>)}</div></div>}
     <div className="filter-block"><h3>Availability</h3><label className="filter-check"><input type="checkbox" checked={availability === "buy"} onChange={(e) => setAvailabilityValue(e.target.checked ? "buy" : "all")} /><span>Available to buy online</span><small>{initialProducts.filter((p) => p.purchasable).length}</small></label></div>
-    {!!subcategories.length && <div className="filter-block"><h3>Subcategory</h3><select className="filter-select" value={subcategory} onChange={(event) => setSubcategoryValue(event.target.value)}><option value="">All subcategories</option>{subcategories.map((item) => <option key={item} value={item}>{item}</option>)}</select></div>}
+    {showSubcategoryFilter && !!subcategories.length && <div className="filter-block"><h3>{subcategoryLabel}</h3><select className="filter-select" aria-label={subcategoryLabel} value={subcategory} onChange={(event) => setSubcategoryValue(event.target.value)}><option value="">All {subcategoryLabel === "Material" ? "materials" : "subcategories"}</option>{subcategories.map((item) => <option key={item} value={item}>{item}</option>)}</select></div>}
     <button className="clear-filters" type="button" onClick={clearAll}>Clear all filters</button>
   </>;
   const hasActiveFilters = Boolean(search.trim() || selectedCategories.length || subcategory || availability === "buy");

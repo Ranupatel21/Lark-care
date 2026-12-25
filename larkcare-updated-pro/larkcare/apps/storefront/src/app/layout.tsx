@@ -11,8 +11,8 @@ export const metadata: Metadata = {
   metadataBase: new URL(site),
   title: { default: "Lark Care — Medical supplies & equipment, Indore", template: "%s | Lark Care" },
   description: "Medical accessories and equipment from Lark Care, Indore: catheters, safety care, test kits, nebulizers and more. Buy listed-price products online or request a quotation.",
-  icons: { icon: "/lark-care-official-logo.jpeg" },
-  openGraph: { type: "website", siteName: "Lark Care", title: "Lark Care — Medical supplies & equipment", description: "Buy listed-price medical supplies online or request a quotation.", images: ["/lark-care-official-logo.jpeg"] },
+  icons: { icon: "/lark-care-limited-logo.jpg" },
+  openGraph: { type: "website", siteName: "Lark Care", title: "Lark Care — Medical supplies & equipment", description: "Buy listed-price medical supplies online or request a quotation.", images: ["/lark-care-limited-logo.jpg"] },
 };
 export const viewport: Viewport = { themeColor: "#000000" };
 

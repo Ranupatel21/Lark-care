@@ -9,9 +9,11 @@ import { API_URL } from "@/lib/api";
 export type ProductSpecification = { label: string; value: string };
 export type ProductImage = { src: string; alt: string };
 export type Subcategory = { slug: string; name: string };
+export type CatalogueBrand = Subcategory & { aliases?: string[] };
 
 export type Category = {
   id: string; slug: string; name: string; shortName: string; description: string | null; sourceUrl: string | null; subcategories: Subcategory[];
+  brands?: CatalogueBrand[];
 };
 
 export type Product = {
@@ -21,7 +23,7 @@ export type Product = {
 };
 
 type CatalogFile = {
-  categories: { slug: string; name: string; shortName: string; description: string | null; sourceUrl: string | null; subcategories: Subcategory[] }[];
+  categories: Omit<Category, "id">[];
   products: { slug: string; name: string; category: string; subcategory: string | null; description: string | null; specifications: ProductSpecification[]; moq: number | null; unit: string | null; price: number | null; currency: "INR" | null; quoteOnly: boolean; sourceUrl: string | null; imageSources: string[] }[];
 };
 const catalog = rawCatalog as unknown as CatalogFile;
@@ -59,6 +61,18 @@ export function applyProductChanges(changes: ProductChange[]) {
   return [...bySlug.values()];
 }
 export const getCategoryForProduct = (product: Product) => getCategory(product.category);
+export function getProductBrand(product: Product, category = getCategoryForProduct(product)) {
+  const name = product.specifications.find(({ label }) => label.trim().toLowerCase() === "brand")?.value.trim().toLowerCase();
+  return category?.brands?.find((brand) => [brand.name, ...(brand.aliases ?? [])].some((value) => value.toLowerCase() === name));
+}
+
+export function categoryHref(slug: string, brand?: string, subcategory?: string) {
+  const params = new URLSearchParams();
+  if (brand) params.set("brand", brand);
+  if (subcategory) params.set("subcategory", subcategory);
+  const query = params.toString();
+  return `/categories/${slug}${query ? `?${query}` : ""}`;
+}
 export const productsInCategory = (slug: string) => products.filter((product) => product.category === slug);
 export const categoryCount = (slug: string) => productsInCategory(slug).length;
 
@@ -96,10 +110,11 @@ export type CatalogQuery = Record<string, string | string[] | undefined>;
 export const SORTS = ["relevance", "name", "price-asc", "price-desc", "moq"] as const;
 export type SortKey = (typeof SORTS)[number];
 
-export function parseCatalogQuery(query: CatalogQuery, listingProducts: Product[] = products) {
+export function parseCatalogQuery(query: CatalogQuery, listingProducts: Product[] = products, configuredSubcategories: Subcategory[] = []) {
   const first = (key: string) => { const value = query[key]; return Array.isArray(value) ? value[0] ?? "" : value ?? ""; };
   const allowedCategories = new Set(categories.map((category) => category.slug));
   const allowedSubcategories = new Set(listingProducts.flatMap((product) => (product.subcategory ? [product.subcategory] : [])));
+  for (const { name } of configuredSubcategories) allowedSubcategories.add(name);
   const rawSort = first("sort") === "price" ? "price-asc" : first("sort");
   const page = Number.parseInt(first("page"), 10);
   return {
