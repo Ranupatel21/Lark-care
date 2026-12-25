@@ -71,7 +71,8 @@ button { color: inherit; }
 .announcement-bar a { display: inline-flex; align-items: center; gap: 6px; color: white; font-weight: 600; }
 .site-header { border-bottom: 1px solid #262626; background: #000000; }
 .site-header-main { display: flex; height: 90px; align-items: center; justify-content: space-between; gap: 24px; }
-.brand-lockup { --brand-logo-width: 118px; --brand-lettering-width: 172px; display: inline-flex; flex: 0 0 auto; flex-direction: column; align-items: center; gap: 1px; mix-blend-mode: lighten; }
+.brand-lockup { --brand-logo-width: 118px; --brand-lettering-width: 172px; display: inline-flex; flex: 0 0 auto; flex-direction: column; align-items: center; gap: 1px; }
+.site-header .brand-lockup, .mobile-menu .brand-lockup { mix-blend-mode: lighten; }
 .brand-logo-frame { display: block; width: var(--brand-logo-width); aspect-ratio: 100 / 53; overflow: hidden; }
 .brand-logo { display: block; width: 100%; height: auto; transform: translateY(-20%); }
 /* Frame the two lettering rows from the original artwork so their colors and texture carry through. */
@@ -385,6 +386,7 @@ h1, h2, h3, p { margin-top: 0; }
 
 /* Footer */
 .site-footer { padding: 0; background: #1a283b; color: #f4f4ed; }
+.footer-logo { display: inline-flex; }
 .footer-newsletter { display: flex; align-items: center; justify-content: space-between; gap: 30px; padding: 51px 0 42px; border-bottom: 1px solid #ffffff21; }.footer-newsletter .eyebrow { color: #b9c1cc; }.footer-newsletter h2 { margin: 10px 0 6px; font-family: Georgia, serif; font-size: 36px; font-weight: 400; letter-spacing: -.045em; line-height: 1.02; }.footer-newsletter h2 em { color: #b5c1d1; }.footer-newsletter > div > p { margin: 0; color: #bdc3cb; font-size: 10px; }.newsletter-form { width: min(100%, 370px); }.newsletter-form label { display: block; margin-bottom: 8px; color: #c2c8d1; font-size: 9px; }.newsletter-form > div { display: flex; height: 43px; border-bottom: 1px solid #919baa; }.newsletter-form input { min-width: 0; flex: 1; border: 0; outline: 0; background: transparent; color: white; font-size: 11px; }.newsletter-form input::placeholder { color: #9ba3af; }.newsletter-form button { display: grid; width: 39px; place-items: center; border: 0; background: transparent; color: #d6dbe3; cursor: pointer; }.newsletter-form small { display: block; margin-top: 8px; color: #99a1ad; font-size: 8px; }
 .footer-grid { display: grid; grid-template-columns: 1.2fr .77fr .7fr 1fr; gap: 6%; padding: 34px 0 36px; }.footer-brand .brand-lockup { color: #eef1f4; }.footer-brand .brand-mark { border-color: #526073; background: #29384d; color: #c9d2df; }.footer-brand .brand-caption { color: #a7afba; }.footer-brand > p { max-width: 220px; margin: 16px 0; color: #b6bcc4; font-size: 9px; line-height: 1.65; }.social-links { display: flex; gap: 8px; }.social-links a { display: grid; width: 27px; height: 27px; place-items: center; border: 1px solid #ffffff2c; border-radius: 50%; color: #c2c9d3; }.footer-col { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }.footer-col h3 { margin: 0 0 5px; color: #e4e7eb; font-size: 10px; font-weight: 700; }.footer-col > a, .footer-col > span { color: #b5bbc3; font-size: 9px; line-height: 1.6; transition: color .18s ease; }.footer-col > a:hover { color: white; }.footer-contact > a:not(.footer-contact-link), .footer-contact > span { display: flex; align-items: flex-start; gap: 8px; }.footer-contact svg { flex: 0 0 auto; color: #9ba7b9; }.footer-contact-link { display: flex; align-items: center; gap: 5px; margin-top: 5px; color: #d2d8e0 !important; }.footer-bottom { display: flex; min-height: 44px; align-items: center; justify-content: space-between; gap: 20px; border-top: 1px solid #ffffff21; color: #9ea6b0; font-size: 8px; }.footer-bottom a { color: #bfc5cd; }
 
@@ -454,9 +456,7 @@ h1, h2, h3, p { margin-top: 0; }
 @keyframes inf-drift { to { transform: translateY(-53%) translateX(-16px) rotate(-5deg); } }
 @keyframes inf-float { to { translate: 0 -14px; } }
 @media (prefers-reduced-motion: reduce) { .inf-backdrop *, .pc { animation: none !important; } }
-.hero-content, .hero-bottom, .b2b-band-inner { position: relative; z-index: 1; }
-.footer-inner { position: relative; }
-.site-footer { isolation: isolate; }
+.hero-content, .hero-bottom, .footer-inner, .b2b-band-inner { position: relative; z-index: 1; }
 .site-footer, .b2b-band { position: relative; overflow: hidden; }
 .hero-section { background: linear-gradient(180deg, #f5f6f9, #eef0f5); }
 
