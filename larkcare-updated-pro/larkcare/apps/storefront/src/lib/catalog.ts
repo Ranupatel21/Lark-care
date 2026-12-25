@@ -10,6 +10,7 @@ export type ProductSpecification = { label: string; value: string };
 export type ProductImage = { src: string; alt: string };
 export type Subcategory = { slug: string; name: string };
 export type CatalogueBrand = Subcategory & { aliases?: string[] };
+export type CategoryBrandGroup = CatalogueBrand & { count: number; subcategories: Subcategory[] };
 
 export type Category = {
   id: string; slug: string; name: string; shortName: string; description: string | null; sourceUrl: string | null; subcategories: Subcategory[];
@@ -28,13 +29,38 @@ type CatalogFile = {
 };
 const catalog = rawCatalog as unknown as CatalogFile;
 const imageMap = rawImages as unknown as Record<string, { src: string; alt?: string }[]>;
+const normalizedName = (name: string) => name.trim().toLowerCase();
+const catalogueCompanies = new Set(["astam diagnostics", "astam", "manish medi innovation", "lark hospicare", "uromed tech", "uromed"]);
+
+function storefrontSpecifications(specifications: ProductSpecification[]) {
+  return specifications.flatMap(specification => {
+    const value = normalizedName(specification.value);
+    if (catalogueCompanies.has(value)) return [];
+    if (normalizedName(specification.label) === "brand" && value === "pratham (astam diagnostics)") {
+      return [{ ...specification, value: "Pratham" }];
+    }
+    return [specification];
+  });
+}
+
+function storefrontImageAlt(alt: string | undefined, fallback: string) {
+  const text = alt?.trim() ?? "";
+  const normalized = normalizedName(text);
+  for (const company of catalogueCompanies) {
+    if (normalized === company || normalized.startsWith(`${company} `)) {
+      return text.slice(company.length).trim() || fallback;
+    }
+  }
+  return text || fallback;
+}
 
 export const categories: Category[] = catalog.categories.map((c) => ({ ...c, id: c.slug }));
 
 export const products: Product[] = catalog.products.map((p) => ({
   ...p,
+  specifications: storefrontSpecifications(p.specifications),
   id: p.slug,
-  images: (imageMap[p.slug] ?? []).map((img, i) => ({ src: img.src, alt: img.alt ?? `${p.name}${i ? ` – view ${i + 1}` : ""}` })),
+  images: (imageMap[p.slug] ?? []).map((img, i) => ({ src: img.src, alt: storefrontImageAlt(img.alt, `${p.name}${i ? ` – view ${i + 1}` : ""}`) })),
   purchasable: !p.quoteOnly && p.price !== null,
 }));
 
@@ -54,16 +80,52 @@ export function applyProductChanges(changes: ProductChange[]) {
       continue;
     }
     const images = storefrontImages
-      ? storefrontImages.map(({ src, alt }) => ({ src: productImageUrl(src), alt: alt || fields.name }))
+      ? storefrontImages.map(({ src, alt }) => ({ src: productImageUrl(src), alt: storefrontImageAlt(alt, fields.name) }))
       : bySlug.get(fields.slug)?.images ?? [];
-    bySlug.set(fields.slug, { ...fields, id: fields.slug, images, purchasable: !fields.quoteOnly && fields.price !== null });
+    bySlug.set(fields.slug, { ...fields, specifications: storefrontSpecifications(fields.specifications), id: fields.slug, images, purchasable: !fields.quoteOnly && fields.price !== null });
   }
   return [...bySlug.values()];
 }
 export const getCategoryForProduct = (product: Product) => getCategory(product.category);
-export function getProductBrand(product: Product, category = getCategoryForProduct(product)) {
-  const name = product.specifications.find(({ label }) => label.trim().toLowerCase() === "brand")?.value.trim().toLowerCase();
-  return category?.brands?.find((brand) => [brand.name, ...(brand.aliases ?? [])].some((value) => value.toLowerCase() === name));
+
+const syringeBrands: CatalogueBrand[] = [
+  { slug: "hucl", name: "HUCL", aliases: ["Hindustan Ultra Care Limited (HUCL)"] },
+  { slug: "nubeno", name: "Nubeno", aliases: ["Nubeno Healthcare"] },
+];
+
+const catalogueSlug = (name: string) => normalizedName(name).normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[^\p{L}\p{N}]+/gu, "-").replace(/^-|-$/g, "");
+export const brandHasName = (brand: CatalogueBrand, name: string) =>
+  [brand.name, ...(brand.aliases ?? [])].some(label => normalizedName(label) === normalizedName(name));
+
+export function getProductBrand(product: Product, category = getCategoryForProduct(product)): CatalogueBrand | undefined {
+  const name = product.specifications.find(entry => normalizedName(entry.label) === "brand")?.value.trim();
+  if (!name || catalogueCompanies.has(normalizedName(name))) return;
+  const known = category?.brands?.find(brand => brandHasName(brand, name))
+    ?? (product.category === "surgical-disposable-syringes" ? syringeBrands.find(brand => brandHasName(brand, name)) : undefined);
+  const slug = catalogueSlug(name);
+  return known ?? (slug ? { slug, name } : undefined);
+}
+
+export function getCategoryBrandGroups(category: Category, listing: Product[]): CategoryBrandGroup[] {
+  const groups = new Map<string, { brand: CatalogueBrand; count: number; names: Set<string> }>();
+  for (const product of listing) {
+    if (product.category !== category.slug) continue;
+    const brand = getProductBrand(product, category);
+    if (!brand) continue;
+    const group = groups.get(brand.slug) ?? { brand, count: 0, names: new Set<string>() };
+    group.count++;
+    if (product.subcategory && !brandHasName(brand, product.subcategory)) group.names.add(product.subcategory);
+    groups.set(brand.slug, group);
+  }
+  const configuredOrder = new Map(category.brands?.map((brand, index) => [brand.slug, index]));
+  return [...groups.values()].map(({ brand, count, names }) => ({
+    ...brand,
+    count,
+    subcategories: [
+      ...category.subcategories.filter(subcategory => names.delete(subcategory.name)),
+      ...[...names].sort().map(name => ({ name, slug: catalogueSlug(name) })),
+    ],
+  })).sort((a, b) => (configuredOrder.get(a.slug) ?? configuredOrder.size) - (configuredOrder.get(b.slug) ?? configuredOrder.size) || a.name.localeCompare(b.name));
 }
 
 export function categoryHref(slug: string, brand?: string, subcategory?: string) {

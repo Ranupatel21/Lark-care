@@ -3,7 +3,7 @@
 import { useRef, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, BedDouble, ChevronDown, Droplets, FlaskConical, HeartPulse, PackageCheck, Scissors, Stethoscope, Syringe } from "lucide-react";
-import { type Category, type Product } from "@/lib/catalog";
+import { type Category, type CategoryBrandGroup, type Product } from "@/lib/catalog";
 import { CategorySublinks } from "@/components/storefront/category-sublinks";
 import { ProductCard } from "@/components/storefront/product-card";
 
@@ -18,7 +18,7 @@ const categoryIcons = {
   "hospital-furniture": BedDouble,
 };
 
-type Shelf = { category: Category; count: number; previews: Product[] };
+type Shelf = { category: Category; count: number; previews: Product[]; brands: CategoryBrandGroup[] };
 
 export function HomeProductShowcase({ shelves, buyable }: { shelves: Shelf[]; buyable: Product[] }) {
   const [selection, setSelection] = useState("featured");
@@ -52,16 +52,17 @@ export function HomeProductShowcase({ shelves, buyable }: { shelves: Shelf[]; bu
   );
 }
 
-function HomeCategory({ category, count }: Pick<Shelf, "category" | "count">) {
+function HomeCategory({ category, count, brands }: Pick<Shelf, "category" | "count" | "brands">) {
   const [open, setOpen] = useState(false);
   const toggle = useRef<HTMLButtonElement>(null);
   const Icon = categoryIcons[category.slug as keyof typeof categoryIcons] ?? Stethoscope;
   const panelId = `home-subcategories-${category.slug}`;
+  const hasLinks = brands.length > 0 || category.subcategories.length > 0;
 
   return (
     <div
       className={`home-category ${open ? "is-open" : ""}`}
-      onPointerEnter={(event) => { if (event.pointerType === "mouse" && category.subcategories.length) setOpen(true); }}
+      onPointerEnter={(event) => { if (event.pointerType === "mouse" && hasLinks) setOpen(true); }}
       onPointerLeave={(event) => { if (event.pointerType === "mouse" && !event.currentTarget.matches(":focus-within")) setOpen(false); }}
       onBlur={(event) => { if (!event.currentTarget.contains(event.relatedTarget)) setOpen(false); }}
       onKeyDown={(event) => {
@@ -81,15 +82,15 @@ function HomeCategory({ category, count }: Pick<Shelf, "category" | "count">) {
           </span>
           <ArrowUpRight className="home-category-arrow" size={15} aria-hidden="true" />
         </Link>
-        {category.subcategories.length > 0 && (
+        {hasLinks && (
           <button ref={toggle} className="home-category-toggle" aria-label={`Subcategories for ${category.name}`} aria-expanded={open} aria-controls={panelId} onClick={() => setOpen(!open)} type="button">
             <ChevronDown size={17} aria-hidden="true" />
           </button>
         )}
       </div>
-      {category.subcategories.length > 0 && (
+      {hasLinks && (
         <div className="home-category-panel" id={panelId} hidden={!open}>
-          <CategorySublinks category={category} onNavigate={() => setOpen(false)} />
+          <CategorySublinks category={category} brands={brands} onNavigate={() => setOpen(false)} />
         </div>
       )}
     </div>
@@ -105,7 +106,7 @@ export function HomeCategoryGrid({ shelves }: { shelves: Shelf[] }) {
           <Link className="text-link" href="/shop">Browse all categories <ArrowRight size={16} /></Link>
         </div>
         <div className="home-category-grid">
-          {shelves.map(({ category, count }) => <HomeCategory key={category.slug} category={category} count={count} />)}
+          {shelves.map(({ category, count, brands }) => <HomeCategory key={category.slug} category={category} count={count} brands={brands} />)}
         </div>
       </div>
     </section>

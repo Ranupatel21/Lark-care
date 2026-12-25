@@ -184,7 +184,7 @@
    "slug": "diagnostic-products",
    "name": "Diagnostic Products",
    "shortName": "Diagnostics",
-   "description": "Urine diagnostic strips and ELISA test kits from Astam Diagnostics.",
+   "description": "Urine diagnostic strips and ELISA test kits.",
    "sourceUrl": "https://www.astamdiagno.com/products/",
    "subcategories": [
     {
@@ -247,7 +247,7 @@
    "slug": "urology-nephrology-surgical-disposables",
    "name": "Urology & Nephrology Surgical Disposables",
    "shortName": "Urology & Nephrology Disposables",
-   "description": "Manish Medi Innovation catheters, guide wires, stents, dilators, drainage sets and vascular access supplies for urology and nephrology.",
+   "description": "Catheters, guide wires, stents, dilators, drainage sets and vascular access supplies for urology and nephrology.",
    "sourceUrl": "https://www.manishmediinnovation.net/urology-dispodable-products.php",
    "subcategories": [
     {
@@ -281,7 +281,7 @@
    "slug": "hospital-furniture",
    "name": "Hospital Furniture",
    "shortName": "Hospital Furniture",
-   "description": "Lark Hospicare hospital beds, examination tables, trolleys, ward furniture, mobility aids and hospital equipment.",
+   "description": "Hospital beds, examination tables, trolleys, ward furniture, mobility aids and hospital equipment.",
    "sourceUrl": null,
    "subcategories": [
     {
@@ -319,6 +319,27 @@
     {
      "slug": "hospital-equipment",
      "name": "Hospital Equipment"
+    }
+   ]
+  },
+  {
+   "slug": "critical-care-products",
+   "name": "Critical Care Products",
+   "shortName": "Critical Care",
+   "description": "Central venous catheters, guide wires, and epidural and spinal anesthesia supplies.",
+   "sourceUrl": null,
+   "subcategories": [
+    {
+     "slug": "central-venous-catheters",
+     "name": "Central Venous Catheters (CVC)"
+    },
+    {
+     "slug": "guide-wires",
+     "name": "Guide Wires"
+    },
+    {
+     "slug": "epidural-spinal-anesthesia",
+     "name": "Epidural & Spinal Anesthesia"
     }
    ]
   }
@@ -10245,6 +10266,121 @@
    "imageSources": [
     "https://cpimg.tistatic.com/10303893/b/4/300-CAUTERY-Machine.jpeg"
    ]
+  },
+  {
+   "slug": "critical-care-single-lumen-cvc",
+   "name": "Single Lumen Central Venous Catheter (CVC)",
+   "category": "critical-care-products",
+   "subcategory": "Central Venous Catheters (CVC)",
+   "description": null,
+   "specifications": [
+    {
+     "label": "Sizes",
+     "value": "7.0 Fr, 7.5 Fr"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "critical-care-double-lumen-cvc",
+   "name": "Double Lumen Central Venous Catheter (CVC)",
+   "category": "critical-care-products",
+   "subcategory": "Central Venous Catheters (CVC)",
+   "description": null,
+   "specifications": [
+    {
+     "label": "Sizes",
+     "value": "On request"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "critical-care-straight-tip-guide-wire",
+   "name": "Straight Tip Guide Wire",
+   "category": "critical-care-products",
+   "subcategory": "Guide Wires",
+   "description": null,
+   "specifications": [
+    {
+     "label": "Lengths",
+     "value": "70 cm, 150 cm"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "critical-care-j-tip-guide-wire",
+   "name": "J-Tip Guide Wire",
+   "category": "critical-care-products",
+   "subcategory": "Guide Wires",
+   "description": null,
+   "specifications": [
+    {
+     "label": "Lengths",
+     "value": "70 cm, 150 cm"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "critical-care-epidural-kit",
+   "name": "Epidural Kit",
+   "category": "critical-care-products",
+   "subcategory": "Epidural & Spinal Anesthesia",
+   "description": null,
+   "specifications": [],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
+  },
+  {
+   "slug": "critical-care-spinal-needle",
+   "name": "Spinal Needle",
+   "category": "critical-care-products",
+   "subcategory": "Epidural & Spinal Anesthesia",
+   "description": null,
+   "specifications": [
+    {
+     "label": "Gauges",
+     "value": "18G, 20G, 21G, 23G, 25G"
+    }
+   ],
+   "moq": null,
+   "unit": null,
+   "price": null,
+   "currency": null,
+   "quoteOnly": true,
+   "sourceUrl": null,
+   "imageSources": []
   }
  ]
 }

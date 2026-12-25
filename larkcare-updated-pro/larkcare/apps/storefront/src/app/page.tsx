@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, LayoutGrid, PackageCheck } from "lucide-react";
-import { categories, categoryHref } from "@/lib/catalog";
+import { categories, categoryHref, getCategoryBrandGroups } from "@/lib/catalog";
 import { loadProducts } from "@/lib/live-catalog";
 import { InfinityBackdrop } from "@/components/storefront/infinity-backdrop";
 import { HomeCategoryGrid, HomeProductShowcase } from "@/components/storefront/home-catalogue";
@@ -31,7 +31,7 @@ export default async function Home() {
     const featured = items.find(product => product.slug === featuredSlugs[category.slug]);
     const remaining = items.filter(product => product !== featured);
     const previews = [...(featured ? [featured] : []), ...remaining.filter(product => product.images.length), ...remaining.filter(product => !product.images.length)].slice(0, 4);
-    return { category, count: items.length, previews };
+    return { category, count: items.length, previews, brands: getCategoryBrandGroups(category, items) };
   });
   const buyable = products.filter(product => product.purchasable);
   const machines = featuredMachineSlugs.flatMap(slug => {

@@ -6,11 +6,11 @@ import { useRef, useState } from "react";
 import { ArrowRight, ChevronDown, Menu, Search, ShoppingBag, User, X } from "lucide-react";
 import { CategorySublinks } from "@/components/storefront/category-sublinks";
 import { ShopMenu } from "@/components/storefront/shop-menu";
-import { categories } from "@/lib/catalog";
+import { categories, type CategoryBrandGroup } from "@/lib/catalog";
 import { useCart } from "@/components/storefront/cart-provider";
 import { BrandLockup } from "@/components/storefront/brand-lockup";
 
-export function SiteHeader() {
+export function SiteHeader({ categoryBrands }: { categoryBrands: Record<string, CategoryBrandGroup[]> }) {
   const [mobileOpen, setMobileOpen] = useState(false);
   const mobileTrigger = useRef<HTMLButtonElement>(null);
   const [searchOpen, setSearchOpen] = useState(false);
@@ -30,7 +30,7 @@ export function SiteHeader() {
         <button ref={mobileTrigger} type="button" aria-label="Open menu" aria-expanded={mobileOpen} aria-controls="mobile-shop-navigation" className="header-icon mobile-menu-trigger" onClick={() => setMobileOpen(true)}><Menu size={21} /></button>
         <BrandLockup priority />
         <nav className="desktop-nav" aria-label="Main navigation">
-          <ShopMenu />
+          <ShopMenu categoryBrands={categoryBrands} />
           <Link className="nav-link" href="/about">Our story</Link><Link className="nav-link" href="/wholesale">Request a quote</Link><Link className="nav-link" href="/contact">Contact</Link>
         </nav>
         <div className="header-actions"><button className="header-icon" aria-label="Search products" onClick={() => setSearchOpen((open) => !open)}><Search size={19} /></button><Link href="/account" className="header-icon" aria-label="Account"><User size={19} /></Link><Link href="/cart" className="header-icon cart-link" aria-label={`Cart with ${count} items`}><ShoppingBag size={19} /><span>Cart</span><span className="cart-count">{count}</span></Link></div>
@@ -58,7 +58,7 @@ export function SiteHeader() {
                 <summary>{category.name}<ChevronDown size={16} aria-hidden="true" /></summary>
                 <div className="mobile-category-panel">
                   <Link className="mobile-category-all" href={`/categories/${category.slug}`} onClick={() => setMobileOpen(false)}>View category <ArrowRight size={14} /></Link>
-                  {category.subcategories.length > 0 && <CategorySublinks category={category} onNavigate={() => setMobileOpen(false)} />}
+                  <CategorySublinks category={category} brands={categoryBrands[category.slug] ?? []} onNavigate={() => setMobileOpen(false)} />
                 </div>
               </details>
             ))}

@@ -4,7 +4,8 @@ import "./storefront-design.css";
 import { CartProvider } from "@/components/storefront/cart-provider";
 import { SiteHeader } from "@/components/storefront/site-header";
 import { SiteFooter } from "@/components/storefront/site-footer";
-import { loadProductChanges } from "@/lib/live-catalog";
+import { categories, getCategoryBrandGroups } from "@/lib/catalog";
+import { loadProductChanges, loadProducts } from "@/lib/live-catalog";
 
 const site = process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000";
 export const metadata: Metadata = {
@@ -17,6 +18,7 @@ export const metadata: Metadata = {
 export const viewport: Viewport = { themeColor: "#000000" };
 
 export default async function RootLayout({ children }: LayoutProps<"/">) {
-  const productChanges = await loadProductChanges();
-  return <html lang="en" className="h-full antialiased"><body className="min-h-full flex flex-col"><CartProvider productChanges={productChanges}><SiteHeader />{children}<SiteFooter /></CartProvider></body></html>;
+  const [productChanges, products] = await Promise.all([loadProductChanges(), loadProducts()]);
+  const categoryBrands = Object.fromEntries(categories.map(category => [category.slug, getCategoryBrandGroups(category, products)]));
+  return <html lang="en" className="h-full antialiased"><body className="min-h-full flex flex-col"><CartProvider productChanges={productChanges}><SiteHeader categoryBrands={categoryBrands} />{children}<SiteFooter /></CartProvider></body></html>;
 }

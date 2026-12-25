@@ -3,10 +3,10 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { ArrowRight, ChevronDown, ChevronRight } from "lucide-react";
-import { categories } from "@/lib/catalog";
+import { categories, type CategoryBrandGroup } from "@/lib/catalog";
 import { CategorySublinks } from "@/components/storefront/category-sublinks";
 
-export function ShopMenu() {
+export function ShopMenu({ categoryBrands }: { categoryBrands: Record<string, CategoryBrandGroup[]> }) {
   const [open, setOpen] = useState(false);
   const [activeSlug, setActiveSlug] = useState(categories[0]?.slug ?? "");
   const menu = useRef<HTMLDivElement>(null);
@@ -80,7 +80,7 @@ export function ShopMenu() {
                   View category <ArrowRight size={14} />
                 </Link>
               </div>
-              {active.subcategories.length > 0 && <CategorySublinks category={active} onNavigate={() => setOpen(false)} />}
+              <CategorySublinks category={active} brands={categoryBrands[active.slug] ?? []} onNavigate={() => setOpen(false)} />
             </section>
           )}
         </div>

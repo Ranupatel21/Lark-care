@@ -5,13 +5,13 @@ import Image from "next/image";
 import { useRef, useState } from "react";
 import { useInView } from "framer-motion";
 import { ArrowUpRight, Check, FileText, Heart, ShoppingBag } from "lucide-react";
-import { getCategoryForProduct, productSummary, type Product } from "@/lib/catalog";
+import { categoryHref, getCategoryForProduct, productSummary, type Product } from "@/lib/catalog";
 import { formatINR } from "@/lib/format";
 import { ProductArt } from "@/components/storefront/product-art";
 import { useCart } from "@/components/storefront/cart-provider";
 import { useWishlist } from "@/components/storefront/wishlist-store";
 
-export function ProductCard({ product, index = 0, compact = false }: { product: Product; index?: number; compact?: boolean }) {
+export function ProductCard({ product, index = 0, compact = false, brandSlug }: { product: Product; index?: number; compact?: boolean; brandSlug?: string }) {
   const category = getCategoryForProduct(product);
   const { add, addQuote } = useCart();
   const { saved, toggle } = useWishlist(product.id);
@@ -41,7 +41,7 @@ export function ProductCard({ product, index = 0, compact = false }: { product: 
     <div className="pc-body">
       <div className="pc-tax">
         <Link href={`/categories/${category?.slug}`}>{category?.shortName ?? "Catalogue"}</Link>
-        {!compact && product.subcategory && <Link href={`/categories/${category?.slug}?subcategory=${encodeURIComponent(product.subcategory)}`}>{product.subcategory}</Link>}
+        {!compact && product.subcategory && <Link href={categoryHref(product.category, brandSlug, product.subcategory)}>{product.subcategory}</Link>}
       </div>
       <Link href={`/products/${product.slug}`} className="pc-title">{product.name}</Link>
       {!compact && <><p className="pc-summary">{summary ?? "Specifications available on request."}</p>
